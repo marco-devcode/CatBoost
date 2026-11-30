@@ -1,6 +1,6 @@
 # 🏆 Report Finale — CatBoost Eredivisie Match Prediction
 
-**Data**: 2026-11-26 16:26
+**Data**: 2026-11-30 18:19
 **Modello migliore**: Baseline (Pi-Rating + FE) — Eredivisie (`v1_baseline`)
 
 ---
@@ -9,7 +9,7 @@
 
 | Modello | Feature | RPS ↓ | Accuracy |
 |---------|---------|-------|----------|
-| Baseline (Pi-Rating + FE) — Eredivisie | 29 | 0.1321 | 52.26% ◄ **BEST**|
+| Baseline (Pi-Rating + FE) — Eredivisie | 29 | 0.1318 | 52.33% ◄ **BEST**|
 
 ---
 
@@ -17,11 +17,11 @@
 
 | Metrica | Valore | Note |
 |---------|--------|------|
-| **Accuracy** | 0.5226 | Target > 0.52 |
-| **RPS** | 0.1321 | Più basso = meglio |
-| **Recall Home Win** | 78.74% | |
+| **Accuracy** | 0.5233 | Target > 0.52 |
+| **RPS** | 0.1318 | Più basso = meglio |
+| **Recall Home Win** | 78.98% | |
 | **Recall Draw** | 0.00% | Classe più difficile |
-| **Recall Away Win** | 60.58% | |
+| **Recall Away Win** | 61.43% | |
 
 ---
 
@@ -29,9 +29,9 @@
 
 | | RPS ↓ | Accuracy |
 |--|-------|----------|
-| **CatBoost (v1_baseline)** | 0.1321 | 52.26% |
-| **Bet365** | 0.1323 | 52.26% |
-| **Delta** | +0.0001 ✅ | +0.0000 ⚠️ |
+| **CatBoost (v1_baseline)** | 0.1318 | 52.33% |
+| **Bet365** | 0.1319 | 52.33% |
+| **Delta** | +0.0000 ✅ | +0.0000 ⚠️ |
 
 ---
 
@@ -45,12 +45,12 @@
 
 | Metrica | Valore |
 |---------|--------|
-| Scommesse piazzate | 121 |
+| Scommesse piazzate | 128 |
 | Bankroll iniziale | €1000 |
-| Bankroll finale | €1088.19 |
-| Profitto | €+88.19 |
-| ROI | +8.8% |
-| Stake totale | 62.9% del bankroll |
+| Bankroll finale | €1056.71 |
+| Profitto | €+56.71 |
+| ROI | +5.7% |
+| Stake totale | 70.1% del bankroll |
 
 ![Kelly Simulation](kelly_simulation.png)
 
@@ -64,8 +64,8 @@
 
 | Flag | mean |SHAP| | Rank su 29 feature |
 |------|-------------|------|
-| home_promoted | 0.002189 | 16/29 |
-| away_promoted | 0.002711 | 17/29 |
+| home_promoted | 0.002215 | 16/29 |
+| away_promoted | 0.002189 | 17/29 |
 
 ![SHAP Summary](shap_summary.png)
 
@@ -76,13 +76,13 @@
 ```
               precision    recall  f1-score   support
 
-           H     0.5093    0.7874    0.6185       174
-           D     0.0000    0.0000    0.0000       110
-           A     0.5461    0.6058    0.5744       137
+           H     0.5110    0.7898    0.6205       176
+           D     0.0000    0.0000    0.0000       114
+           A     0.5443    0.6143    0.5772       140
 
-    accuracy                         0.5226       421
-   macro avg     0.3518    0.4644    0.3976       421
-weighted avg     0.3882    0.5226    0.4425       421
+    accuracy                         0.5233       430
+   macro avg     0.3518    0.4680    0.3992       430
+weighted avg     0.3864    0.5233    0.4419       430
 
 ```
 

@@ -1,6 +1,6 @@
 # 🏆 Report Finale — CatBoost Serie A Match Prediction
 
-**Data**: 2026-11-26 16:23
+**Data**: 2026-11-30 18:17
 **Modello migliore**: Baseline (Pi-Rating + FE) — Serie A (`v1_baseline`)
 
 ---
@@ -9,7 +9,7 @@
 
 | Modello | Feature | RPS ↓ | Accuracy |
 |---------|---------|-------|----------|
-| Baseline (Pi-Rating + FE) — Serie A | 29 | 0.1287 | 56.83% ◄ **BEST**|
+| Baseline (Pi-Rating + FE) — Serie A | 29 | 0.1281 | 56.92% ◄ **BEST**|
 
 ---
 
@@ -17,11 +17,11 @@
 
 | Metrica | Valore | Note |
 |---------|--------|------|
-| **Accuracy** | 0.5683 | Target > 0.52 |
-| **RPS** | 0.1287 | Più basso = meglio |
-| **Recall Home Win** | 81.46% | |
-| **Recall Draw** | 2.52% | Classe più difficile |
-| **Recall Away Win** | 64.94% | |
+| **Accuracy** | 0.5692 | Target > 0.52 |
+| **RPS** | 0.1281 | Più basso = meglio |
+| **Recall Home Win** | 81.43% | |
+| **Recall Draw** | 2.48% | Classe più difficile |
+| **Recall Away Win** | 65.14% | |
 
 ---
 
@@ -29,9 +29,9 @@
 
 | | RPS ↓ | Accuracy |
 |--|-------|----------|
-| **CatBoost (v1_baseline)** | 0.1287 | 56.83% |
-| **Bet365** | 0.1288 | 56.22% |
-| **Delta** | +0.0001 ✅ | +0.0060 ✅ |
+| **CatBoost (v1_baseline)** | 0.1281 | 56.92% |
+| **Bet365** | 0.1283 | 56.32% |
+| **Delta** | +0.0001 ✅ | +0.0059 ✅ |
 
 ---
 
@@ -45,12 +45,12 @@
 
 | Metrica | Valore |
 |---------|--------|
-| Scommesse piazzate | 78 |
+| Scommesse piazzate | 68 |
 | Bankroll iniziale | €1000 |
-| Bankroll finale | €1016.32 |
-| Profitto | €+16.32 |
-| ROI | +1.6% |
-| Stake totale | 32.2% del bankroll |
+| Bankroll finale | €1021.56 |
+| Profitto | €+21.56 |
+| ROI | +2.2% |
+| Stake totale | 29.4% del bankroll |
 
 ![Kelly Simulation](kelly_simulation.png)
 
@@ -65,7 +65,7 @@
 | Flag | mean |SHAP| | Rank su 29 feature |
 |------|-------------|------|
 | home_promoted | 0.000000 | 16/29 |
-| away_promoted | 0.000221 | 17/29 |
+| away_promoted | 0.000463 | 17/29 |
 
 ![SHAP Summary](shap_summary.png)
 
@@ -76,13 +76,13 @@
 ```
               precision    recall  f1-score   support
 
-           H     0.5548    0.8146    0.6601       205
-           D     0.6000    0.0252    0.0484       119
-           A     0.5885    0.6494    0.6175       174
+           H     0.5607    0.8143    0.6641       210
+           D     0.6000    0.0248    0.0476       121
+           A     0.5816    0.6514    0.6146       175
 
-    accuracy                         0.5683       498
-   macro avg     0.5811    0.4964    0.4420       498
-weighted avg     0.5774    0.5683    0.4990       498
+    accuracy                         0.5692       506
+   macro avg     0.5808    0.4968    0.4421       506
+weighted avg     0.5773    0.5692    0.4995       506
 
 ```
 

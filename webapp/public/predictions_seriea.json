@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-11-30T18:17:56",
+    "last_update": "2026-12-01T12:27:38",
     "league": "seriea",
     "league_name": "Serie A",
     "stagione": "2627",
@@ -6887,7 +6887,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.712,
+          "pi_home_H": 0.711,
           "pi_away_H": -0.752,
           "pi_home_A": 0.477,
           "pi_away_A": -0.131,
@@ -7282,8 +7282,8 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.859,
-          "pi_away_H": -0.485,
+          "pi_home_H": 0.858,
+          "pi_away_H": -0.484,
           "pi_home_A": 0.441,
           "pi_away_A": 0.101,
           "home_form_5": 2.6,
@@ -7469,9 +7469,9 @@
         "away": "Parma",
         "date": "2026-12-06",
         "prob": {
-          "H": 79.4,
-          "D": 14.3,
-          "A": 6.3
+          "H": 79.1,
+          "D": 14.4,
+          "A": 6.5
         },
         "pred": "H",
         "features": {
@@ -7483,7 +7483,7 @@
           "away_form_5": 0.68,
           "home_goal_diff_5": 1.6,
           "away_goal_diff_5": -1.0,
-          "home_rest_days": 7.0,
+          "home_rest_days": 6.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
           "home_goals_scored_5": 3.2,
@@ -7500,20 +7500,20 @@
           "away_corners_5": 3.4,
           "home_cards_5": 0.8,
           "away_cards_5": 0.8,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1425.246,
-          "elo_home_expect": 0.824,
-          "elo_away_expect": 0.176
+          "elo_home_expect": 0.832,
+          "elo_away_expect": 0.168
         },
         "bm": {
-          "H": 1.22,
-          "D": 6.71,
-          "A": 12.41
+          "H": 1.23,
+          "D": 6.79,
+          "A": 12.67
         },
         "bm_prob": {
-          "H": 80.3,
-          "D": 13.3,
-          "A": 6.4
+          "H": 80.0,
+          "D": 13.4,
+          "A": 6.6
         },
         "kelly": null
       },
@@ -7523,8 +7523,8 @@
         "date": "2026-12-06",
         "prob": {
           "H": 74.0,
-          "D": 17.6,
-          "A": 8.4
+          "D": 17.8,
+          "A": 8.3
         },
         "pred": "H",
         "features": {
@@ -7537,7 +7537,7 @@
           "home_goal_diff_5": 1.0,
           "away_goal_diff_5": -1.4,
           "home_rest_days": 7.0,
-          "away_rest_days": 7.0,
+          "away_rest_days": 6.0,
           "h2h_home_winrate": 0.8,
           "home_goals_scored_5": 1.8,
           "home_goals_conceded_5": 0.8,
@@ -7554,9 +7554,9 @@
           "home_cards_5": 1.6,
           "away_cards_5": 1.8,
           "elo_home": 1594.607,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.8,
-          "elo_away_expect": 0.2
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.809,
+          "elo_away_expect": 0.191
         },
         "bm": null,
         "bm_prob": null,
@@ -7567,51 +7567,51 @@
         "away": "Atalanta",
         "date": "2026-12-06",
         "prob": {
-          "H": 49.2,
-          "D": 24.1,
-          "A": 26.7
+          "H": 47.9,
+          "D": 23.8,
+          "A": 28.2
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.366,
-          "pi_away_H": 0.187,
+          "pi_home_H": 0.365,
+          "pi_away_H": 0.188,
           "pi_home_A": 0.273,
           "pi_away_A": 0.604,
           "home_form_5": 2.6,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": 1.4,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
-          "away_rest_days": 7.0,
+          "away_rest_days": 6.0,
           "h2h_home_winrate": 0.2,
           "home_goals_scored_5": 2.4,
           "home_goals_conceded_5": 1.0,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 13.4,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 5.6,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 5.6,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 1.6,
           "away_cards_5": 1.8,
           "elo_home": 1638.573,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.726,
-          "elo_away_expect": 0.274
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.714,
+          "elo_away_expect": 0.286
         },
         "bm": {
-          "H": 1.96,
+          "H": 2.03,
           "D": 4.06,
-          "A": 3.62
+          "A": 3.41
         },
         "bm_prob": {
-          "H": 49.9,
-          "D": 23.5,
-          "A": 26.5
+          "H": 48.2,
+          "D": 23.6,
+          "A": 28.3
         },
         "kelly": null
       },
@@ -7672,7 +7672,7 @@
         "pred": "A",
         "features": {
           "pi_home_H": 0.113,
-          "pi_away_H": 0.256,
+          "pi_away_H": 0.257,
           "pi_home_A": 0.176,
           "pi_away_A": 0.577,
           "home_form_5": 1.6,
@@ -7755,13 +7755,13 @@
         "away": "Cagliari",
         "date": "2026-12-06",
         "prob": {
-          "H": 52.9,
-          "D": 27.2,
-          "A": 19.9
+          "H": 53.8,
+          "D": 27.0,
+          "A": 19.2
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.523,
+          "pi_home_H": 0.522,
           "pi_away_H": -0.156,
           "pi_home_A": 0.126,
           "pi_away_A": 0.114,
@@ -7770,7 +7770,7 @@
           "home_goal_diff_5": -0.6,
           "away_goal_diff_5": -1.6,
           "home_rest_days": 7.0,
-          "away_rest_days": 7.0,
+          "away_rest_days": 6.0,
           "h2h_home_winrate": 0.6,
           "home_goals_scored_5": 1.4,
           "home_goals_conceded_5": 2.0,
@@ -7787,9 +7787,9 @@
           "home_cards_5": 1.8,
           "away_cards_5": 1.4,
           "elo_home": 1455.56,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.561,
-          "elo_away_expect": 0.439
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.573,
+          "elo_away_expect": 0.427
         },
         "bm": null,
         "bm_prob": null,
@@ -7853,14 +7853,14 @@
         "away": "Torino",
         "date": "2026-12-06",
         "prob": {
-          "H": 41.8,
-          "D": 31.3,
-          "A": 26.9
+          "H": 42.6,
+          "D": 31.2,
+          "A": 26.1
         },
         "pred": "H",
         "features": {
           "pi_home_H": 0.141,
-          "pi_away_H": -0.041,
+          "pi_away_H": -0.04,
           "pi_home_A": 0.103,
           "pi_away_A": 0.206,
           "home_form_5": 1.92,
@@ -7890,19 +7890,19 @@
           "elo_away_expect": 0.382
         },
         "bm": {
-          "H": 2.28,
-          "D": 3.23,
-          "A": 3.53
+          "H": 2.24,
+          "D": 3.24,
+          "A": 3.63
         },
         "bm_prob": {
-          "H": 42.8,
-          "D": 29.9,
-          "A": 27.3
+          "H": 43.6,
+          "D": 29.8,
+          "A": 26.5
         },
         "kelly": {
           "pick": "D",
-          "model_p": 0.313,
-          "odd": 3.23,
+          "model_p": 0.312,
+          "odd": 3.24,
           "stake_pct": 0.1
         }
       }
@@ -7913,9 +7913,9 @@
         "away": "Roma",
         "date": "2026-12-13",
         "prob": {
-          "H": 25.0,
-          "D": 27.0,
-          "A": 47.9
+          "H": 24.8,
+          "D": 27.1,
+          "A": 48.2
         },
         "pred": "A",
         "features": {
@@ -7950,14 +7950,14 @@
           "elo_away_expect": 0.464
         },
         "bm": {
-          "H": 3.6,
+          "H": 3.64,
           "D": 3.45,
-          "A": 2.08
+          "A": 2.07
         },
         "bm_prob": {
-          "H": 26.2,
+          "H": 25.9,
           "D": 27.4,
-          "A": 46.5
+          "A": 46.7
         },
         "kelly": null
       },
@@ -7966,9 +7966,9 @@
         "away": "Genoa",
         "date": "2026-12-13",
         "prob": {
-          "H": 63.2,
-          "D": 23.4,
-          "A": 13.4
+          "H": 64.3,
+          "D": 22.9,
+          "A": 12.8
         },
         "pred": "H",
         "features": {
@@ -7976,7 +7976,7 @@
           "pi_away_H": -0.291,
           "pi_home_A": 0.248,
           "pi_away_A": 0.101,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 1.44,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": -0.8,
@@ -7997,10 +7997,10 @@
           "away_corners_5": 4.2,
           "home_cards_5": 0.6,
           "away_cards_5": 1.6,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1479.689,
-          "elo_home_expect": 0.666,
-          "elo_away_expect": 0.334
+          "elo_home_expect": 0.679,
+          "elo_away_expect": 0.321
         },
         "bm": null,
         "bm_prob": null,
@@ -8109,9 +8109,9 @@
         "away": "Venezia",
         "date": "2026-12-13",
         "prob": {
-          "H": 46.9,
-          "D": 32.6,
-          "A": 20.5
+          "H": 47.2,
+          "D": 32.7,
+          "A": 20.0
         },
         "pred": "H",
         "features": {
@@ -8132,18 +8132,18 @@
           "away_goals_conceded_5": 2.4,
           "home_promoted": 0.0,
           "away_promoted": 1.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 14.6,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 3.0,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 4.4,
           "home_cards_5": 1.8,
           "away_cards_5": 1.6,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1377.366,
-          "elo_home_expect": 0.722,
-          "elo_away_expect": 0.278
+          "elo_home_expect": 0.712,
+          "elo_away_expect": 0.288
         },
         "bm": null,
         "bm_prob": null,
@@ -8160,7 +8160,7 @@
         },
         "pred": "A",
         "features": {
-          "pi_home_H": 0.005,
+          "pi_home_H": 0.004,
           "pi_away_H": 0.186,
           "pi_home_A": 0.036,
           "pi_away_A": 0.366,
@@ -8207,9 +8207,9 @@
         "away": "Sassuolo",
         "date": "2026-12-13",
         "prob": {
-          "H": 38.3,
-          "D": 33.3,
-          "A": 28.4
+          "H": 41.1,
+          "D": 31.1,
+          "A": 27.8
         },
         "pred": "H",
         "features": {
@@ -8219,29 +8219,29 @@
           "pi_away_A": 0.343,
           "home_form_5": 0.44,
           "away_form_5": 0.2,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": -1.6,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 1.0,
           "away_goals_conceded_5": 2.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 12.4,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 4.2,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 4.2,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 1.4,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1425.799,
-          "elo_home_expect": 0.582,
-          "elo_away_expect": 0.418
+          "elo_home_expect": 0.568,
+          "elo_away_expect": 0.432
         },
         "bm": null,
         "bm_prob": null,
@@ -8259,7 +8259,7 @@
         "pred": "A",
         "features": {
           "pi_home_H": 0.49,
-          "pi_away_H": 0.312,
+          "pi_away_H": 0.313,
           "pi_home_A": 0.029,
           "pi_away_A": 0.485,
           "home_form_5": 0.76,
@@ -8342,9 +8342,9 @@
         "away": "Milan",
         "date": "2026-12-13",
         "prob": {
-          "H": 42.4,
+          "H": 42.2,
           "D": 27.6,
-          "A": 30.0
+          "A": 30.2
         },
         "pred": "H",
         "features": {
@@ -8353,30 +8353,30 @@
           "pi_home_A": 0.43,
           "pi_away_A": 0.557,
           "home_form_5": 1.96,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": 1.0,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.6,
           "home_goals_scored_5": 1.8,
           "home_goals_conceded_5": 0.8,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 17.0,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 7.2,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 6.4,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 1.6,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1594.607,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.544,
-          "elo_away_expect": 0.456
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.532,
+          "elo_away_expect": 0.468
         },
         "bm": {
           "H": 2.31,
@@ -8398,8 +8398,8 @@
         "date": "2026-12-20",
         "prob": {
           "H": 47.2,
-          "D": 30.5,
-          "A": 22.3
+          "D": 30.6,
+          "A": 22.2
         },
         "pred": "H",
         "features": {
@@ -8429,9 +8429,9 @@
           "home_cards_5": 1.2,
           "away_cards_5": 1.4,
           "elo_home": 1461.151,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.569,
-          "elo_away_expect": 0.431
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.581,
+          "elo_away_expect": 0.419
         },
         "bm": null,
         "bm_prob": null,
@@ -8442,9 +8442,9 @@
         "away": "Inter",
         "date": "2026-12-20",
         "prob": {
-          "H": 13.8,
-          "D": 21.5,
-          "A": 64.7
+          "H": 14.5,
+          "D": 21.4,
+          "A": 64.1
         },
         "pred": "A",
         "features": {
@@ -8454,29 +8454,29 @@
           "pi_away_A": 0.817,
           "home_form_5": 0.44,
           "away_form_5": 1.76,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": 0.4,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 2.4,
           "away_goals_conceded_5": 2.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 16.8,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 5.8,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 6.2,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 2.0,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1715.796,
-          "elo_home_expect": 0.208,
-          "elo_away_expect": 0.792
+          "elo_home_expect": 0.199,
+          "elo_away_expect": 0.801
         },
         "bm": null,
         "bm_prob": null,
@@ -8538,7 +8538,7 @@
         },
         "pred": "A",
         "features": {
-          "pi_home_H": 0.334,
+          "pi_home_H": 0.333,
           "pi_away_H": 0.079,
           "pi_home_A": 0.126,
           "pi_away_A": 0.349,
@@ -8583,7 +8583,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.151,
+          "pi_home_H": 0.15,
           "pi_away_H": 0.08,
           "pi_home_A": -0.084,
           "pi_away_A": 0.14,
@@ -8757,9 +8757,9 @@
         "away": "Como",
         "date": "2026-12-20",
         "prob": {
-          "H": 37.9,
-          "D": 30.0,
-          "A": 32.1
+          "H": 38.5,
+          "D": 29.6,
+          "A": 32.0
         },
         "pred": "H",
         "features": {
@@ -8788,10 +8788,10 @@
           "away_corners_5": 5.0,
           "home_cards_5": 0.8,
           "away_cards_5": 1.2,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1644.462,
-          "elo_home_expect": 0.57,
-          "elo_away_expect": 0.43
+          "elo_home_expect": 0.583,
+          "elo_away_expect": 0.417
         },
         "bm": null,
         "bm_prob": null,
@@ -8802,17 +8802,17 @@
         "away": "Napoli",
         "date": "2026-12-20",
         "prob": {
-          "H": 36.0,
-          "D": 29.5,
-          "A": 34.5
+          "H": 36.4,
+          "D": 29.6,
+          "A": 34.0
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.319,
+          "pi_home_H": 0.318,
           "pi_away_H": 0.174,
           "pi_home_A": 0.248,
           "pi_away_A": 0.565,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 1.24,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": 0.0,
@@ -8833,10 +8833,10 @@
           "away_corners_5": 6.6,
           "home_cards_5": 0.6,
           "away_cards_5": 0.8,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1594.607,
-          "elo_home_expect": 0.507,
-          "elo_away_expect": 0.493
+          "elo_home_expect": 0.522,
+          "elo_away_expect": 0.478
         },
         "bm": null,
         "bm_prob": null,
@@ -8901,7 +8901,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 1.058,
-          "pi_away_H": -0.243,
+          "pi_away_H": -0.242,
           "pi_home_A": 0.441,
           "pi_away_A": 0.343,
           "home_form_5": 2.6,
@@ -8939,9 +8939,9 @@
         "away": "Milan",
         "date": "2027-01-03",
         "prob": {
-          "H": 18.0,
-          "D": 21.5,
-          "A": 60.5
+          "H": 15.9,
+          "D": 20.6,
+          "A": 63.5
         },
         "pred": "A",
         "features": {
@@ -8950,30 +8950,30 @@
           "pi_home_A": -0.137,
           "pi_away_A": 0.557,
           "home_form_5": 1.32,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": 0.8,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.2,
           "home_goals_scored_5": 2.0,
           "home_goals_conceded_5": 1.2,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 1.0,
           "away_promoted": 0.0,
           "home_shots_5": 15.2,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 5.8,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 4.2,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 2.4,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1366.911,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.244,
-          "elo_away_expect": 0.756
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.234,
+          "elo_away_expect": 0.766
         },
         "bm": null,
         "bm_prob": null,
@@ -9081,7 +9081,7 @@
         "pred": "A",
         "features": {
           "pi_home_H": -0.3,
-          "pi_away_H": 0.385,
+          "pi_away_H": 0.386,
           "pi_home_A": 0.036,
           "pi_away_A": 0.565,
           "home_form_5": 0.8,
@@ -9164,9 +9164,9 @@
         "away": "Lecce",
         "date": "2027-01-03",
         "prob": {
-          "H": 74.9,
-          "D": 16.6,
-          "A": 8.5
+          "H": 75.1,
+          "D": 16.4,
+          "A": 8.4
         },
         "pred": "H",
         "features": {
@@ -9196,9 +9196,9 @@
           "home_cards_5": 1.4,
           "away_cards_5": 1.8,
           "elo_home": 1644.462,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.842,
-          "elo_away_expect": 0.158
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.85,
+          "elo_away_expect": 0.15
         },
         "bm": null,
         "bm_prob": null,
@@ -9209,9 +9209,9 @@
         "away": "Atalanta",
         "date": "2027-01-03",
         "prob": {
-          "H": 28.7,
-          "D": 28.8,
-          "A": 42.5
+          "H": 27.5,
+          "D": 28.2,
+          "A": 44.3
         },
         "pred": "A",
         "features": {
@@ -9220,30 +9220,30 @@
           "pi_home_A": 0.029,
           "pi_away_A": 0.604,
           "home_form_5": 0.76,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": -1.6,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.2,
           "home_goals_scored_5": 0.6,
           "home_goals_conceded_5": 2.2,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 16.2,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 4.6,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 6.4,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 1.2,
           "away_cards_5": 1.8,
           "elo_home": 1438.158,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.455,
-          "elo_away_expect": 0.545
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.441,
+          "elo_away_expect": 0.559
         },
         "bm": null,
         "bm_prob": null,
@@ -9254,9 +9254,9 @@
         "away": "Genoa",
         "date": "2027-01-03",
         "prob": {
-          "H": 38.3,
-          "D": 33.0,
-          "A": 28.7
+          "H": 38.6,
+          "D": 33.1,
+          "A": 28.4
         },
         "pred": "H",
         "features": {
@@ -9277,18 +9277,18 @@
           "away_goals_conceded_5": 1.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 11.2,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 3.4,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 4.2,
           "home_cards_5": 1.8,
           "away_cards_5": 1.6,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1479.689,
-          "elo_home_expect": 0.59,
-          "elo_away_expect": 0.41
+          "elo_home_expect": 0.578,
+          "elo_away_expect": 0.422
         },
         "bm": null,
         "bm_prob": null,
@@ -9301,9 +9301,9 @@
         "away": "Parma",
         "date": "2027-01-06",
         "prob": {
-          "H": 41.8,
-          "D": 33.7,
-          "A": 24.6
+          "H": 45.1,
+          "D": 31.3,
+          "A": 23.5
         },
         "pred": "H",
         "features": {
@@ -9313,29 +9313,29 @@
           "pi_away_A": -0.014,
           "home_form_5": 0.44,
           "away_form_5": 0.68,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": -1.0,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 1.0,
           "away_goals_conceded_5": 2.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 10.2,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 3.4,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 3.4,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 0.8,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1425.246,
-          "elo_home_expect": 0.583,
-          "elo_away_expect": 0.417
+          "elo_home_expect": 0.569,
+          "elo_away_expect": 0.431
         },
         "bm": null,
         "bm_prob": null,
@@ -9391,9 +9391,9 @@
         "away": "Como",
         "date": "2027-01-06",
         "prob": {
-          "H": 25.0,
-          "D": 27.4,
-          "A": 47.6
+          "H": 26.3,
+          "D": 28.3,
+          "A": 45.4
         },
         "pred": "A",
         "features": {
@@ -9401,7 +9401,7 @@
           "pi_away_H": 0.138,
           "pi_home_A": 0.248,
           "pi_away_A": 0.529,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 2.04,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": 0.6,
@@ -9422,10 +9422,10 @@
           "away_corners_5": 5.0,
           "home_cards_5": 0.6,
           "away_cards_5": 1.2,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1644.462,
-          "elo_home_expect": 0.436,
-          "elo_away_expect": 0.564
+          "elo_home_expect": 0.45,
+          "elo_away_expect": 0.55
         },
         "bm": null,
         "bm_prob": null,
@@ -9442,7 +9442,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.524,
+          "pi_home_H": 0.523,
           "pi_away_H": -0.415,
           "pi_home_A": 0.477,
           "pi_away_A": 0.206,
@@ -9512,10 +9512,10 @@
           "away_corners_5": 3.8,
           "home_cards_5": 0.8,
           "away_cards_5": 2.4,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1455.56,
-          "elo_home_expect": 0.798,
-          "elo_away_expect": 0.202
+          "elo_home_expect": 0.806,
+          "elo_away_expect": 0.194
         },
         "bm": null,
         "bm_prob": null,
@@ -9526,9 +9526,9 @@
         "away": "Cagliari",
         "date": "2027-01-06",
         "prob": {
-          "H": 70.5,
-          "D": 19.2,
-          "A": 10.4
+          "H": 70.8,
+          "D": 19.0,
+          "A": 10.2
         },
         "pred": "H",
         "features": {
@@ -9558,9 +9558,9 @@
           "home_cards_5": 1.6,
           "away_cards_5": 1.4,
           "elo_home": 1594.607,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.74,
-          "elo_away_expect": 0.26
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.749,
+          "elo_away_expect": 0.251
         },
         "bm": null,
         "bm_prob": null,
@@ -9623,7 +9623,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.458,
-          "pi_away_H": 0.145,
+          "pi_away_H": 0.146,
           "pi_home_A": -0.097,
           "pi_away_A": 0.193,
           "home_form_5": 0.32,
@@ -9805,7 +9805,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.401,
-          "pi_away_H": -0.076,
+          "pi_away_H": -0.075,
           "pi_home_A": 0.4,
           "pi_away_A": 0.469,
           "home_form_5": 2.52,
@@ -9843,9 +9843,9 @@
         "away": "Sassuolo",
         "date": "2027-01-10",
         "prob": {
-          "H": 38.8,
-          "D": 33.5,
-          "A": 27.7
+          "H": 39.1,
+          "D": 33.9,
+          "A": 26.9
         },
         "pred": "H",
         "features": {
@@ -9866,18 +9866,18 @@
           "away_goals_conceded_5": 2.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 12.4,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 4.2,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 4.2,
           "home_cards_5": 1.8,
           "away_cards_5": 1.4,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1425.799,
-          "elo_home_expect": 0.663,
-          "elo_away_expect": 0.337
+          "elo_home_expect": 0.651,
+          "elo_away_expect": 0.349
         },
         "bm": null,
         "bm_prob": null,
@@ -9894,8 +9894,8 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.215,
-          "pi_away_H": -0.311,
+          "pi_home_H": 0.214,
+          "pi_away_H": -0.31,
           "pi_home_A": 0.036,
           "pi_away_A": -0.131,
           "home_form_5": 0.8,
@@ -9933,9 +9933,9 @@
         "away": "Milan",
         "date": "2027-01-10",
         "prob": {
-          "H": 57.7,
+          "H": 55.2,
           "D": 22.9,
-          "A": 19.4
+          "A": 21.9
         },
         "pred": "H",
         "features": {
@@ -9944,30 +9944,30 @@
           "pi_home_A": 0.38,
           "pi_away_A": 0.557,
           "home_form_5": 2.76,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": 2.2,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.2,
           "home_goals_scored_5": 3.0,
           "home_goals_conceded_5": 0.8,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 20.0,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 6.8,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 6.2,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 2.0,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1678.748,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.66,
-          "elo_away_expect": 0.34
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.648,
+          "elo_away_expect": 0.352
         },
         "bm": null,
         "bm_prob": null,
@@ -10023,9 +10023,9 @@
         "away": "Atalanta",
         "date": "2027-01-10",
         "prob": {
-          "H": 30.5,
-          "D": 30.0,
-          "A": 39.5
+          "H": 27.3,
+          "D": 27.9,
+          "A": 44.8
         },
         "pred": "A",
         "features": {
@@ -10034,30 +10034,30 @@
           "pi_home_A": 0.104,
           "pi_away_A": 0.604,
           "home_form_5": 0.92,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": -0.2,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.2,
           "home_goals_scored_5": 1.6,
           "home_goals_conceded_5": 1.8,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 12.2,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 5.0,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 3.8,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 1.2,
           "away_cards_5": 1.8,
           "elo_home": 1461.151,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.488,
-          "elo_away_expect": 0.512
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.473,
+          "elo_away_expect": 0.527
         },
         "bm": null,
         "bm_prob": null,
@@ -10113,13 +10113,13 @@
         "away": "Lecce",
         "date": "2027-01-10",
         "prob": {
-          "H": 58.8,
-          "D": 25.9,
-          "A": 15.3
+          "H": 58.7,
+          "D": 26.2,
+          "A": 15.2
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.491,
+          "pi_home_H": 0.49,
           "pi_away_H": -0.4,
           "pi_home_A": 0.126,
           "pi_away_A": -0.13,
@@ -10145,9 +10145,9 @@
           "home_cards_5": 1.8,
           "away_cards_5": 1.8,
           "elo_home": 1455.56,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.643,
-          "elo_away_expect": 0.357
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.656,
+          "elo_away_expect": 0.344
         },
         "bm": null,
         "bm_prob": null,
@@ -10205,9 +10205,9 @@
         "away": "Roma",
         "date": "2027-01-17",
         "prob": {
-          "H": 19.0,
-          "D": 24.8,
-          "A": 56.2
+          "H": 19.3,
+          "D": 25.2,
+          "A": 55.6
         },
         "pred": "A",
         "features": {
@@ -10215,7 +10215,7 @@
           "pi_away_H": 0.185,
           "pi_home_A": 0.248,
           "pi_away_A": 0.577,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 2.52,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": 1.8,
@@ -10236,10 +10236,10 @@
           "away_corners_5": 6.6,
           "home_cards_5": 0.6,
           "away_cards_5": 2.0,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1678.748,
-          "elo_home_expect": 0.388,
-          "elo_away_expect": 0.612
+          "elo_home_expect": 0.402,
+          "elo_away_expect": 0.598
         },
         "bm": null,
         "bm_prob": null,
@@ -10430,9 +10430,9 @@
         "away": "Como",
         "date": "2027-01-17",
         "prob": {
-          "H": 13.6,
-          "D": 19.8,
-          "A": 66.6
+          "H": 13.5,
+          "D": 20.5,
+          "A": 66.0
         },
         "pred": "A",
         "features": {
@@ -10453,18 +10453,18 @@
           "away_goals_conceded_5": 1.4,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 17.2,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 6.2,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 5.0,
           "home_cards_5": 1.8,
           "away_cards_5": 1.2,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1644.462,
-          "elo_home_expect": 0.358,
-          "elo_away_expect": 0.642
+          "elo_home_expect": 0.347,
+          "elo_away_expect": 0.653
         },
         "bm": null,
         "bm_prob": null,
@@ -10475,9 +10475,9 @@
         "away": "Udinese",
         "date": "2027-01-17",
         "prob": {
-          "H": 38.1,
-          "D": 32.5,
-          "A": 29.5
+          "H": 40.0,
+          "D": 29.9,
+          "A": 30.1
         },
         "pred": "H",
         "features": {
@@ -10487,29 +10487,29 @@
           "pi_away_A": 0.193,
           "home_form_5": 0.44,
           "away_form_5": 0.64,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": -0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 1.2,
           "away_goals_conceded_5": 2.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 13.0,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 3.8,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 4.2,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 1.4,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1438.158,
-          "elo_home_expect": 0.565,
-          "elo_away_expect": 0.435
+          "elo_home_expect": 0.551,
+          "elo_away_expect": 0.449
         },
         "bm": null,
         "bm_prob": null,
@@ -10617,7 +10617,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.598,
-          "pi_away_H": -0.249,
+          "pi_away_H": -0.248,
           "pi_home_A": 0.311,
           "pi_away_A": 0.206,
           "home_form_5": 2.4,
@@ -10641,10 +10641,10 @@
           "away_corners_5": 5.0,
           "home_cards_5": 0.8,
           "away_cards_5": 1.8,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1461.151,
-          "elo_home_expect": 0.792,
-          "elo_away_expect": 0.208
+          "elo_home_expect": 0.801,
+          "elo_away_expect": 0.199
         },
         "bm": null,
         "bm_prob": null,
@@ -10663,7 +10663,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.244,
+          "pi_home_H": 0.243,
           "pi_away_H": 0.021,
           "pi_home_A": 0.4,
           "pi_away_A": 0.565,
@@ -10709,7 +10709,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.209,
-          "pi_away_H": -0.261,
+          "pi_away_H": -0.26,
           "pi_home_A": 0.103,
           "pi_away_A": -0.014,
           "home_form_5": 1.92,
@@ -10747,41 +10747,41 @@
         "away": "Atalanta",
         "date": "2027-01-24",
         "prob": {
-          "H": 42.9,
-          "D": 31.5,
+          "H": 43.1,
+          "D": 31.2,
           "A": 25.6
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.246,
+          "pi_home_H": 0.245,
           "pi_away_H": 0.284,
           "pi_home_A": 0.176,
           "pi_away_A": 0.604,
           "home_form_5": 1.6,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": -0.2,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.2,
           "home_goals_scored_5": 1.4,
           "home_goals_conceded_5": 1.6,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 14.2,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 3.8,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 5.2,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 2.4,
           "away_cards_5": 1.8,
           "elo_home": 1546.559,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.609,
-          "elo_away_expect": 0.391
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.595,
+          "elo_away_expect": 0.405
         },
         "bm": null,
         "bm_prob": null,
@@ -10843,7 +10843,7 @@
         },
         "pred": "A",
         "features": {
-          "pi_home_H": 0.012,
+          "pi_home_H": 0.011,
           "pi_away_H": 0.462,
           "pi_home_A": -0.137,
           "pi_away_A": 0.469,
@@ -10972,9 +10972,9 @@
         "away": "Cagliari",
         "date": "2027-01-24",
         "prob": {
-          "H": 65.5,
-          "D": 22.3,
-          "A": 12.2
+          "H": 65.6,
+          "D": 22.2,
+          "A": 12.1
         },
         "pred": "H",
         "features": {
@@ -11004,9 +11004,9 @@
           "home_cards_5": 1.0,
           "away_cards_5": 1.4,
           "elo_home": 1588.898,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.733,
-          "elo_away_expect": 0.267
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.743,
+          "elo_away_expect": 0.257
         },
         "bm": null,
         "bm_prob": null,
@@ -11017,11 +11017,11 @@
         "away": "Torino",
         "date": "2027-01-24",
         "prob": {
-          "H": 33.9,
-          "D": 31.6,
-          "A": 34.5
+          "H": 35.9,
+          "D": 29.8,
+          "A": 34.3
         },
-        "pred": "A",
+        "pred": "H",
         "features": {
           "pi_home_H": -0.089,
           "pi_away_H": 0.043,
@@ -11029,29 +11029,29 @@
           "pi_away_A": 0.206,
           "home_form_5": 0.44,
           "away_form_5": 0.92,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": 0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 1.2,
           "away_goals_conceded_5": 1.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 10.8,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 3.0,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 5.0,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 1.8,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1461.151,
-          "elo_home_expect": 0.532,
-          "elo_away_expect": 0.468
+          "elo_home_expect": 0.518,
+          "elo_away_expect": 0.482
         },
         "bm": null,
         "bm_prob": null,
@@ -11062,9 +11062,9 @@
         "away": "Milan",
         "date": "2027-01-24",
         "prob": {
-          "H": 25.1,
-          "D": 23.1,
-          "A": 51.8
+          "H": 22.3,
+          "D": 22.6,
+          "A": 55.2
         },
         "pred": "A",
         "features": {
@@ -11073,30 +11073,30 @@
           "pi_home_A": -0.153,
           "pi_away_A": 0.557,
           "home_form_5": 2.52,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": 2.6,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
           "home_goals_scored_5": 3.2,
           "home_goals_conceded_5": 0.6,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 1.0,
           "away_promoted": 0.0,
           "home_shots_5": 22.2,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 8.6,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 7.8,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 1.0,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1485.025,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.389,
-          "elo_away_expect": 0.611
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.377,
+          "elo_away_expect": 0.623
         },
         "bm": null,
         "bm_prob": null,
@@ -11116,7 +11116,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.697,
-          "pi_away_H": -0.548,
+          "pi_away_H": -0.547,
           "pi_home_A": 0.273,
           "pi_away_A": -0.131,
           "home_form_5": 2.6,
@@ -11154,9 +11154,9 @@
         "away": "Fiorentina",
         "date": "2027-01-31",
         "prob": {
-          "H": 58.2,
-          "D": 24.9,
-          "A": 16.9
+          "H": 58.5,
+          "D": 24.8,
+          "A": 16.7
         },
         "pred": "H",
         "features": {
@@ -11164,7 +11164,7 @@
           "pi_away_H": -0.026,
           "pi_home_A": 0.248,
           "pi_away_A": 0.366,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 0.76,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": -0.8,
@@ -11185,10 +11185,10 @@
           "away_corners_5": 3.8,
           "home_cards_5": 0.6,
           "away_cards_5": 2.4,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1455.56,
-          "elo_home_expect": 0.696,
-          "elo_away_expect": 0.304
+          "elo_home_expect": 0.708,
+          "elo_away_expect": 0.292
         },
         "bm": null,
         "bm_prob": null,
@@ -11199,9 +11199,9 @@
         "away": "Parma",
         "date": "2027-01-31",
         "prob": {
-          "H": 43.7,
-          "D": 34.1,
-          "A": 22.2
+          "H": 43.8,
+          "D": 34.5,
+          "A": 21.8
         },
         "pred": "H",
         "features": {
@@ -11222,18 +11222,18 @@
           "away_goals_conceded_5": 2.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 10.2,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 3.4,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 3.4,
           "home_cards_5": 1.8,
           "away_cards_5": 0.8,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1425.246,
-          "elo_home_expect": 0.664,
-          "elo_away_expect": 0.336
+          "elo_home_expect": 0.652,
+          "elo_away_expect": 0.348
         },
         "bm": null,
         "bm_prob": null,
@@ -11244,9 +11244,9 @@
         "away": "Lecce",
         "date": "2027-01-31",
         "prob": {
-          "H": 51.9,
-          "D": 29.8,
-          "A": 18.3
+          "H": 52.4,
+          "D": 29.5,
+          "A": 18.1
         },
         "pred": "H",
         "features": {
@@ -11276,9 +11276,9 @@
           "home_cards_5": 2.2,
           "away_cards_5": 1.8,
           "elo_home": 1479.689,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.674,
-          "elo_away_expect": 0.326
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.687,
+          "elo_away_expect": 0.313
         },
         "bm": null,
         "bm_prob": null,
@@ -11431,7 +11431,7 @@
         "pred": "A",
         "features": {
           "pi_home_H": -0.096,
-          "pi_away_H": 0.569,
+          "pi_away_H": 0.57,
           "pi_home_A": -0.137,
           "pi_away_A": 0.577,
           "home_form_5": 1.32,
@@ -11469,13 +11469,13 @@
         "away": "Juventus",
         "date": "2027-01-31",
         "prob": {
-          "H": 45.9,
-          "D": 28.8,
-          "A": 25.3
+          "H": 46.1,
+          "D": 29.0,
+          "A": 24.9
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.225,
+          "pi_home_H": 0.224,
           "pi_away_H": 0.029,
           "pi_home_A": 0.311,
           "pi_away_A": 0.483,
@@ -11500,10 +11500,10 @@
           "away_corners_5": 7.2,
           "home_cards_5": 0.8,
           "away_cards_5": 1.0,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1588.898,
-          "elo_home_expect": 0.646,
-          "elo_away_expect": 0.354
+          "elo_home_expect": 0.658,
+          "elo_away_expect": 0.342
         },
         "bm": null,
         "bm_prob": null,
@@ -11606,9 +11606,9 @@
         "away": "Milan",
         "date": "2027-02-07",
         "prob": {
-          "H": 27.4,
-          "D": 28.5,
-          "A": 44.1
+          "H": 25.6,
+          "D": 27.4,
+          "A": 47.0
         },
         "pred": "A",
         "features": {
@@ -11617,30 +11617,30 @@
           "pi_home_A": 0.176,
           "pi_away_A": 0.557,
           "home_form_5": 1.6,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": -0.2,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
           "home_goals_scored_5": 1.4,
           "home_goals_conceded_5": 1.6,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 14.2,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 3.8,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 5.2,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 2.4,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1546.559,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.475,
-          "elo_away_expect": 0.525
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.463,
+          "elo_away_expect": 0.537
         },
         "bm": null,
         "bm_prob": null,
@@ -11696,9 +11696,9 @@
         "away": "Lazio",
         "date": "2027-02-07",
         "prob": {
-          "H": 24.1,
-          "D": 26.6,
-          "A": 49.3
+          "H": 25.3,
+          "D": 27.5,
+          "A": 47.2
         },
         "pred": "A",
         "features": {
@@ -11706,7 +11706,7 @@
           "pi_away_H": 0.077,
           "pi_home_A": 0.248,
           "pi_away_A": 0.469,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 2.6,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": 2.0,
@@ -11727,10 +11727,10 @@
           "away_corners_5": 4.8,
           "home_cards_5": 0.6,
           "away_cards_5": 0.8,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1638.573,
-          "elo_home_expect": 0.444,
-          "elo_away_expect": 0.556
+          "elo_home_expect": 0.458,
+          "elo_away_expect": 0.542
         },
         "bm": null,
         "bm_prob": null,
@@ -11876,9 +11876,9 @@
         "away": "Cagliari",
         "date": "2027-02-07",
         "prob": {
-          "H": 79.4,
+          "H": 79.3,
           "D": 13.0,
-          "A": 7.6
+          "A": 7.7
         },
         "pred": "H",
         "features": {
@@ -11908,9 +11908,9 @@
           "home_cards_5": 0.8,
           "away_cards_5": 1.4,
           "elo_home": 1715.796,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.851,
-          "elo_away_expect": 0.149
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.857,
+          "elo_away_expect": 0.143
         },
         "bm": null,
         "bm_prob": null,
@@ -11966,9 +11966,9 @@
         "away": "Napoli",
         "date": "2027-02-07",
         "prob": {
-          "H": 17.5,
-          "D": 22.4,
-          "A": 60.1
+          "H": 18.5,
+          "D": 21.9,
+          "A": 59.6
         },
         "pred": "A",
         "features": {
@@ -11978,29 +11978,29 @@
           "pi_away_A": 0.565,
           "home_form_5": 0.44,
           "away_form_5": 1.24,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": 0.0,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 1.0,
           "away_goals_conceded_5": 1.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 17.4,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 6.2,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 6.6,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 0.8,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1594.607,
-          "elo_home_expect": 0.345,
-          "elo_away_expect": 0.655
+          "elo_home_expect": 0.332,
+          "elo_away_expect": 0.668
         },
         "bm": null,
         "bm_prob": null,
@@ -12058,9 +12058,9 @@
         "away": "Milan",
         "date": "2027-02-14",
         "prob": {
-          "H": 61.4,
-          "D": 21.7,
-          "A": 16.9
+          "H": 59.1,
+          "D": 22.2,
+          "A": 18.7
         },
         "pred": "H",
         "features": {
@@ -12069,30 +12069,30 @@
           "pi_home_A": 0.441,
           "pi_away_A": 0.557,
           "home_form_5": 2.6,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": 2.4,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
           "home_goals_scored_5": 3.2,
           "home_goals_conceded_5": 0.8,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 21.6,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 7.4,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 5.4,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 0.8,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1715.796,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.706,
-          "elo_away_expect": 0.294
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.695,
+          "elo_away_expect": 0.305
         },
         "bm": null,
         "bm_prob": null,
@@ -12103,9 +12103,9 @@
         "away": "Lazio",
         "date": "2027-02-14",
         "prob": {
-          "H": 12.2,
-          "D": 19.3,
-          "A": 68.5
+          "H": 12.3,
+          "D": 19.7,
+          "A": 68.0
         },
         "pred": "A",
         "features": {
@@ -12126,18 +12126,18 @@
           "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 14.4,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 4.6,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 4.8,
           "home_cards_5": 1.8,
           "away_cards_5": 0.8,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1638.573,
-          "elo_home_expect": 0.366,
-          "elo_away_expect": 0.634
+          "elo_home_expect": 0.354,
+          "elo_away_expect": 0.646
         },
         "bm": null,
         "bm_prob": null,
@@ -12148,9 +12148,9 @@
         "away": "Atalanta",
         "date": "2027-02-14",
         "prob": {
-          "H": 30.7,
-          "D": 28.1,
-          "A": 41.2
+          "H": 30.4,
+          "D": 27.6,
+          "A": 42.0
         },
         "pred": "A",
         "features": {
@@ -12159,30 +12159,30 @@
           "pi_home_A": 0.103,
           "pi_away_A": 0.604,
           "home_form_5": 1.92,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": 0.6,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
           "home_goals_scored_5": 1.4,
           "home_goals_conceded_5": 0.8,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 13.0,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 4.0,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 4.4,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 2.2,
           "away_cards_5": 1.8,
           "elo_home": 1479.689,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.514,
-          "elo_away_expect": 0.486
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.5,
+          "elo_away_expect": 0.5
         },
         "bm": null,
         "bm_prob": null,
@@ -12289,7 +12289,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.504,
+          "pi_home_H": 0.503,
           "pi_away_H": 0.374,
           "pi_home_A": -0.153,
           "pi_away_A": 0.366,
@@ -12373,9 +12373,9 @@
         "away": "Lecce",
         "date": "2027-02-14",
         "prob": {
-          "H": 40.9,
-          "D": 29.7,
-          "A": 29.5
+          "H": 41.8,
+          "D": 29.8,
+          "A": 28.4
         },
         "pred": "H",
         "features": {
@@ -12405,9 +12405,9 @@
           "home_cards_5": 2.4,
           "away_cards_5": 1.8,
           "elo_home": 1366.911,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.519,
-          "elo_away_expect": 0.481
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.534,
+          "elo_away_expect": 0.466
         },
         "bm": null,
         "bm_prob": null,
@@ -12424,7 +12424,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.233,
+          "pi_home_H": 0.232,
           "pi_away_H": -0.091,
           "pi_home_A": 0.43,
           "pi_away_A": 0.483,
@@ -12472,7 +12472,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.183,
-          "pi_away_H": 0.148,
+          "pi_away_H": 0.149,
           "pi_home_A": 0.273,
           "pi_away_A": 0.565,
           "home_form_5": 2.6,
@@ -12510,9 +12510,9 @@
         "away": "Frosinone",
         "date": "2027-02-21",
         "prob": {
-          "H": 30.2,
-          "D": 31.8,
-          "A": 38.0
+          "H": 29.8,
+          "D": 30.6,
+          "A": 39.5
         },
         "pred": "A",
         "features": {
@@ -12522,29 +12522,29 @@
           "pi_away_A": 0.485,
           "home_form_5": 0.44,
           "away_form_5": 0.96,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": -1.6,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.333,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 1.2,
           "away_goals_conceded_5": 2.8,
           "home_promoted": 0.0,
           "away_promoted": 1.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 22.2,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 5.8,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 8.8,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 2.0,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1485.025,
-          "elo_home_expect": 0.498,
-          "elo_away_expect": 0.502
+          "elo_home_expect": 0.483,
+          "elo_away_expect": 0.517
         },
         "bm": null,
         "bm_prob": null,
@@ -12555,9 +12555,9 @@
         "away": "Cagliari",
         "date": "2027-02-21",
         "prob": {
-          "H": 28.1,
-          "D": 28.8,
-          "A": 43.1
+          "H": 28.4,
+          "D": 28.6,
+          "A": 43.0
         },
         "pred": "A",
         "features": {
@@ -12587,9 +12587,9 @@
           "home_cards_5": 2.4,
           "away_cards_5": 1.4,
           "elo_home": 1377.366,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.449,
-          "elo_away_expect": 0.551
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.461,
+          "elo_away_expect": 0.539
         },
         "bm": null,
         "bm_prob": null,
@@ -12600,9 +12600,9 @@
         "away": "Genoa",
         "date": "2027-02-21",
         "prob": {
-          "H": 62.8,
-          "D": 22.9,
-          "A": 14.3
+          "H": 63.2,
+          "D": 22.6,
+          "A": 14.2
         },
         "pred": "H",
         "features": {
@@ -12631,10 +12631,10 @@
           "away_corners_5": 4.2,
           "home_cards_5": 0.8,
           "away_cards_5": 1.6,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1479.689,
-          "elo_home_expect": 0.774,
-          "elo_away_expect": 0.226
+          "elo_home_expect": 0.783,
+          "elo_away_expect": 0.217
         },
         "bm": null,
         "bm_prob": null,
@@ -12742,7 +12742,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.301,
-          "pi_away_H": -0.187,
+          "pi_away_H": -0.186,
           "pi_home_A": 0.029,
           "pi_away_A": -0.014,
           "home_form_5": 0.76,
@@ -12780,17 +12780,17 @@
         "away": "Monza",
         "date": "2027-02-21",
         "prob": {
-          "H": 67.3,
-          "D": 21.1,
-          "A": 11.7
+          "H": 67.7,
+          "D": 20.9,
+          "A": 11.4
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.886,
+          "pi_home_H": 0.885,
           "pi_away_H": -0.252,
           "pi_home_A": 0.248,
           "pi_away_A": 0.14,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 0.24,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": -1.8,
@@ -12811,10 +12811,10 @@
           "away_corners_5": 4.4,
           "home_cards_5": 0.6,
           "away_cards_5": 1.0,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1366.911,
-          "elo_home_expect": 0.792,
-          "elo_away_expect": 0.208
+          "elo_home_expect": 0.802,
+          "elo_away_expect": 0.198
         },
         "bm": null,
         "bm_prob": null,
@@ -12923,8 +12923,8 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.225,
-          "pi_away_H": 0.117,
+          "pi_home_H": 0.224,
+          "pi_away_H": 0.118,
           "pi_home_A": 0.104,
           "pi_away_A": 0.366,
           "home_form_5": 0.92,
@@ -13052,9 +13052,9 @@
         "away": "Lecce",
         "date": "2027-02-28",
         "prob": {
-          "H": 59.3,
+          "H": 59.4,
           "D": 26.8,
-          "A": 13.9
+          "A": 13.8
         },
         "pred": "H",
         "features": {
@@ -13084,9 +13084,9 @@
           "home_cards_5": 2.4,
           "away_cards_5": 1.8,
           "elo_home": 1546.559,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.752,
-          "elo_away_expect": 0.248
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.763,
+          "elo_away_expect": 0.237
         },
         "bm": null,
         "bm_prob": null,
@@ -13097,9 +13097,9 @@
         "away": "Milan",
         "date": "2027-02-28",
         "prob": {
-          "H": 51.7,
-          "D": 26.0,
-          "A": 22.3
+          "H": 48.4,
+          "D": 26.5,
+          "A": 25.1
         },
         "pred": "H",
         "features": {
@@ -13108,30 +13108,30 @@
           "pi_home_A": 0.4,
           "pi_away_A": 0.557,
           "home_form_5": 2.52,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": 1.6,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
           "home_goals_scored_5": 1.6,
           "home_goals_conceded_5": 0.0,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 16.0,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 5.6,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 6.8,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 1.4,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1644.462,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.614,
-          "elo_away_expect": 0.386
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.602,
+          "elo_away_expect": 0.398
         },
         "bm": null,
         "bm_prob": null,
@@ -13143,40 +13143,40 @@
         "date": "2027-02-28",
         "prob": {
           "H": 70.5,
-          "D": 17.5,
-          "A": 12.0
+          "D": 17.4,
+          "A": 12.1
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.714,
+          "pi_home_H": 0.713,
           "pi_away_H": 0.019,
           "pi_home_A": 0.441,
           "pi_away_A": 0.604,
           "home_form_5": 2.6,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": 2.4,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.6,
           "home_goals_scored_5": 3.2,
           "home_goals_conceded_5": 0.8,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 21.6,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 7.4,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 5.4,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 0.8,
           "away_cards_5": 1.8,
           "elo_home": 1715.796,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.805,
-          "elo_away_expect": 0.195
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.796,
+          "elo_away_expect": 0.204
         },
         "bm": null,
         "bm_prob": null,
@@ -13278,8 +13278,8 @@
         "date": "2027-02-28",
         "prob": {
           "H": 39.0,
-          "D": 33.5,
-          "A": 27.5
+          "D": 33.6,
+          "A": 27.4
         },
         "pred": "H",
         "features": {
@@ -13300,18 +13300,18 @@
           "away_goals_conceded_5": 2.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 13.0,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 3.8,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 4.2,
           "home_cards_5": 1.8,
           "away_cards_5": 1.4,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1438.158,
-          "elo_home_expect": 0.647,
-          "elo_away_expect": 0.353
+          "elo_home_expect": 0.635,
+          "elo_away_expect": 0.365
         },
         "bm": null,
         "bm_prob": null,
@@ -13459,9 +13459,9 @@
         "away": "Cagliari",
         "date": "2027-03-07",
         "prob": {
-          "H": 62.9,
-          "D": 22.4,
-          "A": 14.6
+          "H": 63.5,
+          "D": 22.0,
+          "A": 14.5
         },
         "pred": "H",
         "features": {
@@ -13490,10 +13490,10 @@
           "away_corners_5": 4.2,
           "home_cards_5": 0.8,
           "away_cards_5": 1.4,
-          "elo_home": 1628.697,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.776,
-          "elo_away_expect": 0.224
+          "elo_home": 1637.601,
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.793,
+          "elo_away_expect": 0.207
         },
         "bm": null,
         "bm_prob": null,
@@ -13639,9 +13639,9 @@
         "away": "Como",
         "date": "2027-03-07",
         "prob": {
-          "H": 14.6,
-          "D": 21.9,
-          "A": 63.6
+          "H": 15.3,
+          "D": 21.7,
+          "A": 63.0
         },
         "pred": "A",
         "features": {
@@ -13651,29 +13651,29 @@
           "pi_away_A": 0.529,
           "home_form_5": 0.44,
           "away_form_5": 2.04,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": 0.6,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 2.0,
           "away_goals_conceded_5": 1.4,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 17.2,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 6.2,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 5.0,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 1.2,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1644.462,
-          "elo_home_expect": 0.284,
-          "elo_away_expect": 0.716
+          "elo_home_expect": 0.272,
+          "elo_away_expect": 0.728
         },
         "bm": null,
         "bm_prob": null,
@@ -13729,17 +13729,17 @@
         "away": "Torino",
         "date": "2027-03-07",
         "prob": {
-          "H": 62.8,
+          "H": 63.0,
           "D": 23.2,
-          "A": 14.0
+          "A": 13.8
         },
         "pred": "H",
         "features": {
           "pi_home_H": 0.645,
-          "pi_away_H": -0.186,
+          "pi_away_H": -0.185,
           "pi_home_A": 0.248,
           "pi_away_A": 0.206,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 0.92,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": 0.2,
@@ -13760,10 +13760,10 @@
           "away_corners_5": 5.0,
           "home_cards_5": 0.6,
           "away_cards_5": 1.8,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1461.151,
-          "elo_home_expect": 0.689,
-          "elo_away_expect": 0.311
+          "elo_home_expect": 0.702,
+          "elo_away_expect": 0.298
         },
         "bm": null,
         "bm_prob": null,
@@ -13821,8 +13821,8 @@
         "away": "Atalanta",
         "date": "2027-03-14",
         "prob": {
-          "H": 19.7,
-          "D": 23.6,
+          "H": 19.8,
+          "D": 23.5,
           "A": 56.7
         },
         "pred": "A",
@@ -13832,30 +13832,30 @@
           "pi_home_A": -0.084,
           "pi_away_A": 0.604,
           "home_form_5": 1.16,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": -0.4,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
           "home_goals_scored_5": 0.6,
           "home_goals_conceded_5": 1.0,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 1.0,
           "away_promoted": 0.0,
           "home_shots_5": 13.4,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 4.6,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 3.2,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 2.4,
           "away_cards_5": 1.8,
           "elo_home": 1377.366,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.37,
-          "elo_away_expect": 0.63
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.357,
+          "elo_away_expect": 0.643
         },
         "bm": null,
         "bm_prob": null,
@@ -13873,7 +13873,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.136,
-          "pi_away_H": 0.066,
+          "pi_away_H": 0.067,
           "pi_home_A": 0.273,
           "pi_away_A": 0.483,
           "home_form_5": 2.6,
@@ -13911,14 +13911,14 @@
         "away": "Udinese",
         "date": "2027-03-14",
         "prob": {
-          "H": 69.6,
-          "D": 18.9,
-          "A": 11.5
+          "H": 69.2,
+          "D": 19.1,
+          "A": 11.7
         },
         "pred": "H",
         "features": {
           "pi_home_H": 0.645,
-          "pi_away_H": -0.352,
+          "pi_away_H": -0.351,
           "pi_home_A": 0.4,
           "pi_away_A": 0.193,
           "home_form_5": 2.52,
@@ -14052,7 +14052,7 @@
         },
         "pred": "A",
         "features": {
-          "pi_home_H": -0.135,
+          "pi_home_H": -0.136,
           "pi_away_H": 0.33,
           "pi_home_A": 0.103,
           "pi_away_A": 0.577,
@@ -14091,9 +14091,9 @@
         "away": "Sassuolo",
         "date": "2027-03-14",
         "prob": {
-          "H": 60.1,
+          "H": 60.2,
           "D": 22.7,
-          "A": 17.2
+          "A": 17.1
         },
         "pred": "H",
         "features": {
@@ -14122,10 +14122,10 @@
           "away_corners_5": 4.2,
           "home_cards_5": 0.8,
           "away_cards_5": 1.4,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1425.799,
-          "elo_home_expect": 0.824,
-          "elo_away_expect": 0.176
+          "elo_home_expect": 0.831,
+          "elo_away_expect": 0.169
         },
         "bm": null,
         "bm_prob": null,
@@ -14136,8 +14136,8 @@
         "away": "Fiorentina",
         "date": "2027-03-14",
         "prob": {
-          "H": 35.8,
-          "D": 33.6,
+          "H": 35.6,
+          "D": 33.8,
           "A": 30.6
         },
         "pred": "H",
@@ -14159,18 +14159,18 @@
           "away_goals_conceded_5": 2.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 11.8,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 4.4,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 3.8,
           "home_cards_5": 1.8,
           "away_cards_5": 2.4,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1455.56,
-          "elo_home_expect": 0.624,
-          "elo_away_expect": 0.376
+          "elo_home_expect": 0.611,
+          "elo_away_expect": 0.389
         },
         "bm": null,
         "bm_prob": null,
@@ -14226,14 +14226,14 @@
         "away": "Lecce",
         "date": "2027-03-14",
         "prob": {
-          "H": 42.8,
-          "D": 34.2,
-          "A": 23.0
+          "H": 43.4,
+          "D": 34.3,
+          "A": 22.3
         },
         "pred": "H",
         "features": {
           "pi_home_H": 0.111,
-          "pi_away_H": -0.31,
+          "pi_away_H": -0.309,
           "pi_home_A": 0.036,
           "pi_away_A": -0.13,
           "home_form_5": 0.8,
@@ -14258,9 +14258,9 @@
           "home_cards_5": 1.6,
           "away_cards_5": 1.8,
           "elo_home": 1425.246,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.602,
-          "elo_away_expect": 0.398
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.616,
+          "elo_away_expect": 0.384
         },
         "bm": null,
         "bm_prob": null,
@@ -14318,9 +14318,9 @@
         "away": "Lecce",
         "date": "2027-03-21",
         "prob": {
-          "H": 78.3,
-          "D": 14.2,
-          "A": 7.6
+          "H": 78.5,
+          "D": 14.1,
+          "A": 7.4
         },
         "pred": "H",
         "features": {
@@ -14350,9 +14350,9 @@
           "home_cards_5": 2.0,
           "away_cards_5": 1.8,
           "elo_home": 1678.748,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.867,
-          "elo_away_expect": 0.133
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.873,
+          "elo_away_expect": 0.127
         },
         "bm": null,
         "bm_prob": null,
@@ -14408,9 +14408,9 @@
         "away": "Milan",
         "date": "2027-03-21",
         "prob": {
-          "H": 33.5,
-          "D": 28.2,
-          "A": 38.3
+          "H": 31.9,
+          "D": 28.0,
+          "A": 40.1
         },
         "pred": "A",
         "features": {
@@ -14418,31 +14418,31 @@
           "pi_away_H": 0.166,
           "pi_home_A": 0.248,
           "pi_away_A": 0.557,
-          "home_form_5": 1.08,
-          "away_form_5": 2.04,
+          "home_form_5": 1.24,
+          "away_form_5": 2.28,
           "home_goal_diff_5": -0.4,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.6,
           "home_goals_scored_5": 2.4,
           "home_goals_conceded_5": 2.8,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 20.2,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 8.0,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 6.4,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 0.6,
-          "away_cards_5": 3.2,
-          "elo_home": 1534.645,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.458,
-          "elo_away_expect": 0.542
+          "away_cards_5": 2.8,
+          "elo_home": 1544.662,
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.46,
+          "elo_away_expect": 0.54
         },
         "bm": null,
         "bm_prob": null,
@@ -14453,9 +14453,9 @@
         "away": "Cagliari",
         "date": "2027-03-21",
         "prob": {
-          "H": 34.6,
-          "D": 31.9,
-          "A": 33.4
+          "H": 35.1,
+          "D": 32.3,
+          "A": 32.7
         },
         "pred": "H",
         "features": {
@@ -14485,9 +14485,9 @@
           "home_cards_5": 1.4,
           "away_cards_5": 1.4,
           "elo_home": 1425.799,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.518,
-          "elo_away_expect": 0.482
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.531,
+          "elo_away_expect": 0.469
         },
         "bm": null,
         "bm_prob": null,
@@ -14595,7 +14595,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.233,
-          "pi_away_H": 0.033,
+          "pi_away_H": 0.034,
           "pi_home_A": 0.029,
           "pi_away_A": 0.206,
           "home_form_5": 0.76,
@@ -14639,7 +14639,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.794,
+          "pi_home_H": 0.793,
           "pi_away_H": -0.705,
           "pi_home_A": 0.43,
           "pi_away_A": -0.131,
@@ -14905,14 +14905,14 @@
         "away": "Monza",
         "date": "2027-04-04",
         "prob": {
-          "H": 64.6,
-          "D": 21.6,
-          "A": 13.8
+          "H": 64.9,
+          "D": 21.5,
+          "A": 13.6
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.839,
-          "pi_away_H": -0.315,
+          "pi_home_H": 0.838,
+          "pi_away_H": -0.314,
           "pi_home_A": 0.311,
           "pi_away_A": 0.14,
           "home_form_5": 2.4,
@@ -14936,10 +14936,10 @@
           "away_corners_5": 4.4,
           "home_cards_5": 0.8,
           "away_cards_5": 1.0,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1366.911,
-          "elo_home_expect": 0.868,
-          "elo_away_expect": 0.132
+          "elo_home_expect": 0.874,
+          "elo_away_expect": 0.126
         },
         "bm": null,
         "bm_prob": null,
@@ -14950,9 +14950,9 @@
         "away": "Atalanta",
         "date": "2027-04-04",
         "prob": {
-          "H": 23.5,
-          "D": 27.9,
-          "A": 48.6
+          "H": 23.0,
+          "D": 27.6,
+          "A": 49.4
         },
         "pred": "A",
         "features": {
@@ -14961,30 +14961,30 @@
           "pi_home_A": -0.097,
           "pi_away_A": 0.604,
           "home_form_5": 0.32,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": -1.6,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
           "home_goals_scored_5": 1.0,
           "home_goals_conceded_5": 2.6,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 12.4,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 3.0,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 3.2,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 1.4,
           "away_cards_5": 1.8,
           "elo_home": 1425.799,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.437,
-          "elo_away_expect": 0.563
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.423,
+          "elo_away_expect": 0.577
         },
         "bm": null,
         "bm_prob": null,
@@ -15040,9 +15040,9 @@
         "away": "Napoli",
         "date": "2027-04-04",
         "prob": {
-          "H": 17.1,
-          "D": 21.3,
-          "A": 61.6
+          "H": 17.0,
+          "D": 22.0,
+          "A": 61.0
         },
         "pred": "A",
         "features": {
@@ -15063,18 +15063,18 @@
           "away_goals_conceded_5": 1.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 17.4,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 6.2,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 6.6,
           "home_cards_5": 1.8,
           "away_cards_5": 0.8,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1594.607,
-          "elo_home_expect": 0.427,
-          "elo_away_expect": 0.573
+          "elo_home_expect": 0.414,
+          "elo_away_expect": 0.586
         },
         "bm": null,
         "bm_prob": null,
@@ -15085,9 +15085,9 @@
         "away": "Lazio",
         "date": "2027-04-04",
         "prob": {
-          "H": 12.9,
-          "D": 20.9,
-          "A": 66.3
+          "H": 13.0,
+          "D": 20.7,
+          "A": 66.2
         },
         "pred": "A",
         "features": {
@@ -15097,29 +15097,29 @@
           "pi_away_A": 0.469,
           "home_form_5": 0.44,
           "away_form_5": 2.6,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": 2.0,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.2,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 2.8,
           "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 14.4,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 4.6,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 4.8,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 0.8,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1638.573,
-          "elo_home_expect": 0.291,
-          "elo_away_expect": 0.709
+          "elo_home_expect": 0.279,
+          "elo_away_expect": 0.721
         },
         "bm": null,
         "bm_prob": null,
@@ -15137,7 +15137,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.545,
-          "pi_away_H": -0.176,
+          "pi_away_H": -0.175,
           "pi_home_A": 0.38,
           "pi_away_A": 0.349,
           "home_form_5": 2.76,
@@ -15229,7 +15229,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.474,
-          "pi_away_H": -0.033,
+          "pi_away_H": -0.032,
           "pi_home_A": 0.029,
           "pi_away_A": 0.14,
           "home_form_5": 0.76,
@@ -15319,7 +15319,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.527,
-          "pi_away_H": 0.109,
+          "pi_away_H": 0.11,
           "pi_home_A": -0.153,
           "pi_away_A": 0.101,
           "home_form_5": 2.52,
@@ -15364,7 +15364,7 @@
         "pred": "A",
         "features": {
           "pi_home_H": -0.27,
-          "pi_away_H": 0.349,
+          "pi_away_H": 0.35,
           "pi_home_A": 0.036,
           "pi_away_A": 0.529,
           "home_form_5": 0.8,
@@ -15434,9 +15434,9 @@
           "home_cards_5": 1.0,
           "away_cards_5": 1.8,
           "elo_home": 1588.898,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.795,
-          "elo_away_expect": 0.205
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.804,
+          "elo_away_expect": 0.196
         },
         "bm": null,
         "bm_prob": null,
@@ -15492,9 +15492,9 @@
         "away": "Milan",
         "date": "2027-04-11",
         "prob": {
-          "H": 25.4,
-          "D": 27.4,
-          "A": 47.2
+          "H": 22.9,
+          "D": 26.0,
+          "A": 51.1
         },
         "pred": "A",
         "features": {
@@ -15503,30 +15503,30 @@
           "pi_home_A": 0.126,
           "pi_away_A": 0.557,
           "home_form_5": 0.76,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": -0.6,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.2,
           "home_goals_scored_5": 1.4,
           "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 17.2,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 5.4,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 6.2,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 1.8,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1455.56,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.349,
-          "elo_away_expect": 0.651
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.338,
+          "elo_away_expect": 0.662
         },
         "bm": null,
         "bm_prob": null,
@@ -15582,9 +15582,9 @@
         "away": "Atalanta",
         "date": "2027-04-11",
         "prob": {
-          "H": 26.9,
-          "D": 28.1,
-          "A": 45.0
+          "H": 26.3,
+          "D": 27.3,
+          "A": 46.4
         },
         "pred": "A",
         "features": {
@@ -15593,30 +15593,30 @@
           "pi_home_A": -0.013,
           "pi_away_A": 0.604,
           "home_form_5": 1.08,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": -0.2,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
           "home_goals_scored_5": 0.6,
           "home_goals_conceded_5": 0.8,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
-          "away_shots_5": 8.8,
-          "home_shots_t_5": 3.2,
-          "away_shots_t_5": 4.0,
-          "home_corners_5": 4.0,
-          "away_corners_5": 2.4,
+          "home_shots_5": 11.0,
+          "away_shots_5": 9.2,
+          "home_shots_t_5": 3.8,
+          "away_shots_t_5": 4.4,
+          "home_corners_5": 2.8,
+          "away_corners_5": 2.6,
           "home_cards_5": 1.8,
           "away_cards_5": 1.8,
-          "elo_home": 1478.23,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.512,
-          "elo_away_expect": 0.488
+          "elo_home": 1469.326,
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.485,
+          "elo_away_expect": 0.515
         },
         "bm": null,
         "bm_prob": null,
@@ -15629,9 +15629,9 @@
         "away": "Udinese",
         "date": "2027-04-18",
         "prob": {
-          "H": 62.6,
-          "D": 23.1,
-          "A": 14.3
+          "H": 63.2,
+          "D": 22.9,
+          "A": 13.9
         },
         "pred": "H",
         "features": {
@@ -15639,7 +15639,7 @@
           "pi_away_H": -0.199,
           "pi_home_A": 0.248,
           "pi_away_A": 0.193,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 0.64,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": -0.8,
@@ -15660,10 +15660,10 @@
           "away_corners_5": 4.2,
           "home_cards_5": 0.6,
           "away_cards_5": 1.4,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1438.158,
-          "elo_home_expect": 0.717,
-          "elo_away_expect": 0.283
+          "elo_home_expect": 0.729,
+          "elo_away_expect": 0.271
         },
         "bm": null,
         "bm_prob": null,
@@ -15719,13 +15719,13 @@
         "away": "Napoli",
         "date": "2027-04-18",
         "prob": {
-          "H": 41.1,
-          "D": 30.3,
-          "A": 28.6
+          "H": 41.4,
+          "D": 30.6,
+          "A": 28.1
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.272,
+          "pi_home_H": 0.271,
           "pi_away_H": 0.111,
           "pi_home_A": 0.311,
           "pi_away_A": 0.565,
@@ -15750,10 +15750,10 @@
           "away_corners_5": 6.6,
           "home_cards_5": 0.8,
           "away_cards_5": 0.8,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1594.607,
-          "elo_home_expect": 0.639,
-          "elo_away_expect": 0.361
+          "elo_home_expect": 0.651,
+          "elo_away_expect": 0.349
         },
         "bm": null,
         "bm_prob": null,
@@ -15770,7 +15770,7 @@
         },
         "pred": "A",
         "features": {
-          "pi_home_H": -0.463,
+          "pi_home_H": -0.464,
           "pi_away_H": 0.423,
           "pi_home_A": -0.084,
           "pi_away_A": 0.483,
@@ -15809,14 +15809,14 @@
         "away": "Cagliari",
         "date": "2027-04-18",
         "prob": {
-          "H": 54.1,
+          "H": 54.0,
           "D": 29.3,
-          "A": 16.6
+          "A": 16.7
         },
         "pred": "H",
         "features": {
           "pi_home_H": 0.506,
-          "pi_away_H": -0.207,
+          "pi_away_H": -0.206,
           "pi_home_A": 0.176,
           "pi_away_A": 0.114,
           "home_form_5": 1.6,
@@ -15841,9 +15841,9 @@
           "home_cards_5": 2.4,
           "away_cards_5": 1.4,
           "elo_home": 1546.559,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.683,
-          "elo_away_expect": 0.317
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.694,
+          "elo_away_expect": 0.306
         },
         "bm": null,
         "bm_prob": null,
@@ -15951,7 +15951,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.448,
-          "pi_away_H": -0.056,
+          "pi_away_H": -0.055,
           "pi_home_A": 0.38,
           "pi_away_A": 0.469,
           "home_form_5": 2.76,
@@ -16034,9 +16034,9 @@
         "away": "Lecce",
         "date": "2027-04-18",
         "prob": {
-          "H": 42.7,
-          "D": 33.4,
-          "A": 23.9
+          "H": 43.3,
+          "D": 33.6,
+          "A": 23.1
         },
         "pred": "H",
         "features": {
@@ -16066,9 +16066,9 @@
           "home_cards_5": 1.4,
           "away_cards_5": 1.8,
           "elo_home": 1425.799,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.603,
-          "elo_away_expect": 0.397
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.616,
+          "elo_away_expect": 0.384
         },
         "bm": null,
         "bm_prob": null,
@@ -16171,9 +16171,9 @@
         "away": "Milan",
         "date": "2027-04-25",
         "prob": {
-          "H": 18.7,
-          "D": 23.9,
-          "A": 57.5
+          "H": 18.2,
+          "D": 22.7,
+          "A": 59.2
         },
         "pred": "A",
         "features": {
@@ -16182,30 +16182,30 @@
           "pi_home_A": 0.019,
           "pi_away_A": 0.557,
           "home_form_5": 0.44,
-          "away_form_5": 2.04,
-          "home_goal_diff_5": -1.4,
-          "away_goal_diff_5": 0.6,
+          "away_form_5": 2.28,
+          "home_goal_diff_5": -0.8,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
-          "away_shots_5": 11.0,
-          "home_shots_t_5": 4.4,
-          "away_shots_t_5": 4.6,
-          "home_corners_5": 5.4,
-          "away_corners_5": 3.0,
-          "home_cards_5": 1.8,
-          "away_cards_5": 3.2,
-          "elo_home": 1418.453,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.302,
-          "elo_away_expect": 0.698
+          "home_shots_5": 16.0,
+          "away_shots_5": 13.2,
+          "home_shots_t_5": 5.4,
+          "away_shots_t_5": 5.2,
+          "home_corners_5": 7.0,
+          "away_corners_5": 4.2,
+          "home_cards_5": 2.2,
+          "away_cards_5": 2.8,
+          "elo_home": 1408.436,
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.28,
+          "elo_away_expect": 0.72
         },
         "bm": null,
         "bm_prob": null,
@@ -16267,7 +16267,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.502,
+          "pi_home_H": 0.501,
           "pi_away_H": -0.256,
           "pi_home_A": 0.477,
           "pi_away_A": 0.366,
@@ -16306,41 +16306,41 @@
         "away": "Atalanta",
         "date": "2027-04-25",
         "prob": {
-          "H": 22.6,
-          "D": 27.0,
-          "A": 50.3
+          "H": 22.4,
+          "D": 26.8,
+          "A": 50.8
         },
         "pred": "A",
         "features": {
           "pi_home_H": -0.117,
-          "pi_away_H": 0.424,
+          "pi_away_H": 0.425,
           "pi_home_A": 0.036,
           "pi_away_A": 0.604,
           "home_form_5": 0.8,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": -1.4,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
           "home_goals_scored_5": 0.8,
           "home_goals_conceded_5": 2.2,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 13.2,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 4.0,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 3.0,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 1.6,
           "away_cards_5": 1.8,
           "elo_home": 1425.246,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.436,
-          "elo_away_expect": 0.564
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.422,
+          "elo_away_expect": 0.578
         },
         "bm": null,
         "bm_prob": null,
@@ -16396,9 +16396,9 @@
         "away": "Monza",
         "date": "2027-04-25",
         "prob": {
-          "H": 43.3,
-          "D": 33.7,
-          "A": 23.0
+          "H": 42.9,
+          "D": 34.2,
+          "A": 22.9
         },
         "pred": "H",
         "features": {
@@ -16419,18 +16419,18 @@
           "away_goals_conceded_5": 3.0,
           "home_promoted": 0.0,
           "away_promoted": 1.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 12.2,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 5.4,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 4.4,
           "home_cards_5": 1.8,
           "away_cards_5": 1.0,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1366.911,
-          "elo_home_expect": 0.734,
-          "elo_away_expect": 0.266
+          "elo_home_expect": 0.724,
+          "elo_away_expect": 0.276
         },
         "bm": null,
         "bm_prob": null,
@@ -16493,7 +16493,7 @@
         "pred": "H",
         "features": {
           "pi_home_H": 0.213,
-          "pi_away_H": 0.112,
+          "pi_away_H": 0.113,
           "pi_home_A": 0.273,
           "pi_away_A": 0.529,
           "home_form_5": 2.6,
@@ -16578,41 +16578,41 @@
         "away": "Cagliari",
         "date": "2027-05-02",
         "prob": {
-          "H": 35.5,
-          "D": 32.3,
-          "A": 32.2
+          "H": 38.1,
+          "D": 30.4,
+          "A": 31.6
         },
         "pred": "H",
         "features": {
           "pi_home_H": 0.027,
-          "pi_away_H": -0.05,
+          "pi_away_H": -0.049,
           "pi_home_A": 0.019,
           "pi_away_A": 0.114,
           "home_form_5": 0.44,
           "away_form_5": 0.6,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": -1.6,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 0.8,
           "away_goals_conceded_5": 2.4,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 11.0,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 3.8,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 4.2,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 1.4,
-          "elo_home": 1418.453,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.508,
-          "elo_away_expect": 0.492
+          "elo_home": 1408.436,
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.506,
+          "elo_away_expect": 0.494
         },
         "bm": null,
         "bm_prob": null,
@@ -16758,11 +16758,11 @@
         "away": "Lazio",
         "date": "2027-05-02",
         "prob": {
-          "H": 34.3,
-          "D": 30.8,
-          "A": 34.8
+          "H": 34.8,
+          "D": 30.5,
+          "A": 34.7
         },
-        "pred": "A",
+        "pred": "H",
         "features": {
           "pi_home_H": 0.429,
           "pi_away_H": 0.014,
@@ -16789,10 +16789,10 @@
           "away_corners_5": 4.8,
           "home_cards_5": 0.8,
           "away_cards_5": 0.8,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1638.573,
-          "elo_home_expect": 0.579,
-          "elo_away_expect": 0.421
+          "elo_home_expect": 0.591,
+          "elo_away_expect": 0.409
         },
         "bm": null,
         "bm_prob": null,
@@ -16809,7 +16809,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.235,
+          "pi_home_H": 0.234,
           "pi_away_H": -0.072,
           "pi_home_A": 0.029,
           "pi_away_A": 0.101,
@@ -16893,17 +16893,17 @@
         "away": "Juventus",
         "date": "2027-05-02",
         "prob": {
-          "H": 39.8,
-          "D": 29.5,
-          "A": 30.7
+          "H": 41.0,
+          "D": 29.7,
+          "A": 29.4
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.272,
-          "pi_away_H": 0.091,
+          "pi_home_H": 0.271,
+          "pi_away_H": 0.092,
           "pi_home_A": 0.248,
           "pi_away_A": 0.483,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 1.16,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": -0.6,
@@ -16924,10 +16924,10 @@
           "away_corners_5": 7.2,
           "home_cards_5": 0.6,
           "away_cards_5": 1.0,
-          "elo_home": 1534.645,
+          "elo_home": 1544.662,
           "elo_away": 1588.898,
-          "elo_home_expect": 0.515,
-          "elo_away_expect": 0.485
+          "elo_home_expect": 0.53,
+          "elo_away_expect": 0.47
         },
         "bm": null,
         "bm_prob": null,
@@ -17030,9 +17030,9 @@
         "away": "Atalanta",
         "date": "2027-05-09",
         "prob": {
-          "H": 38.9,
-          "D": 26.3,
-          "A": 34.8
+          "H": 37.8,
+          "D": 26.4,
+          "A": 35.8
         },
         "pred": "H",
         "features": {
@@ -17041,30 +17041,30 @@
           "pi_home_A": -0.153,
           "pi_away_A": 0.604,
           "home_form_5": 2.52,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": 2.6,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.2,
           "home_goals_scored_5": 3.2,
           "home_goals_conceded_5": 0.6,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 1.0,
           "away_promoted": 0.0,
           "home_shots_5": 22.2,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 8.6,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 7.8,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 1.0,
           "away_cards_5": 1.8,
           "elo_home": 1485.025,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.522,
-          "elo_away_expect": 0.478
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.508,
+          "elo_away_expect": 0.492
         },
         "bm": null,
         "bm_prob": null,
@@ -17127,7 +17127,7 @@
         "pred": "A",
         "features": {
           "pi_home_H": -0.14,
-          "pi_away_H": 0.31,
+          "pi_away_H": 0.311,
           "pi_home_A": 0.029,
           "pi_away_A": 0.483,
           "home_form_5": 0.76,
@@ -17242,9 +17242,9 @@
           "home_cards_5": 0.8,
           "away_cards_5": 1.8,
           "elo_home": 1715.796,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.89,
-          "elo_away_expect": 0.11
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.895,
+          "elo_away_expect": 0.105
         },
         "bm": null,
         "bm_prob": null,
@@ -17345,9 +17345,9 @@
         "away": "Cagliari",
         "date": "2027-05-09",
         "prob": {
-          "H": 46.1,
+          "H": 46.3,
           "D": 30.7,
-          "A": 23.2
+          "A": 23.0
         },
         "pred": "H",
         "features": {
@@ -17377,9 +17377,9 @@
           "home_cards_5": 2.2,
           "away_cards_5": 1.4,
           "elo_home": 1479.689,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.594,
-          "elo_away_expect": 0.406
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.607,
+          "elo_away_expect": 0.393
         },
         "bm": null,
         "bm_prob": null,
@@ -17390,41 +17390,41 @@
         "away": "Milan",
         "date": "2027-05-09",
         "prob": {
-          "H": 17.7,
-          "D": 24.4,
-          "A": 57.9
+          "H": 15.9,
+          "D": 23.2,
+          "A": 61.0
         },
         "pred": "A",
         "features": {
           "pi_home_H": -0.18,
-          "pi_away_H": 0.377,
+          "pi_away_H": 0.378,
           "pi_home_A": 0.036,
           "pi_away_A": 0.557,
           "home_form_5": 0.8,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": -1.4,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
           "home_goals_scored_5": 0.8,
           "home_goals_conceded_5": 2.2,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 13.2,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 4.0,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 3.0,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 1.6,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1425.246,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.311,
-          "elo_away_expect": 0.689
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.3,
+          "elo_away_expect": 0.7
         },
         "bm": null,
         "bm_prob": null,
@@ -17437,9 +17437,9 @@
         "away": "Roma",
         "date": "2027-05-16",
         "prob": {
-          "H": 23.4,
+          "H": 24.1,
           "D": 30.6,
-          "A": 46.0
+          "A": 45.3
         },
         "pred": "A",
         "features": {
@@ -17468,10 +17468,10 @@
           "away_corners_5": 6.6,
           "home_cards_5": 0.8,
           "away_cards_5": 2.0,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1678.748,
-          "elo_home_expect": 0.522,
-          "elo_away_expect": 0.478
+          "elo_home_expect": 0.534,
+          "elo_away_expect": 0.466
         },
         "bm": null,
         "bm_prob": null,
@@ -17482,9 +17482,9 @@
         "away": "Torino",
         "date": "2027-05-16",
         "prob": {
-          "H": 38.8,
-          "D": 34.2,
-          "A": 26.9
+          "H": 38.4,
+          "D": 34.0,
+          "A": 27.6
         },
         "pred": "H",
         "features": {
@@ -17505,18 +17505,18 @@
           "away_goals_conceded_5": 1.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 10.8,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 3.0,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 5.0,
           "home_cards_5": 1.8,
           "away_cards_5": 1.8,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1461.151,
-          "elo_home_expect": 0.616,
-          "elo_away_expect": 0.384
+          "elo_home_expect": 0.604,
+          "elo_away_expect": 0.396
         },
         "bm": null,
         "bm_prob": null,
@@ -17713,7 +17713,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.585,
+          "pi_home_H": 0.584,
           "pi_away_H": -0.224,
           "pi_home_A": 0.273,
           "pi_away_A": 0.193,
@@ -17752,9 +17752,9 @@
         "away": "Fiorentina",
         "date": "2027-05-16",
         "prob": {
-          "H": 31.3,
-          "D": 30.9,
-          "A": 37.8
+          "H": 33.4,
+          "D": 29.0,
+          "A": 37.5
         },
         "pred": "A",
         "features": {
@@ -17764,29 +17764,29 @@
           "pi_away_A": 0.366,
           "home_form_5": 0.44,
           "away_form_5": 0.76,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": -0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 1.2,
           "away_goals_conceded_5": 2.0,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 11.8,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 4.4,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 3.8,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 2.4,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1455.56,
-          "elo_home_expect": 0.54,
-          "elo_away_expect": 0.46
+          "elo_home_expect": 0.526,
+          "elo_away_expect": 0.474
         },
         "bm": null,
         "bm_prob": null,
@@ -17842,9 +17842,9 @@
         "away": "Atalanta",
         "date": "2027-05-16",
         "prob": {
-          "H": 60.0,
-          "D": 23.2,
-          "A": 16.8
+          "H": 59.1,
+          "D": 23.4,
+          "A": 17.5
         },
         "pred": "H",
         "features": {
@@ -17853,30 +17853,30 @@
           "pi_home_A": 0.4,
           "pi_away_A": 0.604,
           "home_form_5": 2.52,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": 1.6,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.25,
           "home_goals_scored_5": 1.6,
           "home_goals_conceded_5": 0.0,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 16.0,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 5.6,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 6.8,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 1.4,
           "away_cards_5": 1.8,
           "elo_home": 1644.462,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.732,
-          "elo_away_expect": 0.268
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.721,
+          "elo_away_expect": 0.279
         },
         "bm": null,
         "bm_prob": null,
@@ -17889,9 +17889,9 @@
         "away": "Bologna",
         "date": "2027-05-23",
         "prob": {
-          "H": 28.8,
-          "D": 30.0,
-          "A": 41.2
+          "H": 28.5,
+          "D": 29.8,
+          "A": 41.7
         },
         "pred": "A",
         "features": {
@@ -17934,9 +17934,9 @@
         "away": "Milan",
         "date": "2027-05-23",
         "prob": {
-          "H": 16.3,
-          "D": 22.5,
-          "A": 61.3
+          "H": 14.5,
+          "D": 20.8,
+          "A": 64.7
         },
         "pred": "A",
         "features": {
@@ -17945,30 +17945,30 @@
           "pi_home_A": -0.084,
           "pi_away_A": 0.557,
           "home_form_5": 1.16,
-          "away_form_5": 2.04,
+          "away_form_5": 2.28,
           "home_goal_diff_5": -0.4,
-          "away_goal_diff_5": 0.6,
+          "away_goal_diff_5": 0.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.0,
           "home_goals_scored_5": 0.6,
           "home_goals_conceded_5": 1.0,
           "away_goals_scored_5": 1.6,
-          "away_goals_conceded_5": 1.0,
+          "away_goals_conceded_5": 0.8,
           "home_promoted": 1.0,
           "away_promoted": 0.0,
           "home_shots_5": 13.4,
-          "away_shots_5": 11.0,
+          "away_shots_5": 13.2,
           "home_shots_t_5": 4.6,
-          "away_shots_t_5": 4.6,
+          "away_shots_t_5": 5.2,
           "home_corners_5": 3.2,
-          "away_corners_5": 3.0,
+          "away_corners_5": 4.2,
           "home_cards_5": 2.4,
-          "away_cards_5": 3.2,
+          "away_cards_5": 2.8,
           "elo_home": 1377.366,
-          "elo_away": 1628.697,
-          "elo_home_expect": 0.255,
-          "elo_away_expect": 0.745
+          "elo_away": 1637.601,
+          "elo_home_expect": 0.245,
+          "elo_away_expect": 0.755
         },
         "bm": null,
         "bm_prob": null,
@@ -17979,14 +17979,14 @@
         "away": "Cagliari",
         "date": "2027-05-23",
         "prob": {
-          "H": 51.3,
-          "D": 25.2,
-          "A": 23.5
+          "H": 51.2,
+          "D": 25.7,
+          "A": 23.1
         },
         "pred": "H",
         "features": {
           "pi_home_H": 0.642,
-          "pi_away_H": 0.122,
+          "pi_away_H": 0.123,
           "pi_home_A": -0.153,
           "pi_away_A": 0.114,
           "home_form_5": 2.52,
@@ -18011,9 +18011,9 @@
           "home_cards_5": 1.0,
           "away_cards_5": 1.4,
           "elo_home": 1485.025,
-          "elo_away": 1478.23,
-          "elo_home_expect": 0.602,
-          "elo_away_expect": 0.398
+          "elo_away": 1469.326,
+          "elo_home_expect": 0.614,
+          "elo_away_expect": 0.386
         },
         "bm": null,
         "bm_prob": null,
@@ -18075,7 +18075,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.647,
+          "pi_home_H": 0.646,
           "pi_away_H": -0.13,
           "pi_home_A": 0.126,
           "pi_away_A": 0.14,
@@ -18114,17 +18114,17 @@
         "away": "Lecce",
         "date": "2027-05-23",
         "prob": {
-          "H": 68.1,
-          "D": 21.0,
-          "A": 10.9
+          "H": 69.1,
+          "D": 20.5,
+          "A": 10.3
         },
         "pred": "H",
         "features": {
           "pi_home_H": 0.729,
-          "pi_away_H": -0.522,
+          "pi_away_H": -0.521,
           "pi_home_A": 0.248,
           "pi_away_A": -0.13,
-          "home_form_5": 1.08,
+          "home_form_5": 1.24,
           "away_form_5": 0.56,
           "home_goal_diff_5": -0.4,
           "away_goal_diff_5": -1.4,
@@ -18145,10 +18145,10 @@
           "away_corners_5": 3.6,
           "home_cards_5": 0.6,
           "away_cards_5": 1.8,
-          "elo_home": 1534.645,
-          "elo_away": 1418.453,
-          "elo_home_expect": 0.739,
-          "elo_away_expect": 0.261
+          "elo_home": 1544.662,
+          "elo_away": 1408.436,
+          "elo_home_expect": 0.761,
+          "elo_away_expect": 0.239
         },
         "bm": null,
         "bm_prob": null,
@@ -18210,8 +18210,8 @@
         },
         "pred": "A",
         "features": {
-          "pi_home_H": -0.346,
-          "pi_away_H": 0.303,
+          "pi_home_H": -0.347,
+          "pi_away_H": 0.304,
           "pi_home_A": 0.036,
           "pi_away_A": 0.483,
           "home_form_5": 0.8,
@@ -18255,7 +18255,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.321,
+          "pi_home_H": 0.32,
           "pi_away_H": 0.005,
           "pi_home_A": 0.38,
           "pi_away_A": 0.529,
@@ -18300,7 +18300,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.689,
+          "pi_home_H": 0.688,
           "pi_away_H": -0.116,
           "pi_home_A": 0.441,
           "pi_away_A": 0.469,
@@ -18341,41 +18341,41 @@
         "away": "Venezia",
         "date": "2027-05-30",
         "prob": {
-          "H": 46.9,
-          "D": 33.5,
-          "A": 19.6
+          "H": 50.0,
+          "D": 30.5,
+          "A": 19.5
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.099,
+          "pi_home_H": 0.098,
           "pi_away_H": -0.294,
           "pi_home_A": 0.019,
           "pi_away_A": -0.131,
           "home_form_5": 0.44,
           "away_form_5": 0.32,
-          "home_goal_diff_5": -1.4,
+          "home_goal_diff_5": -0.8,
           "away_goal_diff_5": -1.8,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.667,
-          "home_goals_scored_5": 1.0,
-          "home_goals_conceded_5": 2.4,
+          "home_goals_scored_5": 1.2,
+          "home_goals_conceded_5": 2.0,
           "away_goals_scored_5": 0.6,
           "away_goals_conceded_5": 2.4,
           "home_promoted": 0.0,
           "away_promoted": 1.0,
-          "home_shots_5": 13.4,
+          "home_shots_5": 16.0,
           "away_shots_5": 14.6,
-          "home_shots_t_5": 4.4,
+          "home_shots_t_5": 5.4,
           "away_shots_t_5": 3.0,
-          "home_corners_5": 5.4,
+          "home_corners_5": 7.0,
           "away_corners_5": 4.4,
-          "home_cards_5": 1.8,
+          "home_cards_5": 2.2,
           "away_cards_5": 1.6,
-          "elo_home": 1418.453,
+          "elo_home": 1408.436,
           "elo_away": 1377.366,
-          "elo_home_expect": 0.648,
-          "elo_away_expect": 0.352
+          "elo_home_expect": 0.635,
+          "elo_away_expect": 0.365
         },
         "bm": null,
         "bm_prob": null,
@@ -18417,10 +18417,10 @@
           "away_corners_5": 4.2,
           "home_cards_5": 0.8,
           "away_cards_5": 1.4,
-          "elo_home": 1628.697,
+          "elo_home": 1637.601,
           "elo_away": 1438.158,
-          "elo_home_expect": 0.813,
-          "elo_away_expect": 0.187
+          "elo_home_expect": 0.821,
+          "elo_away_expect": 0.179
         },
         "bm": null,
         "bm_prob": null,
@@ -18482,7 +18482,7 @@
         },
         "pred": "A",
         "features": {
-          "pi_home_H": 0.181,
+          "pi_home_H": 0.18,
           "pi_away_H": 0.199,
           "pi_home_A": -0.137,
           "pi_away_A": 0.206,
@@ -18566,14 +18566,14 @@
         "away": "Roma",
         "date": "2027-05-30",
         "prob": {
-          "H": 10.2,
-          "D": 18.0,
-          "A": 71.8
+          "H": 10.3,
+          "D": 18.4,
+          "A": 71.2
         },
         "pred": "A",
         "features": {
-          "pi_home_H": -0.122,
-          "pi_away_H": 0.445,
+          "pi_home_H": -0.123,
+          "pi_away_H": 0.446,
           "pi_home_A": -0.013,
           "pi_away_A": 0.577,
           "home_form_5": 1.08,
@@ -18589,18 +18589,18 @@
           "away_goals_conceded_5": 1.2,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
-          "home_shots_5": 10.4,
+          "home_shots_5": 11.0,
           "away_shots_5": 16.0,
-          "home_shots_t_5": 3.2,
+          "home_shots_t_5": 3.8,
           "away_shots_t_5": 5.8,
-          "home_corners_5": 4.0,
+          "home_corners_5": 2.8,
           "away_corners_5": 6.6,
           "home_cards_5": 1.8,
           "away_cards_5": 2.0,
-          "elo_home": 1478.23,
+          "elo_home": 1469.326,
           "elo_away": 1678.748,
-          "elo_home_expect": 0.314,
-          "elo_away_expect": 0.686
+          "elo_home_expect": 0.303,
+          "elo_away_expect": 0.697
         },
         "bm": null,
         "bm_prob": null,
@@ -18701,9 +18701,9 @@
         "away": "Atalanta",
         "date": "2027-05-30",
         "prob": {
-          "H": 59.3,
+          "H": 59.1,
           "D": 23.5,
-          "A": 17.2
+          "A": 17.3
         },
         "pred": "H",
         "features": {
@@ -18712,30 +18712,30 @@
           "pi_home_A": 0.43,
           "pi_away_A": 0.604,
           "home_form_5": 1.96,
-          "away_form_5": 0.96,
+          "away_form_5": 1.48,
           "home_goal_diff_5": 1.0,
-          "away_goal_diff_5": -0.6,
+          "away_goal_diff_5": -0.2,
           "home_rest_days": 7.0,
           "away_rest_days": 7.0,
           "h2h_home_winrate": 0.4,
           "home_goals_scored_5": 1.8,
           "home_goals_conceded_5": 0.8,
-          "away_goals_scored_5": 1.2,
-          "away_goals_conceded_5": 1.8,
+          "away_goals_scored_5": 1.4,
+          "away_goals_conceded_5": 1.6,
           "home_promoted": 0.0,
           "away_promoted": 0.0,
           "home_shots_5": 17.0,
-          "away_shots_5": 8.8,
+          "away_shots_5": 9.2,
           "home_shots_t_5": 7.2,
-          "away_shots_t_5": 4.0,
+          "away_shots_t_5": 4.4,
           "home_corners_5": 6.4,
-          "away_corners_5": 2.4,
+          "away_corners_5": 2.6,
           "home_cards_5": 1.6,
           "away_cards_5": 1.8,
           "elo_home": 1594.607,
-          "elo_away": 1534.645,
-          "elo_home_expect": 0.672,
-          "elo_away_expect": 0.328
+          "elo_away": 1544.662,
+          "elo_home_expect": 0.66,
+          "elo_away_expect": 0.34
         },
         "bm": null,
         "bm_prob": null,
@@ -18752,7 +18752,7 @@
         },
         "pred": "H",
         "features": {
-          "pi_home_H": 0.458,
+          "pi_home_H": 0.457,
           "pi_away_H": -0.334,
           "pi_home_A": 0.176,
           "pi_away_A": -0.014,

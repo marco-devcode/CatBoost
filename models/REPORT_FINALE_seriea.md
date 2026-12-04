@@ -1,6 +1,6 @@
 # 🏆 Report Finale — CatBoost Serie A Match Prediction
 
-**Data**: 2026-11-30 18:17
+**Data**: 2026-12-04 06:40
 **Modello migliore**: Baseline (Pi-Rating + FE) — Serie A (`v1_baseline`)
 
 ---
@@ -9,7 +9,7 @@
 
 | Modello | Feature | RPS ↓ | Accuracy |
 |---------|---------|-------|----------|
-| Baseline (Pi-Rating + FE) — Serie A | 29 | 0.1281 | 56.92% ◄ **BEST**|
+| Baseline (Pi-Rating + FE) — Serie A | 29 | 0.1279 | 57.09% ◄ **BEST**|
 
 ---
 
@@ -17,11 +17,11 @@
 
 | Metrica | Valore | Note |
 |---------|--------|------|
-| **Accuracy** | 0.5692 | Target > 0.52 |
-| **RPS** | 0.1281 | Più basso = meglio |
+| **Accuracy** | 0.5709 | Target > 0.52 |
+| **RPS** | 0.1279 | Più basso = meglio |
 | **Recall Home Win** | 81.43% | |
 | **Recall Draw** | 2.48% | Classe più difficile |
-| **Recall Away Win** | 65.14% | |
+| **Recall Away Win** | 65.54% | |
 
 ---
 
@@ -29,8 +29,8 @@
 
 | | RPS ↓ | Accuracy |
 |--|-------|----------|
-| **CatBoost (v1_baseline)** | 0.1281 | 56.92% |
-| **Bet365** | 0.1283 | 56.32% |
+| **CatBoost (v1_baseline)** | 0.1279 | 57.09% |
+| **Bet365** | 0.1281 | 56.50% |
 | **Delta** | +0.0001 ✅ | +0.0059 ✅ |
 
 ---
@@ -78,11 +78,11 @@
 
            H     0.5607    0.8143    0.6641       210
            D     0.6000    0.0248    0.0476       121
-           A     0.5816    0.6514    0.6146       175
+           A     0.5859    0.6554    0.6187       177
 
-    accuracy                         0.5692       506
-   macro avg     0.5808    0.4968    0.4421       506
-weighted avg     0.5773    0.5692    0.4995       506
+    accuracy                         0.5709       508
+   macro avg     0.5822    0.4981    0.4435       508
+weighted avg     0.5788    0.5709    0.5014       508
 
 ```
 

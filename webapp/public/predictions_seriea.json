@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-06T04:23:55",
+    "last_update": "2026-12-07T04:46:15",
     "league": "seriea",
     "league_name": "Serie A",
     "stagione": "2627",
@@ -7553,9 +7553,9 @@
         "away": "Parma",
         "date": "2026-12-06",
         "prob": {
-          "H": 79.0,
-          "D": 14.5,
-          "A": 6.4
+          "H": 66.2,
+          "D": 21.2,
+          "A": 12.6
         },
         "pred": "H",
         "features": {
@@ -7589,16 +7589,8 @@
           "elo_home_expect": 0.832,
           "elo_away_expect": 0.168
         },
-        "bm": {
-          "H": 1.23,
-          "D": 6.68,
-          "A": 12.53
-        },
-        "bm_prob": {
-          "H": 79.9,
-          "D": 13.6,
-          "A": 6.6
-        },
+        "bm": null,
+        "bm_prob": null,
         "kelly": null
       },
       {
@@ -7651,9 +7643,9 @@
         "away": "Atalanta",
         "date": "2026-12-06",
         "prob": {
-          "H": 48.1,
-          "D": 24.3,
-          "A": 27.6
+          "H": 54.8,
+          "D": 25.2,
+          "A": 20.0
         },
         "pred": "H",
         "features": {
@@ -7687,16 +7679,8 @@
           "elo_home_expect": 0.714,
           "elo_away_expect": 0.286
         },
-        "bm": {
-          "H": 2.03,
-          "D": 3.99,
-          "A": 3.48
-        },
-        "bm_prob": {
-          "H": 48.2,
-          "D": 24.0,
-          "A": 27.7
-        },
+        "bm": null,
+        "bm_prob": null,
         "kelly": null
       },
       {
@@ -7884,9 +7868,9 @@
         "away": "Udinese",
         "date": "2026-12-06",
         "prob": {
-          "H": 66.1,
-          "D": 21.5,
-          "A": 12.4
+          "H": 65.6,
+          "D": 22.7,
+          "A": 11.7
         },
         "pred": "H",
         "features": {
@@ -7920,16 +7904,8 @@
           "elo_home_expect": 0.776,
           "elo_away_expect": 0.224
         },
-        "bm": {
-          "H": 1.46,
-          "D": 4.7,
-          "A": 7.38
-        },
-        "bm_prob": {
-          "H": 67.4,
-          "D": 20.2,
-          "A": 12.4
-        },
+        "bm": null,
+        "bm_prob": null,
         "kelly": null
       },
       {
@@ -7937,9 +7913,9 @@
         "away": "Torino",
         "date": "2026-12-06",
         "prob": {
-          "H": 41.3,
-          "D": 32.6,
-          "A": 26.1
+          "H": 43.3,
+          "D": 32.3,
+          "A": 24.4
         },
         "pred": "H",
         "features": {
@@ -7973,22 +7949,9 @@
           "elo_home_expect": 0.618,
           "elo_away_expect": 0.382
         },
-        "bm": {
-          "H": 2.3,
-          "D": 3.12,
-          "A": 3.63
-        },
-        "bm_prob": {
-          "H": 42.5,
-          "D": 31.0,
-          "A": 26.5
-        },
-        "kelly": {
-          "pick": "D",
-          "model_p": 0.326,
-          "odd": 3.12,
-          "stake_pct": 0.16
-        }
+        "bm": null,
+        "bm_prob": null,
+        "kelly": null
       }
     ],
     "15": [
@@ -7997,9 +7960,9 @@
         "away": "Roma",
         "date": "2026-12-13",
         "prob": {
-          "H": 25.3,
-          "D": 27.1,
-          "A": 47.7
+          "H": 26.8,
+          "D": 26.1,
+          "A": 47.2
         },
         "pred": "A",
         "features": {
@@ -8034,16 +7997,21 @@
           "elo_away_expect": 0.464
         },
         "bm": {
-          "H": 3.57,
-          "D": 3.46,
-          "A": 2.09
+          "H": 3.42,
+          "D": 3.63,
+          "A": 2.13
         },
         "bm_prob": {
-          "H": 26.4,
-          "D": 27.3,
-          "A": 46.3
+          "H": 28.0,
+          "D": 26.3,
+          "A": 45.7
         },
-        "kelly": null
+        "kelly": {
+          "pick": "A",
+          "model_p": 0.472,
+          "odd": 2.13,
+          "stake_pct": 0.17
+        }
       },
       {
         "home": "Atalanta",
@@ -8140,9 +8108,9 @@
         "away": "Torino",
         "date": "2026-12-13",
         "prob": {
-          "H": 80.3,
-          "D": 12.4,
-          "A": 7.3
+          "H": 80.1,
+          "D": 12.5,
+          "A": 7.4
         },
         "pred": "H",
         "features": {
@@ -8177,13 +8145,13 @@
           "elo_away_expect": 0.137
         },
         "bm": {
-          "H": 1.22,
-          "D": 6.88,
-          "A": 10.43
+          "H": 1.23,
+          "D": 7.08,
+          "A": 10.93
         },
         "bm_prob": {
-          "H": 79.9,
-          "D": 12.5,
+          "H": 79.8,
+          "D": 12.6,
           "A": 7.6
         },
         "kelly": null
@@ -8238,9 +8206,9 @@
         "away": "Fiorentina",
         "date": "2026-12-13",
         "prob": {
-          "H": 18.6,
-          "D": 24.4,
-          "A": 57.0
+          "H": 18.5,
+          "D": 24.8,
+          "A": 56.7
         },
         "pred": "A",
         "features": {
@@ -8275,14 +8243,14 @@
           "elo_away_expect": 0.45
         },
         "bm": {
-          "H": 4.7,
+          "H": 4.78,
           "D": 4.05,
-          "A": 1.69
+          "A": 1.71
         },
         "bm_prob": {
           "H": 19.6,
-          "D": 23.0,
-          "A": 57.5
+          "D": 23.3,
+          "A": 57.1
         },
         "kelly": null
       },
@@ -8426,9 +8394,9 @@
         "away": "Milan",
         "date": "2026-12-13",
         "prob": {
-          "H": 42.8,
-          "D": 27.1,
-          "A": 30.1
+          "H": 43.0,
+          "D": 26.8,
+          "A": 30.2
         },
         "pred": "H",
         "features": {
@@ -8463,14 +8431,14 @@
           "elo_away_expect": 0.468
         },
         "bm": {
-          "H": 2.28,
-          "D": 3.47,
-          "A": 3.13
+          "H": 2.29,
+          "D": 3.55,
+          "A": 3.16
         },
         "bm_prob": {
-          "H": 42.3,
-          "D": 27.3,
-          "A": 30.4
+          "H": 42.5,
+          "D": 27.0,
+          "A": 30.5
         },
         "kelly": null
       }
@@ -8481,9 +8449,9 @@
         "away": "Cagliari",
         "date": "2026-12-20",
         "prob": {
-          "H": 47.4,
-          "D": 30.5,
-          "A": 22.1
+          "H": 43.8,
+          "D": 32.3,
+          "A": 23.9
         },
         "pred": "H",
         "features": {
@@ -8517,9 +8485,22 @@
           "elo_home_expect": 0.581,
           "elo_away_expect": 0.419
         },
-        "bm": null,
-        "bm_prob": null,
-        "kelly": null
+        "bm": {
+          "H": 2.13,
+          "D": 3.14,
+          "A": 3.83
+        },
+        "bm_prob": {
+          "H": 45.3,
+          "D": 30.2,
+          "A": 24.5
+        },
+        "kelly": {
+          "pick": "D",
+          "model_p": 0.323,
+          "odd": 3.14,
+          "stake_pct": 0.13
+        }
       },
       {
         "home": "Lecce",
@@ -8571,9 +8552,9 @@
         "away": "Udinese",
         "date": "2026-12-20",
         "prob": {
-          "H": 45.0,
-          "D": 32.2,
-          "A": 22.7
+          "H": 42.5,
+          "D": 29.9,
+          "A": 27.6
         },
         "pred": "H",
         "features": {
@@ -8607,20 +8588,33 @@
           "elo_home_expect": 0.649,
           "elo_away_expect": 0.351
         },
-        "bm": null,
-        "bm_prob": null,
-        "kelly": null
+        "bm": {
+          "H": 2.19,
+          "D": 3.38,
+          "A": 3.4
+        },
+        "bm_prob": {
+          "H": 44.1,
+          "D": 28.0,
+          "A": 27.9
+        },
+        "kelly": {
+          "pick": "D",
+          "model_p": 0.299,
+          "odd": 3.38,
+          "stake_pct": 0.09
+        }
       },
       {
         "home": "Fiorentina",
         "away": "Bologna",
         "date": "2026-12-20",
         "prob": {
-          "H": 28.1,
-          "D": 29.2,
-          "A": 42.7
+          "H": 40.3,
+          "D": 29.4,
+          "A": 30.3
         },
-        "pred": "A",
+        "pred": "H",
         "features": {
           "pi_home_H": 0.333,
           "pi_away_H": 0.08,
@@ -8652,8 +8646,16 @@
           "elo_home_expect": 0.463,
           "elo_away_expect": 0.537
         },
-        "bm": null,
-        "bm_prob": null,
+        "bm": {
+          "H": 2.35,
+          "D": 3.31,
+          "A": 3.13
+        },
+        "bm_prob": {
+          "H": 41.0,
+          "D": 28.6,
+          "A": 30.4
+        },
         "kelly": null
       },
       {
@@ -8661,9 +8663,9 @@
         "away": "Monza",
         "date": "2026-12-20",
         "prob": {
-          "H": 41.3,
-          "D": 32.2,
-          "A": 26.4
+          "H": 40.2,
+          "D": 29.2,
+          "A": 30.6
         },
         "pred": "H",
         "features": {
@@ -8697,9 +8699,22 @@
           "elo_home_expect": 0.607,
           "elo_away_expect": 0.393
         },
-        "bm": null,
-        "bm_prob": null,
-        "kelly": null
+        "bm": {
+          "H": 2.29,
+          "D": 3.48,
+          "A": 3.1
+        },
+        "bm_prob": {
+          "H": 42.1,
+          "D": 27.2,
+          "A": 30.7
+        },
+        "kelly": {
+          "pick": "D",
+          "model_p": 0.292,
+          "odd": 3.48,
+          "stake_pct": 0.13
+        }
       },
       {
         "home": "Frosinone",
@@ -8886,11 +8901,11 @@
         "away": "Napoli",
         "date": "2026-12-20",
         "prob": {
-          "H": 37.0,
-          "D": 29.5,
-          "A": 33.5
+          "H": 32.7,
+          "D": 25.0,
+          "A": 42.3
         },
-        "pred": "H",
+        "pred": "A",
         "features": {
           "pi_home_H": 0.318,
           "pi_away_H": 0.174,
@@ -8922,8 +8937,16 @@
           "elo_home_expect": 0.522,
           "elo_away_expect": 0.478
         },
-        "bm": null,
-        "bm_prob": null,
+        "bm": {
+          "H": 2.89,
+          "D": 3.85,
+          "A": 2.27
+        },
+        "bm_prob": {
+          "H": 33.1,
+          "D": 24.4,
+          "A": 42.5
+        },
         "kelly": null
       }
     ],

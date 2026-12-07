@@ -1,6 +1,6 @@
 # 🏆 Report Finale — CatBoost Eredivisie Match Prediction
 
-**Data**: 2026-12-04 06:43
+**Data**: 2026-12-07 18:24
 **Modello migliore**: Baseline (Pi-Rating + FE) — Eredivisie (`v1_baseline`)
 
 ---
@@ -31,7 +31,7 @@
 |--|-------|----------|
 | **CatBoost (v1_baseline)** | 0.1318 | 52.33% |
 | **Bet365** | 0.1319 | 52.33% |
-| **Delta** | +0.0001 ✅ | +0.0000 ⚠️ |
+| **Delta** | +0.0000 ✅ | +0.0000 ⚠️ |
 
 ---
 
@@ -45,12 +45,12 @@
 
 | Metrica | Valore |
 |---------|--------|
-| Scommesse piazzate | 125 |
+| Scommesse piazzate | 128 |
 | Bankroll iniziale | €1000 |
-| Bankroll finale | €1079.28 |
-| Profitto | €+79.28 |
-| ROI | +7.9% |
-| Stake totale | 63.8% del bankroll |
+| Bankroll finale | €1056.71 |
+| Profitto | €+56.71 |
+| ROI | +5.7% |
+| Stake totale | 70.1% del bankroll |
 
 ![Kelly Simulation](kelly_simulation.png)
 
@@ -64,8 +64,8 @@
 
 | Flag | mean |SHAP| | Rank su 29 feature |
 |------|-------------|------|
-| home_promoted | 0.002195 | 16/29 |
-| away_promoted | 0.002701 | 17/29 |
+| home_promoted | 0.002215 | 16/29 |
+| away_promoted | 0.002189 | 17/29 |
 
 ![SHAP Summary](shap_summary.png)
 
@@ -76,13 +76,13 @@
 ```
               precision    recall  f1-score   support
 
-           H     0.5073    0.7898    0.6178       176
+           H     0.5110    0.7898    0.6205       176
            D     0.0000    0.0000    0.0000       114
-           A     0.5513    0.6143    0.5811       140
+           A     0.5443    0.6143    0.5772       140
 
     accuracy                         0.5233       430
-   macro avg     0.3529    0.4680    0.3996       430
-weighted avg     0.3871    0.5233    0.4420       430
+   macro avg     0.3518    0.4680    0.3992       430
+weighted avg     0.3864    0.5233    0.4419       430
 
 ```
 

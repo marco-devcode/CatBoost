@@ -61,11 +61,11 @@
   "beats_bookmaker_rps": true,
   "kelly": {
     "bankroll_iniziale": 1000.0,
-    "bankroll_finale": 1021.56,
-    "profitto": 21.56,
-    "roi_pct": 2.16,
-    "scommesse": 68,
-    "stake_totale_pct": 29.4,
+    "bankroll_finale": 1016.32,
+    "profitto": 16.32,
+    "roi_pct": 1.63,
+    "scommesse": 78,
+    "stake_totale_pct": 32.2,
     "mode": "dinamico",
     "odds_thresholds": [
       1.8,
@@ -95,12 +95,12 @@
       "delta_classH": 0.0
     },
     "away_promoted": {
-      "mean_abs_shap": 0.00046252020799658074,
+      "mean_abs_shap": 0.000219198020392928,
       "rank": 17,
       "n_features_total": 29,
-      "shap_feature1_classH": -0.00036387527883531605,
-      "shap_feature0_classH": 0.00011321034604868334,
-      "delta_classH": -0.0004770856248839994
+      "shap_feature1_classH": 1.9538848240138363e-06,
+      "shap_feature0_classH": 6.830472724177963e-05,
+      "delta_classH": -6.63508424177658e-05
     }
   }
 }

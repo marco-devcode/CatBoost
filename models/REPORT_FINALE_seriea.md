@@ -1,6 +1,6 @@
 # 🏆 Report Finale — CatBoost Serie A Match Prediction
 
-**Data**: 2026-12-04 06:40
+**Data**: 2026-12-07 18:21
 **Modello migliore**: Baseline (Pi-Rating + FE) — Serie A (`v1_baseline`)
 
 ---
@@ -31,7 +31,7 @@
 |--|-------|----------|
 | **CatBoost (v1_baseline)** | 0.1279 | 57.09% |
 | **Bet365** | 0.1281 | 56.50% |
-| **Delta** | +0.0001 ✅ | +0.0059 ✅ |
+| **Delta** | +0.0002 ✅ | +0.0059 ✅ |
 
 ---
 
@@ -45,12 +45,12 @@
 
 | Metrica | Valore |
 |---------|--------|
-| Scommesse piazzate | 68 |
+| Scommesse piazzate | 78 |
 | Bankroll iniziale | €1000 |
-| Bankroll finale | €1021.56 |
-| Profitto | €+21.56 |
-| ROI | +2.2% |
-| Stake totale | 29.4% del bankroll |
+| Bankroll finale | €1016.32 |
+| Profitto | €+16.32 |
+| ROI | +1.6% |
+| Stake totale | 32.2% del bankroll |
 
 ![Kelly Simulation](kelly_simulation.png)
 
@@ -65,7 +65,7 @@
 | Flag | mean |SHAP| | Rank su 29 feature |
 |------|-------------|------|
 | home_promoted | 0.000000 | 16/29 |
-| away_promoted | 0.000463 | 17/29 |
+| away_promoted | 0.000219 | 17/29 |
 
 ![SHAP Summary](shap_summary.png)
 

@@ -1,29 +1,29 @@
 {
   "best_model": "v1_baseline",
   "best_model_desc": "Baseline (Pi-Rating + FE) — Eredivisie",
-  "accuracy": 0.5233,
-  "rps_model": 0.1318,
-  "f1_macro": 0.3992,
-  "f1_weighted": 0.4419,
+  "accuracy": 0.5228,
+  "rps_model": 0.1326,
+  "f1_macro": 0.3989,
+  "f1_weighted": 0.4418,
   "f1_per_class": {
-    "H": 0.6205,
+    "H": 0.6198,
     "D": 0.0,
-    "A": 0.5772
+    "A": 0.577
   },
   "precision_per_class": {
-    "H": 0.511,
+    "H": 0.5127,
     "D": 0.0,
-    "A": 0.5443
+    "A": 0.5399
   },
-  "recall_home": 0.7898,
+  "recall_home": 0.7833,
   "recall_draw": 0.0,
-  "recall_away": 0.6143,
+  "recall_away": 0.6197,
   "recall_per_class": {
-    "H": 0.7898,
+    "H": 0.7833,
     "D": 0.0,
-    "A": 0.6143
+    "A": 0.6197
   },
-  "n_test": 430,
+  "n_test": 438,
   "n_features": 29,
   "features": [
     "pi_home_H",
@@ -56,16 +56,16 @@
     "elo_home_expect",
     "elo_away_expect"
   ],
-  "rps_bookmaker": 0.1319,
-  "accuracy_bookmaker": 0.5233,
+  "rps_bookmaker": 0.1326,
+  "accuracy_bookmaker": 0.5228,
   "beats_bookmaker_rps": true,
   "kelly": {
     "bankroll_iniziale": 1000.0,
-    "bankroll_finale": 1056.71,
-    "profitto": 56.71,
-    "roi_pct": 5.67,
-    "scommesse": 128,
-    "stake_totale_pct": 70.1,
+    "bankroll_finale": 1062.54,
+    "profitto": 62.54,
+    "roi_pct": 6.25,
+    "scommesse": 133,
+    "stake_totale_pct": 72.3,
     "mode": "dinamico",
     "odds_thresholds": [
       1.8,
@@ -87,20 +87,20 @@
   },
   "shap_neopromossa": {
     "home_promoted": {
-      "mean_abs_shap": 0.0022149354401264573,
+      "mean_abs_shap": 0.002217513926283604,
       "rank": 16,
       "n_features_total": 29,
-      "shap_feature1_classH": 0.007234307607836244,
-      "shap_feature0_classH": -0.0009537493505810656,
-      "delta_classH": 0.00818805695841731
+      "shap_feature1_classH": 0.007234013726635176,
+      "shap_feature0_classH": -0.0009587507020722907,
+      "delta_classH": 0.008192764428707467
     },
     "away_promoted": {
-      "mean_abs_shap": 0.0021891926262776174,
+      "mean_abs_shap": 0.0021836405233064578,
       "rank": 17,
       "n_features_total": 29,
-      "shap_feature1_classH": 0.006080815448798716,
-      "shap_feature0_classH": -0.0009063198134855396,
-      "delta_classH": 0.006987135262284255
+      "shap_feature1_classH": 0.006099153302112,
+      "shap_feature0_classH": -0.0009010096476669792,
+      "delta_classH": 0.007000162949778979
     }
   }
 }

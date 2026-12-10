@@ -1,6 +1,6 @@
 # 🏆 Report Finale — CatBoost Serie A Match Prediction
 
-**Data**: 2026-12-07 18:21
+**Data**: 2026-12-10 21:58
 **Modello migliore**: Baseline (Pi-Rating + FE) — Serie A (`v1_baseline`)
 
 ---
@@ -9,7 +9,7 @@
 
 | Modello | Feature | RPS ↓ | Accuracy |
 |---------|---------|-------|----------|
-| Baseline (Pi-Rating + FE) — Serie A | 29 | 0.1279 | 57.09% ◄ **BEST**|
+| Baseline (Pi-Rating + FE) — Serie A | 29 | 0.1290 | 56.76% ◄ **BEST**|
 
 ---
 
@@ -17,11 +17,11 @@
 
 | Metrica | Valore | Note |
 |---------|--------|------|
-| **Accuracy** | 0.5709 | Target > 0.52 |
-| **RPS** | 0.1279 | Più basso = meglio |
-| **Recall Home Win** | 81.43% | |
-| **Recall Draw** | 2.48% | Classe più difficile |
-| **Recall Away Win** | 65.54% | |
+| **Accuracy** | 0.5676 | Target > 0.52 |
+| **RPS** | 0.1290 | Più basso = meglio |
+| **Recall Home Win** | 81.02% | |
+| **Recall Draw** | 2.42% | Classe più difficile |
+| **Recall Away Win** | 65.17% | |
 
 ---
 
@@ -29,9 +29,9 @@
 
 | | RPS ↓ | Accuracy |
 |--|-------|----------|
-| **CatBoost (v1_baseline)** | 0.1279 | 57.09% |
-| **Bet365** | 0.1281 | 56.50% |
-| **Delta** | +0.0002 ✅ | +0.0059 ✅ |
+| **CatBoost (v1_baseline)** | 0.1290 | 56.76% |
+| **Bet365** | 0.1290 | 56.18% |
+| **Delta** | +0.0001 ✅ | +0.0058 ✅ |
 
 ---
 
@@ -65,7 +65,7 @@
 | Flag | mean |SHAP| | Rank su 29 feature |
 |------|-------------|------|
 | home_promoted | 0.000000 | 16/29 |
-| away_promoted | 0.000219 | 17/29 |
+| away_promoted | 0.000217 | 17/29 |
 
 ![SHAP Summary](shap_summary.png)
 
@@ -76,13 +76,13 @@
 ```
               precision    recall  f1-score   support
 
-           H     0.5607    0.8143    0.6641       210
-           D     0.6000    0.0248    0.0476       121
-           A     0.5859    0.6554    0.6187       177
+           H     0.5609    0.8102    0.6629       216
+           D     0.6000    0.0242    0.0465       124
+           A     0.5771    0.6517    0.6121       178
 
-    accuracy                         0.5709       508
-   macro avg     0.5822    0.4981    0.4435       508
-weighted avg     0.5788    0.5709    0.5014       508
+    accuracy                         0.5676       518
+   macro avg     0.5793    0.4954    0.4405       518
+weighted avg     0.5758    0.5676    0.4979       518
 
 ```
 

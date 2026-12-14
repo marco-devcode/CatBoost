@@ -111,7 +111,7 @@ def main() -> int:
                             yield m
 
     for m in iter_matches():
-        if m.get("played") is True:
+        if m.get("played") is True or m.get("ok") is not None or m.get("esito") is not None:
             continue
         fx = _match_api_fixture(m.get("home", ""), m.get("away", ""), imminent)
         if fx is None or not fx.get("fixture_id"):
@@ -130,6 +130,24 @@ def main() -> int:
         worst_mult = min(h_stats["kelly_brake_multiplier"], a_stats["kelly_brake_multiplier"])
         alert = "SEVERE" if worst_mult == 0.0 else ("MODERATE" if worst_mult == 0.5 else "NONE")
 
+        prev_lu = m.get("prematch_lineup") if isinstance(m.get("prematch_lineup"), dict) else {}
+        kelly_obj = m.get("kelly")
+        orig_stake_pct = prev_lu.get("orig_stake_pct")
+        if isinstance(kelly_obj, dict) and kelly_obj.get("stake_pct") is not None:
+            if orig_stake_pct is None:
+                orig_stake_pct = float(kelly_obj["stake_pct"])
+            pick = kelly_obj.get("pick")
+            if pick == "H":
+                team_mult = h_stats["kelly_brake_multiplier"]
+            elif pick == "A":
+                team_mult = a_stats["kelly_brake_multiplier"]
+            else:
+                team_mult = worst_mult
+            if team_mult == 0.0:
+                m["kelly"] = None
+            elif team_mult < 1.0:
+                kelly_obj["stake_pct"] = round(float(orig_stake_pct) * team_mult, 2)
+
         m["prematch_lineup"] = {
             "checked_at": checked_at,
             "fixture_id": fid,
@@ -144,6 +162,7 @@ def main() -> int:
             "away_missing_xg_share": a_stats["missing_xg_share"],
             "turnover_alert": alert,
             "kelly_brake_multiplier": worst_mult,
+            **({"orig_stake_pct": orig_stake_pct} if orig_stake_pct is not None else {}),
         }
         updated += 1
         print(

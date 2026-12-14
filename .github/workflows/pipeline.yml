@@ -101,6 +101,7 @@ jobs:
         run: |
           python scripts/download_external_data.py || true
           python scripts/build_lineups_features.py || true
+          python scripts/build_openplay_setpiece.py || true
 
       - name: Train CatBoost + Dual-Model Pure No-Prior
         run: python src/model.py --league ${{ matrix.league }}

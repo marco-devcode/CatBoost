@@ -185,7 +185,7 @@ def main(league):
             f"src/model.py --league {league.key}")
     model = CatBoostClassifier()
     model.load_model(str(MODEL_PATH))
-    model_trained_at = pd.Timestamp(MODEL_PATH.stat().st_mtime).isoformat(timespec="seconds")
+    model_trained_at = pd.Timestamp(MODEL_PATH.stat().st_mtime, unit="s").isoformat(timespec="seconds")
 
     from predict import (load_history, compute_features_for_match, is_promoted)
     from predict import _build_feature_order, apply_saved_calibration, predict_proba_with_prior
@@ -307,7 +307,7 @@ def main(league):
         try:
             _loc = pd.read_csv(league.raw_path, low_memory=False)
             if "HomeTeam" in _loc.columns and "AwayTeam" in _loc.columns:
-                _loc["Date"] = pd.to_datetime(_loc["Date"], dayfirst=True, errors="coerce")
+                _loc["Date"] = pd.to_datetime(_loc["Date"], format="mixed", dayfirst=True, errors="coerce")
                 _loc = _loc.dropna(subset=["Date", "HomeTeam", "AwayTeam"])
                 _loc = _loc[_loc["Date"] >= pd.Timestamp("2026-08-01")].copy()
                 if len(_loc) > 0:
@@ -482,6 +482,7 @@ def main(league):
     dual_braked_count = 0
     try:
         from dual_model import (
+            dual_model_path,
             load_dual_bundle,
             normalize_round_stakes,
             predict_fixtures_dual,
@@ -489,6 +490,9 @@ def main(league):
         )
         dual_bundle = load_dual_bundle(league.key)
         if dual_bundle is not None:
+            _dp = dual_model_path(league.key)
+            if _dp.exists():
+                model_trained_at = pd.Timestamp(_dp.stat().st_mtime, unit="s").isoformat(timespec="seconds")
             print(f"  Caricato Dual-Model Pure No-Prior: {dual_bundle.get('feat_tag')}")
             dual_preds = predict_fixtures_dual(league.key, fx, bundle=dual_bundle)
             print(f"  Predizioni Dual-Model calcolate: {len(dual_preds)}/{len(fx)} partite")
@@ -712,6 +716,7 @@ def main(league):
               f"| modello batte bookmaker: {rps_md < rps_bm}")
 
     if kelly_log:
+        kelly_log.sort(key=lambda b: (b["date"], b["home"], b["away"]))
         if dual_bundle is not None:
             _max_re = float(dual_bundle["kelly_cfg"].get("params", {}).get("max_round_exposure", 0.06))
             normalize_round_stakes(kelly_log, date_key="date", stake_key="kelly", max_round_exposure=_max_re)
@@ -826,7 +831,7 @@ def main(league):
             "ultima_giornata_giocata": ultima_gg,
             "prossima_giornata": prossima_gg,
             "freeze_attivo": False,
-            "freeze_regola": "FREEVE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
+            "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
             "model_trained_at": model_trained_at,
             **meta_extra,
         },

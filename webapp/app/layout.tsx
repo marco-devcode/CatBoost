@@ -3,9 +3,9 @@ import SiteHeader from "./components/SiteHeader";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "CatBoost: Predizioni Serie A ed Eredivisie",
+  title: "Dual-Model Pure No-Prior: Predizioni Serie A ed Eredivisie",
   description:
-    "Modello probabilistico CatBoost + Pi-Rating Dixon-Coles con benchmark RPS Bet365 e simulazione Kelly dinamico.",
+    "Architettura Dual-Model Pure No-Prior (1X2 Ensemble + XGBoost Goals) con benchmark RPS Bet365 e Consensus Kelly v2.",
 };
 
 export const viewport: Viewport = {
@@ -31,8 +31,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </div>
         <footer className="app-footer">
-          <span>Modello CatBoost + Pi-Rating Dixon-Coles (decay 2 anni)</span>
-          <span>Dati storici football-data.co.uk · Stime statistiche, non consigli di scommessa.</span>
+          <span>Dual-Model Pure No-Prior (1X2 Ensemble + XGBoost Goals) · Consensus Kelly v2</span>
+          <span>Dati storici football-data.co.uk e Transfermarkt · Stime statistiche, non consigli di scommessa.</span>
         </footer>
       </body>
     </html>

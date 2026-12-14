@@ -33,7 +33,7 @@ permissions:
 jobs:
   aggiorna-dati:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     strategy:
       # Sequenziale: due leghe che spingono su main in parallelo si
       # pestano i piedi (il secondo fa rebase su un commit che il primo
@@ -100,6 +100,7 @@ jobs:
         run: |
           python scripts/download_external_data.py || true
           python scripts/build_lineups_features.py || true
+          python scripts/build_openplay_setpiece.py || true
 
       # Serve perche' il .cbm non e' nel repo: sul runner si allena qui.
       # Il training e' temporale (cutoff 2025-08-01), quindi le partite del

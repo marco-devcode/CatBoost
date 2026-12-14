@@ -467,7 +467,7 @@ def _merge_raw_non_odds_stats(clean_df: pd.DataFrame, raw_path: Path) -> pd.Data
     raw = pd.read_csv(raw_path, low_memory=False)
     keep = ["Date", "HomeTeam", "AwayTeam"] + [c for c in NON_ODDS_RAW_STATS if c in raw.columns]
     r = raw[keep].copy()
-    r["Date"] = pd.to_datetime(r["Date"], dayfirst=True, errors="coerce")
+    r["Date"] = pd.to_datetime(r["Date"], format="mixed", dayfirst=True, errors="coerce")
     r = r.dropna(subset=["Date", "HomeTeam", "AwayTeam"])
     r["_k"] = (
         r["Date"].dt.strftime("%Y-%m-%d")

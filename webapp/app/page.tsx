@@ -5,8 +5,12 @@ import Link from "next/link";
 import { MatchPrediction, PredictionsData } from "@/lib/types";
 import { LEAGUES } from "@/lib/leagues";
 
+function parseLocalDate(iso: string): Date {
+  return /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(`${iso}T12:00:00`) : new Date(iso);
+}
+
 function formatDate(iso: string): string {
-  const d = new Date(iso);
+  const d = parseLocalDate(iso);
   return d.toLocaleDateString("it-IT", {
     weekday: "short",
     day: "numeric",
@@ -15,7 +19,7 @@ function formatDate(iso: string): string {
 }
 
 function formatShortDate(iso: string): string {
-  const d = new Date(iso);
+  const d = parseLocalDate(iso);
   return d.toLocaleDateString("it-IT", {
     day: "numeric",
     month: "short",
@@ -161,7 +165,7 @@ function RpsComparisonChart({
   const xFor = (v: number) => trackLeft + Math.min(Math.max(v, 0) / maxAxis, 1) * trackWidth;
 
   const rows = [
-    { label: "CatBoost", value: modelRps, fill: "#4a8ad6", y: 18 },
+    { label: "Dual-Model", value: modelRps, fill: "#4a8ad6", y: 18 },
     { label: "Bet365", value: bmRps, fill: "#8a8e96", y: 46 },
     { label: "Soglia neutra", value: 0.2, fill: "#525660", y: 74 },
   ];
@@ -172,7 +176,7 @@ function RpsComparisonChart({
       className="chart-svg"
       viewBox="0 0 560 112"
       role="img"
-      aria-label={`Confronto RPS: CatBoost ${modelRps.toFixed(4)}, Bet365 ${bmRps.toFixed(4)}, soglia neutra 0.2000`}
+      aria-label={`Confronto RPS: Dual-Model ${modelRps.toFixed(4)}, Bet365 ${bmRps.toFixed(4)}, soglia neutra 0.2000`}
     >
       {ticks.map((t) => {
         const x = xFor(t);
@@ -249,7 +253,7 @@ function MatchFeatures({ m }: { m: MatchPrediction }) {
   const entries = Object.entries(m.features);
   return (
     <details className="disclosure">
-      <summary>Variabili usate ({entries.length})</summary>
+      <summary>Indicatori partita ({entries.length})</summary>
       <div className="disclosure-body">
         <div className="feat-grid">
           {entries.map(([k, v]) => (
@@ -289,6 +293,18 @@ function MatchCard({ m }: { m: MatchPrediction }) {
           <div className="match-date">{formatDate(m.date)}</div>
         </div>
         <div className="match-outcome">
+          {!played &&
+            (m.prematch_lineup?.turnover_alert === "SEVERE" ||
+              m.prematch_lineup?.turnover_alert === "MODERATE") && (
+              <span className="pill neg">
+                Turnover {String(m.prematch_lineup.turnover_alert)}
+              </span>
+            )}
+          {m.consensus && (
+            <span className={`pill ${m.consensus.argmax_agree ? "pos" : "neg"}`}>
+              {m.consensus.argmax_agree ? "Consenso 1X2+Gol" : "Divergenza 1X2/Gol"}
+            </span>
+          )}
           {played ? (
             <>
               <span className="match-score">{m.risultato}</span>
@@ -297,14 +313,7 @@ function MatchCard({ m }: { m: MatchPrediction }) {
               </span>
             </>
           ) : (
-            <>
-              {m.consensus && (
-                <span className={`pill ${m.consensus.argmax_agree ? "pos" : "neg"}`}>
-                  {m.consensus.argmax_agree ? "Consenso 1X2+Gol" : "Divergenza 1X2/Gol"}
-                </span>
-              )}
-              <span className="pill">Scelta {pickLabel(m.pred)}</span>
-            </>
+            <span className="pill">Scelta {pickLabel(m.pred)}</span>
           )}
         </div>
       </div>
@@ -459,8 +468,8 @@ export default function Home() {
       <main>
         <div className="title-row">
           <div className="title-block">
-            <h1>Predizioni CatBoost</h1>
-            <p className="title-sub">Caricamento probabilita 1X2 e confronto bookmaker in corso.</p>
+            <h1>Predizioni Dual-Model</h1>
+            <p className="title-sub">Caricamento probabilita 1X2, gol attesi e confronto bookmaker in corso.</p>
           </div>
         </div>
         <div className="state-panel">
@@ -516,8 +525,11 @@ export default function Home() {
           <button
             type="button"
             className="btn btn-icon"
-            disabled={current === roundKeys[0]}
-            onClick={() => setRoundOverride(Math.max(roundKeys[0], current - 1))}
+            disabled={roundKeys.indexOf(current ?? -1) <= 0}
+            onClick={() => {
+              const idx = roundKeys.indexOf(current ?? -1);
+              if (idx > 0) setRoundOverride(roundKeys[idx - 1]);
+            }}
             aria-label="Giornata precedente"
           >
             ‹
@@ -540,10 +552,16 @@ export default function Home() {
           <button
             type="button"
             className="btn btn-icon"
-            disabled={current === roundKeys[roundKeys.length - 1]}
-            onClick={() =>
-              setRoundOverride(Math.min(roundKeys[roundKeys.length - 1], current + 1))
+            disabled={
+              roundKeys.indexOf(current ?? -1) < 0 ||
+              roundKeys.indexOf(current ?? -1) >= roundKeys.length - 1
             }
+            onClick={() => {
+              const idx = roundKeys.indexOf(current ?? -1);
+              if (idx >= 0 && idx < roundKeys.length - 1) {
+                setRoundOverride(roundKeys[idx + 1]);
+              }
+            }}
             aria-label="Giornata successiva"
           >
             ›
@@ -572,7 +590,7 @@ export default function Home() {
         </div>
 
         <div className="kpi">
-          <div className="kpi-label">RPS CatBoost</div>
+          <div className="kpi-label">RPS Dual-Model</div>
           <div className="kpi-value">
             {hasBmData ? meta!.model_rps!.toFixed(4) : "n/d"}
           </div>

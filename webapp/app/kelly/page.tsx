@@ -11,7 +11,8 @@ function cPctLabel(c: number | null | undefined): string {
 }
 
 function fmtDate(iso: string): string {
-  return new Date(iso).toLocaleDateString("it-IT", {
+  const d = /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(`${iso}T12:00:00`) : new Date(iso);
+  return d.toLocaleDateString("it-IT", {
     day: "numeric",
     month: "short",
     year: "2-digit",
@@ -32,9 +33,20 @@ function EquityChart({
 
   const rawMin = Math.min(...series);
   const rawMax = Math.max(...series);
-  const step = rawMax - rawMin > 600 ? 200 : 100;
-  const yMin = Math.max(0, Math.floor((rawMin - 40) / step) * step);
-  const yMax = Math.ceil((rawMax + 40) / step) * step;
+  const rawSpan = Math.max(rawMax - rawMin, 1);
+  const step =
+    rawSpan > 600
+      ? 200
+      : rawSpan > 200
+        ? 100
+        : rawSpan > 60
+          ? 25
+          : rawSpan > 20
+            ? 10
+            : 5;
+  const pad = Math.max(step * 0.5, 2);
+  const yMin = Math.max(0, Math.floor((rawMin - pad) / step) * step);
+  const yMax = Math.ceil((rawMax + pad) / step) * step;
   const ySpan = Math.max(1, yMax - yMin);
 
   const w = 640;
@@ -463,62 +475,132 @@ export default function KellyPage() {
         </section>
 
         <section className="panel col-4" aria-labelledby="sizing-heading">
-          <div className="panel-head">
-            <h2 id="sizing-heading">Parametri Kelly dinamico</h2>
-            <span className="panel-meta">Sizing per quota</span>
-          </div>
-          <div
-            tabIndex={0}
-            role="region"
-            aria-labelledby="sizing-heading"
-            className="table-wrap"
-          >
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Fascia quota</th>
-                  <th scope="col" className="n">
-                    Moltiplicatore
-                  </th>
-                  <th scope="col" className="n">
-                    Tetto
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Fino a {kelly.odds_thresholds[0].toFixed(2)}</td>
-                  <td className="n">{cPct(0)}</td>
-                  <td className="n">{kelly.max_caps_pct[0].toFixed(1)}%</td>
-                </tr>
-                <tr>
-                  <td>
-                    {kelly.odds_thresholds[0].toFixed(2)} -{" "}
-                    {kelly.odds_thresholds[1].toFixed(2)}
-                  </td>
-                  <td className="n">{cPct(1)}</td>
-                  <td className="n">{kelly.max_caps_pct[0].toFixed(1)}%</td>
-                </tr>
-                <tr>
-                  <td>
-                    {kelly.odds_thresholds[1].toFixed(2)} -{" "}
-                    {kelly.odds_thresholds[2].toFixed(2)}
-                  </td>
-                  <td className="n">{cPct(2)}</td>
-                  <td className="n">{kelly.max_caps_pct[1].toFixed(1)}%</td>
-                </tr>
-                <tr>
-                  <td>Oltre {kelly.odds_thresholds[2].toFixed(2)}</td>
-                  <td className="n">{cPct(3)}</td>
-                  <td className="n">{kelly.max_caps_pct[1].toFixed(1)}%</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="rps-note">
-            Simulazione retrospettiva su partite giocate con edge positivo (p modello
-            maggiore di p bookmaker). Non costituisce consiglio di scommessa.
-          </p>
+          {kelly.mode === "consenso_v2" ? (
+            <>
+              <div className="panel-head">
+                <h2 id="sizing-heading">Parametri Consensus Kelly v2</h2>
+                <span className="panel-meta">Doppia conferma</span>
+              </div>
+              <div
+                tabIndex={0}
+                role="region"
+                aria-labelledby="sizing-heading"
+                className="table-wrap"
+              >
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Parametro</th>
+                      <th scope="col" className="n">
+                        Valore
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Regola</td>
+                      <td className="n">{kelly.consensus_rule ?? "Consensus_B_BothEV"}</td>
+                    </tr>
+                    <tr>
+                      <td>Sizing</td>
+                      <td className="n">{kelly.sizing_mode ?? "s1_baker_mchale"}</td>
+                    </tr>
+                    <tr>
+                      <td>Cap singola puntata</td>
+                      <td className="n">2.5%</td>
+                    </tr>
+                    <tr>
+                      <td>Cap giornata (3g)</td>
+                      <td className="n">6.0%</td>
+                    </tr>
+                    <tr>
+                      <td>Yield</td>
+                      <td className="n">
+                        {kelly.yield_pct !== undefined
+                          ? `${kelly.yield_pct >= 0 ? "+" : ""}${kelly.yield_pct.toFixed(1)}%`
+                          : "n/d"}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Max Drawdown</td>
+                      <td className="n">
+                        {kelly.max_drawdown_pct !== undefined
+                          ? `${kelly.max_drawdown_pct.toFixed(2)}%`
+                          : "n/d"}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Bloccate turnover</td>
+                      <td className="n">{kelly.braked_count ?? 0}</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="rps-note">
+                Simulazione retrospettiva con doppia conferma 1X2 + XGBoost Gol (zero quote in input).
+                Non costituisce consiglio di scommessa.
+              </p>
+            </>
+          ) : (
+            <>
+              <div className="panel-head">
+                <h2 id="sizing-heading">Parametri Kelly dinamico</h2>
+                <span className="panel-meta">Sizing per quota</span>
+              </div>
+              <div
+                tabIndex={0}
+                role="region"
+                aria-labelledby="sizing-heading"
+                className="table-wrap"
+              >
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Fascia quota</th>
+                      <th scope="col" className="n">
+                        Moltiplicatore
+                      </th>
+                      <th scope="col" className="n">
+                        Tetto
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Fino a {kelly.odds_thresholds[0].toFixed(2)}</td>
+                      <td className="n">{cPct(0)}</td>
+                      <td className="n">{kelly.max_caps_pct[0].toFixed(1)}%</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        {kelly.odds_thresholds[0].toFixed(2)} -{" "}
+                        {kelly.odds_thresholds[1].toFixed(2)}
+                      </td>
+                      <td className="n">{cPct(1)}</td>
+                      <td className="n">{kelly.max_caps_pct[0].toFixed(1)}%</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        {kelly.odds_thresholds[1].toFixed(2)} -{" "}
+                        {kelly.odds_thresholds[2].toFixed(2)}
+                      </td>
+                      <td className="n">{cPct(2)}</td>
+                      <td className="n">{kelly.max_caps_pct[1].toFixed(1)}%</td>
+                    </tr>
+                    <tr>
+                      <td>Oltre {kelly.odds_thresholds[2].toFixed(2)}</td>
+                      <td className="n">{cPct(3)}</td>
+                      <td className="n">{kelly.max_caps_pct[1].toFixed(1)}%</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="rps-note">
+                Simulazione retrospettiva su partite giocate con edge positivo (p modello
+                maggiore di p bookmaker). Non costituisce consiglio di scommessa.
+              </p>
+            </>
+          )}
         </section>
       </div>
 
@@ -545,21 +627,36 @@ export default function KellyPage() {
               negativo e la formula non gioca: la quota non contiene abbastanza margine
               per compensare l&apos;errore di stima.
             </p>
-            <p>
-              <strong>Perche una frazione variabile.</strong> Il Kelly pieno e
-              corretto solo se <i>p</i> e esatta. In realta <i>p</i> e prodotta da un
-              modello statistico e contiene errore: su quote alte lo stesso scarto di{" "}
-              <i>p</i> amplifica la varianza del bankroll. Per questo il moltiplicatore{" "}
-              <i>c_dynamic</i> scende al salire della quota: {cPct(0)} fino a{" "}
-              {kelly.odds_thresholds[0].toFixed(2)}, {cPct(1)} fino a{" "}
-              {kelly.odds_thresholds[1].toFixed(2)}, {cPct(2)} fino a{" "}
-              {kelly.odds_thresholds[2].toFixed(2)} e {cPct(3)} oltre, con hard cap del{" "}
-              {kelly.max_caps_pct[0]}% (fino a {kelly.cap_odds_threshold.toFixed(2)}) e
-              del {kelly.max_caps_pct[1]}% oltre. In questa stagione{" "}
-              {(kelly.capped ?? kelly.n_troncate_al_cap ?? 0) > 0
-                ? `${kelly.capped ?? kelly.n_troncate_al_cap} puntate su ${kelly.scommesse} sono state troncate dal tetto.`
-                : "nessuna puntata ha raggiunto il tetto."}
-            </p>
+            {kelly.mode === "consenso_v2" ? (
+              <p>
+                <strong>Come funziona Consensus Kelly v2.</strong> Nessuna quota
+                entra nei modelli: la puntata scatta solo quando{" "}
+                <strong>entrambi</strong> i modelli indipendenti (1X2 Ensemble e
+                XGBoost Goals Matrix) stimano un valore atteso positivo sulla
+                stessa giocata (<code>{kelly.consensus_rule ?? "Consensus_B_BothEV"}</code>).
+                Lo stake usa la probabilita conservativa{" "}
+                <code>p_min = min(p_1x2, p_gol)</code>, penalizzazione di
+                incertezza Baker-McHale (<code>{kelly.sizing_mode ?? "s1_baker_mchale"}</code>),
+                freno turnover pre-match e normalizzazione al <strong>6% massimo</strong>{" "}
+                per cluster di giornata (3 giorni).
+              </p>
+            ) : (
+              <p>
+                <strong>Perche una frazione variabile.</strong> Il Kelly pieno e
+                corretto solo se <i>p</i> e esatta. In realta <i>p</i> e prodotta da un
+                modello statistico e contiene errore: su quote alte lo stesso scarto di{" "}
+                <i>p</i> amplifica la varianza del bankroll. Per questo il moltiplicatore{" "}
+                <i>c_dynamic</i> scende al salire della quota: {cPct(0)} fino a{" "}
+                {kelly.odds_thresholds[0].toFixed(2)}, {cPct(1)} fino a{" "}
+                {kelly.odds_thresholds[1].toFixed(2)}, {cPct(2)} fino a{" "}
+                {kelly.odds_thresholds[2].toFixed(2)} e {cPct(3)} oltre, con hard cap del{" "}
+                {kelly.max_caps_pct[0]}% (fino a {kelly.cap_odds_threshold.toFixed(2)}) e
+                del {kelly.max_caps_pct[1]}% oltre. In questa stagione{" "}
+                {(kelly.capped ?? kelly.n_troncate_al_cap ?? 0) > 0
+                  ? `${kelly.capped ?? kelly.n_troncate_al_cap} puntate su ${kelly.scommesse} sono state troncate dal tetto.`
+                  : "nessuna puntata ha raggiunto il tetto."}
+              </p>
+            )}
           </div>
 
           <div className="explain-col">
@@ -574,24 +671,45 @@ export default function KellyPage() {
             <p>
               <strong>Esempio reale da questa pagina.</strong>{" "}
               {example ? (
-                <>
-                  Partita #{example.n} ({example.home} - {example.away}), esito{" "}
-                  {example.pick_label} a quota {example.odd.toFixed(2)}: il modello
-                  stimava {example.model_p.toFixed(1).replace(".", ",")}% contro il{" "}
-                  {example.bm_p.toFixed(1).replace(".", ",")}% del bookmaker (edge{" "}
-                  {(example.model_p - example.bm_p).toFixed(1).replace(".", ",")} punti).
-                  La frazione piena e {fullKellyPct.toFixed(2).replace(".", ",")}%,
-                  moltiplicata per {cPctLabel(example.c_dynamic)}
-                  {example.capped
-                    ? ` supera il tetto del ${example.max_cap_pct?.toFixed(2).replace(".", ",")}% e viene troncata a `
-                    : " produce "}
-                  <strong>{example.kelly_pct.toFixed(2).replace(".", ",")}%</strong>,
-                  pari a €{example.stake.toFixed(2).replace(".", ",")} su €
-                  {betBankrollBefore.toFixed(2).replace(".", ",")}. La giocata{" "}
-                  {example.win
-                    ? `ha vinto e ha reso €${example.payout.toFixed(2).replace(".", ",")}, portando il bankroll a €${example.bankroll_dopo.toFixed(2).replace(".", ",")}.`
-                    : `e stata persa e il bankroll e passato a €${example.bankroll_dopo.toFixed(2).replace(".", ",")}.`}
-                </>
+                kelly.mode === "consenso_v2" &&
+                example.model_p_1x2 !== undefined &&
+                example.model_p_goals !== undefined ? (
+                  <>
+                    Partita #{example.n} ({example.home} - {example.away}), esito{" "}
+                    {example.pick_label} a quota {example.odd.toFixed(2)}: 1X2
+                    Ensemble stimava {example.model_p_1x2.toFixed(1).replace(".", ",")}%
+                    e XGBoost Gol {example.model_p_goals.toFixed(1).replace(".", ",")}%
+                    (probabilita conservativa{" "}
+                    <strong>{example.model_p.toFixed(1).replace(".", ",")}%</strong> contro{" "}
+                    {example.bm_p.toFixed(1).replace(".", ",")}% Bet365). Lo stake
+                    normalizzato Baker-McHale e{" "}
+                    <strong>{example.kelly_pct.toFixed(2).replace(".", ",")}%</strong>,
+                    pari a €{example.stake.toFixed(2).replace(".", ",")} su €
+                    {betBankrollBefore.toFixed(2).replace(".", ",")}. La giocata{" "}
+                    {example.win
+                      ? `ha vinto e ha reso €${example.payout.toFixed(2).replace(".", ",")}, portando il bankroll a €${example.bankroll_dopo.toFixed(2).replace(".", ",")}.`
+                      : `e stata persa e il bankroll e passato a €${example.bankroll_dopo.toFixed(2).replace(".", ",")}.`}
+                  </>
+                ) : (
+                  <>
+                    Partita #{example.n} ({example.home} - {example.away}), esito{" "}
+                    {example.pick_label} a quota {example.odd.toFixed(2)}: il modello
+                    stimava {example.model_p.toFixed(1).replace(".", ",")}% contro il{" "}
+                    {example.bm_p.toFixed(1).replace(".", ",")}% del bookmaker (edge{" "}
+                    {(example.model_p - example.bm_p).toFixed(1).replace(".", ",")} punti).
+                    La frazione piena e {fullKellyPct.toFixed(2).replace(".", ",")}%,
+                    moltiplicata per {cPctLabel(example.c_dynamic)}
+                    {example.capped
+                      ? ` supera il tetto del ${example.max_cap_pct?.toFixed(2).replace(".", ",")}% e viene troncata a `
+                      : " produce "}
+                    <strong>{example.kelly_pct.toFixed(2).replace(".", ",")}%</strong>,
+                    pari a €{example.stake.toFixed(2).replace(".", ",")} su €
+                    {betBankrollBefore.toFixed(2).replace(".", ",")}. La giocata{" "}
+                    {example.win
+                      ? `ha vinto e ha reso €${example.payout.toFixed(2).replace(".", ",")}, portando il bankroll a €${example.bankroll_dopo.toFixed(2).replace(".", ",")}.`
+                      : `e stata persa e il bankroll e passato a €${example.bankroll_dopo.toFixed(2).replace(".", ",")}.`}
+                  </>
+                )
               ) : (
                 "Non ci sono puntate con edge sufficiente per mostrare un esempio."
               )}

@@ -90,10 +90,21 @@ jobs:
       - name: Feature engineering
         run: python src/features.py --league ${{ matrix.league }}
 
+      - name: Cache dati esterni Transfermarkt
+        uses: actions/cache@v4
+        with:
+          path: data/external
+          key: tm-external-v1
+
+      - name: Aggiorna dati esterni e formazioni (non bloccante)
+        run: |
+          python scripts/download_external_data.py || true
+          python scripts/build_lineups_features.py || true
+
       # Serve perche' il .cbm non e' nel repo: sul runner si allena qui.
       # Il training e' temporale (cutoff 2025-08-01), quindi le partite del
       # 2026 non entrano mai nel training: nessun lookahead.
-      - name: Train CatBoost
+      - name: Train CatBoost + Dual-Model Pure No-Prior
         run: python src/model.py --league ${{ matrix.league }}
 
       # predict_fixtures rigenera webapp/public/predictions_<lega>.json:

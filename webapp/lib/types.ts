@@ -23,6 +23,19 @@ export interface MatchPrediction {
   // partite con statistiche) non e' rappresentabile in JSON come NaN, quindi
   // la pipeline lo scrive come null.
   features?: Record<string, number | null>;
+  // Dual-Model Pure No-Prior: stima gol attesi XGBoost + consenso 1X2/Gol
+  goals?: {
+    lam_h: number;
+    lam_a: number;
+    over25: number;
+    btts: number;
+  };
+  consensus?: {
+    argmax_agree: boolean;
+    pred_1x2: string;
+    pred_goals: string;
+  };
+  prematch_lineup?: Record<string, unknown>;
 }
 
 export interface KellyBet {
@@ -48,6 +61,9 @@ export interface KellyBet {
   payout: number;
   delta: number;
   bankroll_dopo: number;
+  model_p_1x2?: number;
+  model_p_goals?: number;
+  consensus_agree?: boolean;
 }
 
 export interface KellySummary {
@@ -62,7 +78,7 @@ export interface KellySummary {
   // Kelly dinamico: non esiste una frazione unica, la quota decide quanto
   // Kelly pieno si prende (c_dynamic) entro un hard cap. `fraction` e' stata
   // sostituita da questi parametri.
-  mode: "dinamico";
+  mode: "dinamico" | "consenso_v2";
   odds_thresholds: [number, number, number];
   c_dynamic: [number, number, number, number];
   cap_odds_threshold: number;
@@ -71,6 +87,11 @@ export interface KellySummary {
   capped?: number;
   /** Puntate troncate dal MAX_CAP (in evaluate.py) */
   n_troncate_al_cap?: number;
+  consensus_rule?: string;
+  sizing_mode?: string;
+  yield_pct?: number;
+  max_drawdown_pct?: number;
+  braked_count?: number;
   // Dettaglio di ogni puntata effettivamente simulata
   scommesse_dettaglio?: KellyBet[];
 }
@@ -90,6 +111,7 @@ export interface PredictionsData {
     model_rps?: number;
     bookmaker_rps?: number;
     beats_bookmaker_rps?: boolean;
+    architecture?: string;
     kelly?: KellySummary;
   };
   stats: { corrette: number; total: number };

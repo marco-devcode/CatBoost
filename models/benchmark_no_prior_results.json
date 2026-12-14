@@ -1,0 +1,1305 @@
+{
+  "generated_at": "2026-12-13 19:37:44",
+  "leagues": {
+    "seriea": {
+      "league": "seriea",
+      "elapsed_s": 367.5,
+      "splits": {
+        "train": 4940,
+        "val": 760,
+        "test": 490,
+        "test_with_b365": 490,
+        "live_2627": 110
+      },
+      "coverage": {
+        "mv_val_pct": 100.0,
+        "mv_test_pct": 100.0,
+        "fatigue_val_pct": 100.0,
+        "fatigue_test_pct": 77.6,
+        "understat_test_pct": 99.8
+      },
+      "bet365_ref": {
+        "val": {
+          "n": 760,
+          "rps": 0.18378,
+          "log_loss": 0.95866,
+          "accuracy_pct": 53.95,
+          "ece": 0.03994
+        },
+        "test": {
+          "n": 490,
+          "rps": 0.1944,
+          "log_loss": 0.9622,
+          "accuracy_pct": 55.92,
+          "ece": 0.03958
+        }
+      },
+      "ablation": {
+        "0_baseline_pure_attuale": {
+          "val": null,
+          "test": {
+            "n": 488,
+            "rps": 0.20055,
+            "log_loss": 0.9796,
+            "accuracy_pct": 52.87,
+            "ece": 0.03683
+          },
+          "n_features": 29
+        },
+        "1_G0_causal_dc_opi_elo": {
+          "val": {
+            "n": 760,
+            "rps": 0.18949,
+            "log_loss": 0.97751,
+            "accuracy_pct": 53.03,
+            "ece": 0.03646
+          },
+          "test": {
+            "n": 490,
+            "rps": 0.20027,
+            "log_loss": 0.97705,
+            "accuracy_pct": 52.86,
+            "ece": 0.03285
+          },
+          "n_features": 16,
+          "cb_cfg": {
+            "depth": 4,
+            "l2_leaf_reg": 60,
+            "learning_rate": 0.03,
+            "iterations": 178
+          }
+        },
+        "2_G1_rich_non_odds_stats": {
+          "val": {
+            "n": 760,
+            "rps": 0.18766,
+            "log_loss": 0.97146,
+            "accuracy_pct": 53.29,
+            "ece": 0.03467
+          },
+          "test": {
+            "n": 490,
+            "rps": 0.19721,
+            "log_loss": 0.96912,
+            "accuracy_pct": 54.29,
+            "ece": 0.02588
+          },
+          "n_features": 52,
+          "cb_cfg": {
+            "depth": 4,
+            "l2_leaf_reg": 60,
+            "learning_rate": 0.03,
+            "iterations": 330
+          }
+        },
+        "3_G2_external_tm_us": {
+          "val": {
+            "n": 760,
+            "rps": 0.18652,
+            "log_loss": 0.96784,
+            "accuracy_pct": 53.03,
+            "ece": 0.03402
+          },
+          "test": {
+            "n": 490,
+            "rps": 0.19721,
+            "log_loss": 0.96946,
+            "accuracy_pct": 55.31,
+            "ece": 0.02575
+          },
+          "n_features": 78,
+          "cb_cfg": {
+            "depth": 4,
+            "l2_leaf_reg": 30,
+            "learning_rate": 0.03,
+            "iterations": 334
+          }
+        },
+        "4_G2_ensemble_calibrated": {
+          "val": {
+            "n": 760,
+            "rps": 0.18632,
+            "log_loss": 0.96414,
+            "accuracy_pct": 54.34,
+            "ece": 0.0272
+          },
+          "test": {
+            "n": 490,
+            "rps": 0.19712,
+            "log_loss": 0.9746,
+            "accuracy_pct": 53.88,
+            "ece": 0.04131
+          },
+          "val_raw": {
+            "n": 760,
+            "rps": 0.18667,
+            "log_loss": 0.96897,
+            "accuracy_pct": 53.16,
+            "ece": 0.03477
+          },
+          "test_raw": {
+            "n": 490,
+            "rps": 0.19647,
+            "log_loss": 0.96716,
+            "accuracy_pct": 55.31,
+            "ece": 0.02407
+          },
+          "cal_mode": "dirichlet(w=1.090)",
+          "weights": {
+            "dixon_coles_dc_xg": 0.1093,
+            "ordinal_logreg": 0.1174,
+            "catboost_5seed": 0.4212,
+            "hist_gbm": 0.3522
+          },
+          "n_features": 78
+        }
+      },
+      "individual_models": {
+        "dixon_coles_dc_xg": {
+          "val": {
+            "n": 760,
+            "rps": 0.18937,
+            "log_loss": 0.9789,
+            "accuracy_pct": 52.89,
+            "ece": 0.04377
+          },
+          "test": {
+            "n": 490,
+            "rps": 0.19877,
+            "log_loss": 0.97306,
+            "accuracy_pct": 54.49,
+            "ece": 0.03379
+          }
+        },
+        "ordinal_logreg": {
+          "val": {
+            "n": 760,
+            "rps": 0.18817,
+            "log_loss": 0.97164,
+            "accuracy_pct": 53.68,
+            "ece": 0.03967
+          },
+          "test": {
+            "n": 490,
+            "rps": 0.19671,
+            "log_loss": 0.96967,
+            "accuracy_pct": 55.31,
+            "ece": 0.03234
+          }
+        },
+        "catboost_5seed": {
+          "val": {
+            "n": 760,
+            "rps": 0.18652,
+            "log_loss": 0.96784,
+            "accuracy_pct": 53.03,
+            "ece": 0.03402
+          },
+          "test": {
+            "n": 490,
+            "rps": 0.19721,
+            "log_loss": 0.96946,
+            "accuracy_pct": 55.31,
+            "ece": 0.02575
+          }
+        },
+        "hist_gbm": {
+          "val": {
+            "n": 760,
+            "rps": 0.18758,
+            "log_loss": 0.97497,
+            "accuracy_pct": 53.16,
+            "ece": 0.03439
+          },
+          "test": {
+            "n": 490,
+            "rps": 0.19681,
+            "log_loss": 0.97051,
+            "accuracy_pct": 55.1,
+            "ece": 0.03042
+          }
+        }
+      },
+      "ensemble_meta": {
+        "weights": {
+          "dixon_coles_dc_xg": 0.1093,
+          "ordinal_logreg": 0.1174,
+          "catboost_5seed": 0.4212,
+          "hist_gbm": 0.3522
+        },
+        "cal_mode": "dirichlet(w=1.090)",
+        "dc_prefix": "dc_xg",
+        "dc_temp": 0.8321,
+        "ord_C": 0.003,
+        "cb_cfg": {
+          "depth": 4,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.03,
+          "iterations": 334
+        },
+        "hgb_cfg": {
+          "max_depth": 3,
+          "min_samples_leaf": 80,
+          "l2_regularization": 30.0,
+          "max_iter": 220
+        }
+      },
+      "top15_features": [
+        [
+          "opi_diff",
+          5.1892
+        ],
+        [
+          "dc_xg_pH",
+          4.5431
+        ],
+        [
+          "dc_sxg_pA",
+          3.5559
+        ],
+        [
+          "sh_ratio_e15_diff",
+          3.5179
+        ],
+        [
+          "elo_slow_exp_h",
+          3.3665
+        ],
+        [
+          "elo_slow_diff",
+          2.7563
+        ],
+        [
+          "dc_pA",
+          2.6592
+        ],
+        [
+          "dc_sxg_pH",
+          2.606
+        ],
+        [
+          "st_f_e15_diff",
+          2.5589
+        ],
+        [
+          "dc_xg_pA",
+          2.4167
+        ],
+        [
+          "sh_a_e5_diff",
+          2.3053
+        ],
+        [
+          "opi_away_A",
+          2.2967
+        ],
+        [
+          "cor_a_e5_diff",
+          1.9219
+        ],
+        [
+          "log_mv_weighted_ratio",
+          1.8756
+        ],
+        [
+          "log_mv_ratio",
+          1.714
+        ]
+      ],
+      "kelly": {
+        "baseline_pure_s0_legacy_test": {
+          "strategy": "s0_legacy",
+          "params": {},
+          "n_bets": 317,
+          "wins": 122,
+          "losses": 195,
+          "win_rate_pct": 38.49,
+          "bankroll_finale": 451.8,
+          "profit": -548.2,
+          "roi_pct": -54.82,
+          "yield_pct": -13.4,
+          "total_staked_pct": 409.1,
+          "avg_stake_pct": 2.16,
+          "max_drawdown_pct": 65.32,
+          "capped_count": 51,
+          "capped_pct": 16.09,
+          "bootstrap_p_value": 0.954
+        },
+        "s0_legacy": {
+          "params": {},
+          "val": {
+            "strategy": "s0_legacy",
+            "params": {},
+            "n_bets": 650,
+            "wins": 263,
+            "losses": 387,
+            "win_rate_pct": 40.46,
+            "bankroll_finale": 875.12,
+            "profit": -124.88,
+            "roi_pct": -12.49,
+            "yield_pct": -1.0,
+            "total_staked_pct": 1253.0,
+            "avg_stake_pct": 2.1,
+            "max_drawdown_pct": 44.13,
+            "capped_count": 97,
+            "capped_pct": 14.92,
+            "bootstrap_p_value": 0.5845
+          },
+          "test": {
+            "strategy": "s0_legacy",
+            "params": {},
+            "n_bets": 409,
+            "wins": 142,
+            "losses": 267,
+            "win_rate_pct": 34.72,
+            "bankroll_finale": 539.29,
+            "profit": -460.71,
+            "roi_pct": -46.07,
+            "yield_pct": -6.4,
+            "total_staked_pct": 719.8,
+            "avg_stake_pct": 2.16,
+            "max_drawdown_pct": 62.96,
+            "capped_count": 68,
+            "capped_pct": 16.63,
+            "bootstrap_p_value": 0.8315
+          },
+          "live_2627": {
+            "strategy": "s0_legacy",
+            "params": {},
+            "n_bets": 93,
+            "wins": 26,
+            "losses": 67,
+            "win_rate_pct": 27.96,
+            "bankroll_finale": 815.5,
+            "profit": -184.5,
+            "roi_pct": -18.45,
+            "yield_pct": -10.14,
+            "total_staked_pct": 181.9,
+            "avg_stake_pct": 2.17,
+            "max_drawdown_pct": 29.89,
+            "capped_count": 23,
+            "capped_pct": 24.73,
+            "bootstrap_p_value": 0.7635
+          }
+        },
+        "s1_baker_mchale": {
+          "params": {
+            "z": 0.25,
+            "lam": 0.12,
+            "kappa": 1.0,
+            "min_ev": 0.04,
+            "max_single": 0.025,
+            "max_round_exposure": 0.06
+          },
+          "val": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.25,
+              "lam": 0.12,
+              "kappa": 1.0,
+              "min_ev": 0.04,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 498,
+            "wins": 186,
+            "losses": 312,
+            "win_rate_pct": 37.35,
+            "bankroll_finale": 891.77,
+            "profit": -108.23,
+            "roi_pct": -10.82,
+            "yield_pct": -3.23,
+            "total_staked_pct": 334.8,
+            "avg_stake_pct": 0.67,
+            "max_drawdown_pct": 18.49,
+            "capped_count": 15,
+            "capped_pct": 3.01,
+            "bootstrap_p_value": 0.683
+          },
+          "test": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.25,
+              "lam": 0.12,
+              "kappa": 1.0,
+              "min_ev": 0.04,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 319,
+            "wins": 100,
+            "losses": 219,
+            "win_rate_pct": 31.35,
+            "bankroll_finale": 816.48,
+            "profit": -183.52,
+            "roi_pct": -18.35,
+            "yield_pct": -8.99,
+            "total_staked_pct": 204.2,
+            "avg_stake_pct": 0.66,
+            "max_drawdown_pct": 31.4,
+            "capped_count": 5,
+            "capped_pct": 1.57,
+            "bootstrap_p_value": 0.862
+          },
+          "live_2627": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.25,
+              "lam": 0.12,
+              "kappa": 1.0,
+              "min_ev": 0.04,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 75,
+            "wins": 18,
+            "losses": 57,
+            "win_rate_pct": 24.0,
+            "bankroll_finale": 916.64,
+            "profit": -83.36,
+            "roi_pct": -8.34,
+            "yield_pct": -17.04,
+            "total_staked_pct": 48.9,
+            "avg_stake_pct": 0.68,
+            "max_drawdown_pct": 12.85,
+            "capped_count": 1,
+            "capped_pct": 1.33,
+            "bootstrap_p_value": 0.823
+          }
+        },
+        "s2_cred_band": {
+          "params": {
+            "z": 0.5,
+            "lam": 0.12,
+            "kappa": 1.0,
+            "min_ev": 0.015,
+            "max_edge_gap": 0.12,
+            "max_single": 0.025,
+            "max_round_exposure": 0.06
+          },
+          "val": {
+            "strategy": "s2_cred_band",
+            "params": {
+              "z": 0.5,
+              "lam": 0.12,
+              "kappa": 1.0,
+              "min_ev": 0.015,
+              "max_edge_gap": 0.12,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 506,
+            "wins": 197,
+            "losses": 309,
+            "win_rate_pct": 38.93,
+            "bankroll_finale": 1102.71,
+            "profit": 102.71,
+            "roi_pct": 10.27,
+            "yield_pct": 3.98,
+            "total_staked_pct": 258.0,
+            "avg_stake_pct": 0.47,
+            "max_drawdown_pct": 11.65,
+            "capped_count": 3,
+            "capped_pct": 0.59,
+            "bootstrap_p_value": 0.285
+          },
+          "test": {
+            "strategy": "s2_cred_band",
+            "params": {
+              "z": 0.5,
+              "lam": 0.12,
+              "kappa": 1.0,
+              "min_ev": 0.015,
+              "max_edge_gap": 0.12,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 328,
+            "wins": 101,
+            "losses": 227,
+            "win_rate_pct": 30.79,
+            "bankroll_finale": 796.47,
+            "profit": -203.53,
+            "roi_pct": -20.35,
+            "yield_pct": -13.81,
+            "total_staked_pct": 147.4,
+            "avg_stake_pct": 0.48,
+            "max_drawdown_pct": 30.53,
+            "capped_count": 2,
+            "capped_pct": 0.61,
+            "bootstrap_p_value": 0.9345
+          },
+          "live_2627": {
+            "strategy": "s2_cred_band",
+            "params": {
+              "z": 0.5,
+              "lam": 0.12,
+              "kappa": 1.0,
+              "min_ev": 0.015,
+              "max_edge_gap": 0.12,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 74,
+            "wins": 17,
+            "losses": 57,
+            "win_rate_pct": 22.97,
+            "bankroll_finale": 915.82,
+            "profit": -84.18,
+            "roi_pct": -8.42,
+            "yield_pct": -21.43,
+            "total_staked_pct": 39.3,
+            "avg_stake_pct": 0.56,
+            "max_drawdown_pct": 13.96,
+            "capped_count": 1,
+            "capped_pct": 1.35,
+            "bootstrap_p_value": 0.8705
+          }
+        },
+        "s3_soft_bl": {
+          "params": {
+            "delta": 0.04,
+            "sigma0": 0.03,
+            "z": 0.25,
+            "lam": 0.22,
+            "kappa": 0.75,
+            "min_ev": 0.005,
+            "max_single": 0.025,
+            "max_round_exposure": 0.06
+          },
+          "val": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.04,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.22,
+              "kappa": 0.75,
+              "min_ev": 0.005,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 2,
+            "wins": 1,
+            "losses": 1,
+            "win_rate_pct": 50.0,
+            "bankroll_finale": 1000.18,
+            "profit": 0.18,
+            "roi_pct": 0.02,
+            "yield_pct": 137.55,
+            "total_staked_pct": 0.0,
+            "avg_stake_pct": 0.01,
+            "max_drawdown_pct": 0.0,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 1.0
+          },
+          "test": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.04,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.22,
+              "kappa": 0.75,
+              "min_ev": 0.005,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 1,
+            "wins": 0,
+            "losses": 1,
+            "win_rate_pct": 0.0,
+            "bankroll_finale": 999.88,
+            "profit": -0.12,
+            "roi_pct": -0.01,
+            "yield_pct": -100.0,
+            "total_staked_pct": 0.0,
+            "avg_stake_pct": 0.01,
+            "max_drawdown_pct": 0.01,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 1.0
+          },
+          "live_2627": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.04,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.22,
+              "kappa": 0.75,
+              "min_ev": 0.005,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 0,
+            "wins": 0,
+            "losses": 0,
+            "win_rate_pct": 0.0,
+            "bankroll_finale": 1000.0,
+            "profit": 0.0,
+            "roi_pct": 0.0,
+            "yield_pct": 0.0,
+            "total_staked_pct": 0.0,
+            "avg_stake_pct": 0.0,
+            "max_drawdown_pct": 0.0,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 1.0
+          }
+        }
+      }
+    },
+    "eredivisie": {
+      "league": "eredivisie",
+      "elapsed_s": 274.8,
+      "splits": {
+        "train": 3904,
+        "val": 612,
+        "test": 414,
+        "test_with_b365": 414,
+        "live_2627": 108
+      },
+      "coverage": {
+        "mv_val_pct": 99.5,
+        "mv_test_pct": 99.8,
+        "fatigue_val_pct": 100.0,
+        "fatigue_test_pct": 73.9,
+        "understat_test_pct": 0.0
+      },
+      "bet365_ref": {
+        "val": {
+          "n": 612,
+          "rps": 0.18162,
+          "log_loss": 0.92764,
+          "accuracy_pct": 56.21,
+          "ece": 0.03905
+        },
+        "test": {
+          "n": 414,
+          "rps": 0.19625,
+          "log_loss": 0.98768,
+          "accuracy_pct": 52.42,
+          "ece": 0.04001
+        }
+      },
+      "ablation": {
+        "0_baseline_pure_attuale": {
+          "val": null,
+          "test": {
+            "n": 412,
+            "rps": 0.19909,
+            "log_loss": 0.99018,
+            "accuracy_pct": 50.73,
+            "ece": 0.05032
+          },
+          "n_features": 29
+        },
+        "1_G0_causal_dc_opi_elo": {
+          "val": {
+            "n": 612,
+            "rps": 0.18649,
+            "log_loss": 0.94121,
+            "accuracy_pct": 55.88,
+            "ece": 0.03068
+          },
+          "test": {
+            "n": 414,
+            "rps": 0.19879,
+            "log_loss": 0.98873,
+            "accuracy_pct": 50.97,
+            "ece": 0.04222
+          },
+          "n_features": 16,
+          "cb_cfg": {
+            "depth": 3,
+            "l2_leaf_reg": 30,
+            "learning_rate": 0.02,
+            "iterations": 381
+          }
+        },
+        "2_G1_rich_non_odds_stats": {
+          "val": {
+            "n": 612,
+            "rps": 0.18487,
+            "log_loss": 0.9368,
+            "accuracy_pct": 55.72,
+            "ece": 0.02439
+          },
+          "test": {
+            "n": 414,
+            "rps": 0.19737,
+            "log_loss": 0.98583,
+            "accuracy_pct": 52.17,
+            "ece": 0.04725
+          },
+          "n_features": 52,
+          "cb_cfg": {
+            "depth": 4,
+            "l2_leaf_reg": 15,
+            "learning_rate": 0.03,
+            "iterations": 263
+          }
+        },
+        "3_G2_external_tm_us": {
+          "val": {
+            "n": 612,
+            "rps": 0.18422,
+            "log_loss": 0.93507,
+            "accuracy_pct": 55.39,
+            "ece": 0.02835
+          },
+          "test": {
+            "n": 414,
+            "rps": 0.19748,
+            "log_loss": 0.98489,
+            "accuracy_pct": 51.45,
+            "ece": 0.04179
+          },
+          "n_features": 59,
+          "cb_cfg": {
+            "depth": 4,
+            "l2_leaf_reg": 15,
+            "learning_rate": 0.03,
+            "iterations": 229
+          }
+        },
+        "4_G2_ensemble_calibrated": {
+          "val": {
+            "n": 612,
+            "rps": 0.18347,
+            "log_loss": 0.93176,
+            "accuracy_pct": 55.88,
+            "ece": 0.02582
+          },
+          "test": {
+            "n": 414,
+            "rps": 0.19717,
+            "log_loss": 0.98419,
+            "accuracy_pct": 51.21,
+            "ece": 0.04582
+          },
+          "val_raw": {
+            "n": 612,
+            "rps": 0.18365,
+            "log_loss": 0.93436,
+            "accuracy_pct": 55.72,
+            "ece": 0.02365
+          },
+          "test_raw": {
+            "n": 414,
+            "rps": 0.19716,
+            "log_loss": 0.98531,
+            "accuracy_pct": 51.21,
+            "ece": 0.04532
+          },
+          "cal_mode": "dirichlet(w=1.085)",
+          "weights": {
+            "dixon_coles_dc_sxg": 0.0,
+            "ordinal_logreg": 0.3194,
+            "catboost_5seed": 0.3044,
+            "hist_gbm": 0.3762
+          },
+          "n_features": 59
+        }
+      },
+      "individual_models": {
+        "dixon_coles_dc_sxg": {
+          "val": {
+            "n": 612,
+            "rps": 0.18905,
+            "log_loss": 0.95197,
+            "accuracy_pct": 55.72,
+            "ece": 0.03999
+          },
+          "test": {
+            "n": 414,
+            "rps": 0.19863,
+            "log_loss": 0.99719,
+            "accuracy_pct": 52.42,
+            "ece": 0.0576
+          }
+        },
+        "ordinal_logreg": {
+          "val": {
+            "n": 612,
+            "rps": 0.18426,
+            "log_loss": 0.93446,
+            "accuracy_pct": 56.05,
+            "ece": 0.03093
+          },
+          "test": {
+            "n": 414,
+            "rps": 0.19762,
+            "log_loss": 0.98701,
+            "accuracy_pct": 50.72,
+            "ece": 0.04731
+          }
+        },
+        "catboost_5seed": {
+          "val": {
+            "n": 612,
+            "rps": 0.18422,
+            "log_loss": 0.93507,
+            "accuracy_pct": 55.39,
+            "ece": 0.02835
+          },
+          "test": {
+            "n": 414,
+            "rps": 0.19748,
+            "log_loss": 0.98489,
+            "accuracy_pct": 51.45,
+            "ece": 0.04179
+          }
+        },
+        "hist_gbm": {
+          "val": {
+            "n": 612,
+            "rps": 0.18431,
+            "log_loss": 0.94032,
+            "accuracy_pct": 56.05,
+            "ece": 0.03365
+          },
+          "test": {
+            "n": 414,
+            "rps": 0.19792,
+            "log_loss": 0.99045,
+            "accuracy_pct": 50.48,
+            "ece": 0.04734
+          }
+        }
+      },
+      "ensemble_meta": {
+        "weights": {
+          "dixon_coles_dc_sxg": 0.0,
+          "ordinal_logreg": 0.3194,
+          "catboost_5seed": 0.3044,
+          "hist_gbm": 0.3762
+        },
+        "cal_mode": "dirichlet(w=1.085)",
+        "dc_prefix": "dc_sxg",
+        "dc_temp": 0.9543,
+        "ord_C": 0.003,
+        "cb_cfg": {
+          "depth": 4,
+          "l2_leaf_reg": 15,
+          "learning_rate": 0.03,
+          "iterations": 229
+        },
+        "hgb_cfg": {
+          "max_depth": 3,
+          "min_samples_leaf": 80,
+          "l2_regularization": 30.0,
+          "max_iter": 220
+        }
+      },
+      "top15_features": [
+        [
+          "opi_diff",
+          5.8463
+        ],
+        [
+          "elo_fast_diff",
+          5.0382
+        ],
+        [
+          "elo_slow_diff",
+          4.5201
+        ],
+        [
+          "elo_slow_exp_h",
+          4.1793
+        ],
+        [
+          "dc_pA",
+          4.1099
+        ],
+        [
+          "dc_sxg_pA",
+          3.7892
+        ],
+        [
+          "mv_away_rel_league",
+          3.5043
+        ],
+        [
+          "season_gd_pg_diff",
+          3.3866
+        ],
+        [
+          "ht_gd_e15_diff",
+          3.1262
+        ],
+        [
+          "dc_sxg_att_diff",
+          2.9837
+        ],
+        [
+          "dc_pH",
+          2.8223
+        ],
+        [
+          "dc_sxg_pH",
+          2.6718
+        ],
+        [
+          "dc_sxg_lam_a",
+          2.6413
+        ],
+        [
+          "opi_home_H",
+          2.5013
+        ],
+        [
+          "season_ppg_diff",
+          2.4525
+        ]
+      ],
+      "kelly": {
+        "baseline_pure_s0_legacy_test": {
+          "strategy": "s0_legacy",
+          "params": {},
+          "n_bets": 280,
+          "wins": 108,
+          "losses": 172,
+          "win_rate_pct": 38.57,
+          "bankroll_finale": 523.81,
+          "profit": -476.19,
+          "roi_pct": -47.62,
+          "yield_pct": -10.38,
+          "total_staked_pct": 458.7,
+          "avg_stake_pct": 2.22,
+          "max_drawdown_pct": 56.43,
+          "capped_count": 58,
+          "capped_pct": 20.71,
+          "bootstrap_p_value": 0.892
+        },
+        "s0_legacy": {
+          "params": {},
+          "val": {
+            "strategy": "s0_legacy",
+            "params": {},
+            "n_bets": 418,
+            "wins": 147,
+            "losses": 271,
+            "win_rate_pct": 35.17,
+            "bankroll_finale": 857.21,
+            "profit": -142.79,
+            "roi_pct": -14.28,
+            "yield_pct": -2.4,
+            "total_staked_pct": 595.6,
+            "avg_stake_pct": 1.67,
+            "max_drawdown_pct": 38.39,
+            "capped_count": 51,
+            "capped_pct": 12.2,
+            "bootstrap_p_value": 0.6475
+          },
+          "test": {
+            "strategy": "s0_legacy",
+            "params": {},
+            "n_bets": 318,
+            "wins": 117,
+            "losses": 201,
+            "win_rate_pct": 36.79,
+            "bankroll_finale": 842.29,
+            "profit": -157.71,
+            "roi_pct": -15.77,
+            "yield_pct": -4.2,
+            "total_staked_pct": 375.7,
+            "avg_stake_pct": 1.75,
+            "max_drawdown_pct": 56.7,
+            "capped_count": 35,
+            "capped_pct": 11.01,
+            "bootstrap_p_value": 0.696
+          },
+          "live_2627": {
+            "strategy": "s0_legacy",
+            "params": {},
+            "n_bets": 75,
+            "wins": 32,
+            "losses": 43,
+            "win_rate_pct": 42.67,
+            "bankroll_finale": 1450.46,
+            "profit": 450.46,
+            "roi_pct": 45.05,
+            "yield_pct": 34.15,
+            "total_staked_pct": 131.9,
+            "avg_stake_pct": 1.43,
+            "max_drawdown_pct": 10.35,
+            "capped_count": 5,
+            "capped_pct": 6.67,
+            "bootstrap_p_value": 0.044
+          }
+        },
+        "s1_baker_mchale": {
+          "params": {
+            "z": 0.75,
+            "lam": 0.18,
+            "kappa": 1.0,
+            "min_ev": 0.04,
+            "max_single": 0.025,
+            "max_round_exposure": 0.06
+          },
+          "val": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.75,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.04,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 237,
+            "wins": 78,
+            "losses": 159,
+            "win_rate_pct": 32.91,
+            "bankroll_finale": 1177.81,
+            "profit": 177.81,
+            "roi_pct": 17.78,
+            "yield_pct": 9.05,
+            "total_staked_pct": 196.6,
+            "avg_stake_pct": 0.76,
+            "max_drawdown_pct": 14.36,
+            "capped_count": 9,
+            "capped_pct": 3.8,
+            "bootstrap_p_value": 0.222
+          },
+          "test": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.75,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.04,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 229,
+            "wins": 73,
+            "losses": 156,
+            "win_rate_pct": 31.88,
+            "bankroll_finale": 1084.58,
+            "profit": 84.58,
+            "roi_pct": 8.46,
+            "yield_pct": 4.84,
+            "total_staked_pct": 174.8,
+            "avg_stake_pct": 0.8,
+            "max_drawdown_pct": 18.04,
+            "capped_count": 12,
+            "capped_pct": 5.24,
+            "bootstrap_p_value": 0.346
+          },
+          "live_2627": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.75,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.04,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 56,
+            "wins": 21,
+            "losses": 35,
+            "win_rate_pct": 37.5,
+            "bankroll_finale": 1142.69,
+            "profit": 142.69,
+            "roi_pct": 14.27,
+            "yield_pct": 31.42,
+            "total_staked_pct": 45.4,
+            "avg_stake_pct": 0.75,
+            "max_drawdown_pct": 6.15,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 0.116
+          }
+        },
+        "s2_cred_band": {
+          "params": {
+            "z": 0.5,
+            "lam": 0.18,
+            "kappa": 1.0,
+            "min_ev": 0.015,
+            "max_edge_gap": 0.1,
+            "max_single": 0.025,
+            "max_round_exposure": 0.06
+          },
+          "val": {
+            "strategy": "s2_cred_band",
+            "params": {
+              "z": 0.5,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.015,
+              "max_edge_gap": 0.1,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 313,
+            "wins": 101,
+            "losses": 212,
+            "win_rate_pct": 32.27,
+            "bankroll_finale": 1153.69,
+            "profit": 153.69,
+            "roi_pct": 15.37,
+            "yield_pct": 7.75,
+            "total_staked_pct": 198.4,
+            "avg_stake_pct": 0.57,
+            "max_drawdown_pct": 10.9,
+            "capped_count": 3,
+            "capped_pct": 0.96,
+            "bootstrap_p_value": 0.2345
+          },
+          "test": {
+            "strategy": "s2_cred_band",
+            "params": {
+              "z": 0.5,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.015,
+              "max_edge_gap": 0.1,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 259,
+            "wins": 82,
+            "losses": 177,
+            "win_rate_pct": 31.66,
+            "bankroll_finale": 955.23,
+            "profit": -44.77,
+            "roi_pct": -4.48,
+            "yield_pct": -2.73,
+            "total_staked_pct": 164.2,
+            "avg_stake_pct": 0.72,
+            "max_drawdown_pct": 24.16,
+            "capped_count": 5,
+            "capped_pct": 1.93,
+            "bootstrap_p_value": 0.628
+          },
+          "live_2627": {
+            "strategy": "s2_cred_band",
+            "params": {
+              "z": 0.5,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.015,
+              "max_edge_gap": 0.1,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 59,
+            "wins": 24,
+            "losses": 35,
+            "win_rate_pct": 40.68,
+            "bankroll_finale": 1154.91,
+            "profit": 154.91,
+            "roi_pct": 15.49,
+            "yield_pct": 31.2,
+            "total_staked_pct": 49.6,
+            "avg_stake_pct": 0.78,
+            "max_drawdown_pct": 5.91,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 0.1155
+          }
+        },
+        "s3_soft_bl": {
+          "params": {
+            "delta": 0.08,
+            "sigma0": 0.03,
+            "z": 0.25,
+            "lam": 0.22,
+            "kappa": 0.75,
+            "min_ev": 0.015,
+            "max_single": 0.025,
+            "max_round_exposure": 0.06
+          },
+          "val": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.08,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.22,
+              "kappa": 0.75,
+              "min_ev": 0.015,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 213,
+            "wins": 72,
+            "losses": 141,
+            "win_rate_pct": 33.8,
+            "bankroll_finale": 1054.97,
+            "profit": 54.97,
+            "roi_pct": 5.5,
+            "yield_pct": 8.9,
+            "total_staked_pct": 61.8,
+            "avg_stake_pct": 0.28,
+            "max_drawdown_pct": 4.38,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 0.2465
+          },
+          "test": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.08,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.22,
+              "kappa": 0.75,
+              "min_ev": 0.015,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 209,
+            "wins": 65,
+            "losses": 144,
+            "win_rate_pct": 31.1,
+            "bankroll_finale": 1073.01,
+            "profit": 73.01,
+            "roi_pct": 7.3,
+            "yield_pct": 11.02,
+            "total_staked_pct": 66.3,
+            "avg_stake_pct": 0.31,
+            "max_drawdown_pct": 8.42,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 0.204
+          },
+          "live_2627": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.08,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.22,
+              "kappa": 0.75,
+              "min_ev": 0.015,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 50,
+            "wins": 16,
+            "losses": 34,
+            "win_rate_pct": 32.0,
+            "bankroll_finale": 1038.73,
+            "profit": 38.73,
+            "roi_pct": 3.87,
+            "yield_pct": 24.66,
+            "total_staked_pct": 15.7,
+            "avg_stake_pct": 0.31,
+            "max_drawdown_pct": 2.84,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 0.193
+          }
+        }
+      }
+    }
+  }
+}

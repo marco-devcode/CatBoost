@@ -297,10 +297,35 @@ function MatchCard({ m }: { m: MatchPrediction }) {
               </span>
             </>
           ) : (
-            <span className="pill">Scelta {pickLabel(m.pred)}</span>
+            <>
+              {m.consensus && (
+                <span className={`pill ${m.consensus.argmax_agree ? "pos" : "neg"}`}>
+                  {m.consensus.argmax_agree ? "Consenso 1X2+Gol" : "Divergenza 1X2/Gol"}
+                </span>
+              )}
+              <span className="pill">Scelta {pickLabel(m.pred)}</span>
+            </>
           )}
         </div>
       </div>
+
+      {m.goals && (
+        <div
+          className="bm-row"
+          style={{
+            marginTop: "6px",
+            marginBottom: "8px",
+            fontSize: "0.78rem",
+            color: "var(--muted, #9aa3af)",
+          }}
+        >
+          <span>
+            xG <strong>{m.goals.lam_h.toFixed(2)} - {m.goals.lam_a.toFixed(2)}</strong>
+            {" · "}Over 2.5 <strong>{(m.goals.over25 * 100).toFixed(0)}%</strong>
+            {" · "}BTTS <strong>{(m.goals.btts * 100).toFixed(0)}%</strong>
+          </span>
+        </div>
+      )}
 
       <div className="bars">
         {(["H", "D", "A"] as const).map((k) => (
@@ -343,7 +368,7 @@ function MatchCard({ m }: { m: MatchPrediction }) {
 
       {hasKellyHint ? (
         <div className="kelly-hint">
-          Kelly <strong>{m.kelly!.stake_pct.toFixed(1)}%</strong> su{" "}
+          Kelly Consenso <strong>{m.kelly!.stake_pct.toFixed(1)}%</strong> su{" "}
           <strong>{pickLabel(m.kelly!.pick)}</strong> @ {m.kelly!.odd.toFixed(2)} (modello{" "}
           {(m.kelly!.model_p * 100).toFixed(0)}% contro quota)
         </div>

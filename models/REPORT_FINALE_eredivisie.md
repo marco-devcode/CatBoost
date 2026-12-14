@@ -1,58 +1,58 @@
-# 🏆 Report Finale — CatBoost Eredivisie Match Prediction
+# Report Finale - Dual-Model Pure No-Prior Eredivisie
 
-**Data**: 2026-11-21 15:45
-**Modello migliore**: Baseline (Pi-Rating + FE) — Eredivisie (`v1_baseline`)
-
----
-
-## 1. Confronto Modelli
-
-| Modello | Feature | RPS ↓ | Accuracy |
-|---------|---------|-------|----------|
-| Baseline (Pi-Rating + FE) — Eredivisie | 29 | 0.1308 | 52.67% ◄ **BEST**|
+**Data**: 2026-12-14 15:57
+**Architettura**: Dual-Model Pure No-Prior (1X2 Ensemble + XGBoost Goals) + Consensus Kelly v2 (`dual_no_prior`)
+**Feature 1X2**: `G3_AB` (72 feature, zero quote) | **XGBoost Gol**: 62 feature asimmetriche
 
 ---
 
-## 2. Metriche Modello Migliore
+## 1. Metriche Test Set 25/26 (n = 306, zero leakage)
 
-| Metrica | Valore | Note |
-|---------|--------|------|
-| **Accuracy** | 0.5267 | Target > 0.52 |
-| **RPS** | 0.1308 | Più basso = meglio |
-| **Recall Home Win** | 77.91% | |
-| **Recall Draw** | 0.00% | Classe più difficile |
-| **Recall Away Win** | 63.85% | |
+| Modello | RPS scala repo | RPS 2-soglie | Accuracy |
+|---------|---------------|--------------|----------|
+| **Dual-Model Blend (50/50)** | 0.1316 | 0.19734 | 50.65% |
+| 1X2 Ensemble (4 Famiglie) | - | 0.19658 | 51.63% |
+| XGBoost Goals Matrix (Pure) | - | 0.19864 | 50.00% |
+| Consenso argmax (94.1% gare) | - | - | 51.39% |
+
+**Metriche Gol XGBoost**: MAE gol totali `1.2926` | Over 2.5 `61.76%` | BTTS `63.07%`
+
+---
+
+## 2. Recall per Classe (Dual-Model Blend)
+
+| Metrica | Valore |
+|---------|--------|
+| **Recall Home Win** | 77.21% |
+| **Recall Draw** | 0.00% |
+| **Recall Away Win** | 55.56% |
+| **F1 Macro** | 0.3775 |
 
 ---
 
 ## 3. Confronto con Bookmaker Bet365
 
-| | RPS ↓ | Accuracy |
-|--|-------|----------|
-| **CatBoost (v1_baseline)** | 0.1308 | 52.67% |
-| **Bet365** | 0.1310 | 52.43% |
-| **Delta** | +0.0002 ✅ | +0.0024 ✅ |
+| | RPS scala repo | Accuracy |
+|--|----------------|----------|
+| **Dual-Model Pure No-Prior** | 0.1316 | 50.65% |
+| **Bet365** | 0.1297 | 53.27% |
+| **Delta** | -0.0019 BM vince | -0.0262 |
 
 ---
 
-## 4. Kelly Betting Simulation (didattica, test set)
-
-> ⚠️ Simulazione retrospettiva su dati storici: i risultati reali futuri saranno
-> quasi sempre più conservativi. Kelly dinamico: la quota decide quanto
-> Kelly pieno si prende (c_dynamic da 50% a
-> 10%), con hard cap del
-> 5% / 2%.
+## 4. Consensus Kelly v2 Simulation (TEST_2526)
 
 | Metrica | Valore |
 |---------|--------|
-| Scommesse piazzate | 121 |
+| Regola / Sizing | `Consensus_B_BothEV` / `s3_soft_bl` |
+| Scommesse piazzate | 43 (bloccate turnover brake: 6) |
 | Bankroll iniziale | €1000 |
-| Bankroll finale | €1042.78 |
-| Profitto | €+42.78 |
-| ROI | +4.3% |
-| Stake totale | 63.4% del bankroll |
-
-![Kelly Simulation](kelly_simulation.png)
+| Bankroll finale | €1001.37 |
+| Profitto | €+1.37 |
+| ROI | +0.14% |
+| Yield | +9.02% |
+| Max Drawdown | 0.59% |
+| Puntate al cap | 0 |
 
 ---
 

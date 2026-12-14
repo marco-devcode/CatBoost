@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 
-// Dati reali del modello allenato (verificati contro models/final_report_seriea.json e src/)
+// Dati reali del modello allenato (verificati contro models/final_report_{seriea,eredivisie}.json)
 const DATASET = {
   partite: 6190,
   stagioni: 17,
@@ -13,31 +13,32 @@ const DATASET = {
 };
 
 const PI_RATING = {
-  decay: 2,
-  optimizer: "L-BFGS-B",
-  maxiter: 500,
-  modello: "Poisson con correzione Dixon-Coles (tau)",
+  decay: 1.5,
+  optimizer: "L-BFGS-B (gradiente analitico)",
+  maxiter: 120,
+  modello: "Dixon-Coles walk-forward mensile causale (zero leakage)",
 };
 
 const CATBOOST = {
-  loss: "MultiClass (Residual Logit-Offset)",
-  iterazioni: 60,
+  loss: "Dual-Model Pure No-Prior (1X2 Ensemble + XGBoost Goals)",
+  iterazioni: 4,
   learningRate: 0.02,
   depth: 3,
   l2LeafReg: 30,
   seed: 42,
-  selezione: "Prior continuo log(p_b365) + alberi regolarizzati sui soli 29 fondamentali",
+  selezione:
+    "Zero quote in input: 1X2_Ensemble_4Fam (Dixon-Coles, Ordinal LogReg, CatBoost 5-seed, HistGBM) + XGB_4_Pure_Blend (Separate, Unified 2x Poisson, HybridXG) con Consensus_B_BothEV + turnover brake + cap 6% per giornata",
 };
 
 const METRICHE = {
-  accuracy: 0.5635,
-  accuracyBookmaker: 0.5594,
-  f1Macro: 0.4392,
+  accuracy: 0.5368,
+  accuracyBookmaker: 0.5395,
+  f1Macro: 0.4311,
   f1MacroBookmaker: 0.4265,
-  rpsModello: 0.1295,
-  rpsBookmaker: 0.1296,
+  rpsModello: 0.1331,
+  rpsBookmaker: 0.131,
   rpsNeutro: 0.2,
-  testMatches: 488,
+  testMatches: 380,
 };
 
 const REST_CAP = 7;

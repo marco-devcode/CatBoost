@@ -309,6 +309,53 @@ if b365_present and df_test_b365 is not None and len(bm_probs_list) > 0:
         "max_caps_pct": [round(c * 100, 2) for c in KELLY_DYNAMIC_CONFIG["max_caps"]],
         "n_troncate_al_cap": sum(1 for x in capped_flags if x),
     }
+
+# ── Overlay Dual-Model Pure No-Prior (se salvato da src/model.py) ───────
+dual_snap = None
+dual_bundle_info = None
+try:
+    from dual_model import load_dual_bundle
+    _db = load_dual_bundle(LEAGUE.key)
+    if _db and "eval_snapshot" in _db:
+        dual_snap = _db["eval_snapshot"]
+        dual_bundle_info = {
+            "architecture": _db.get("architecture", "Dual-Model Pure No-Prior"),
+            "feat_tag": _db.get("feat_tag", "G2"),
+            "n_features_1x2": len(_db["ens_1x2"]["features"]),
+            "n_features_xgb": len(_db["xgb_goals"]["features"]),
+            "weights_1x2": _db["ens_1x2"]["weights"],
+            "xgb_blend_weights": [round(float(x), 4) for x in _db["xgb_goals"]["blend_weights"]],
+            "cal_mode_1x2": _db["ens_1x2"]["cal_mode"],
+            "xgb_calibrator": _db["xgb_goals"]["calibrator"],
+            "kelly_cfg": _db["kelly_cfg"],
+        }
+        _kt = dual_snap["kelly_test_2526"]
+        if kelly_metrics is not None:
+            kelly_metrics["bankroll_iniziale"] = float(_kt["initial_bankroll"])
+            kelly_metrics["bankroll_finale"] = float(_kt["final_bankroll"])
+            kelly_metrics["profitto"] = float(_kt["profit_eur"])
+            kelly_metrics["roi_pct"] = float(_kt["roi_pct"])
+            kelly_metrics["scommesse"] = int(_kt["n_bets"])
+            kelly_metrics["stake_totale_pct"] = round(float(_kt["total_staked_eur"]) / float(_kt["initial_bankroll"]) * 100.0, 1)
+            kelly_metrics["mode"] = "consenso_v2"
+            kelly_metrics["n_troncate_al_cap"] = int(_kt["capped_bets"])
+            kelly_metrics["consensus_rule"] = str(_db["kelly_cfg"]["rule"])
+            kelly_metrics["sizing_mode"] = str(_db["kelly_cfg"]["sizing"])
+            kelly_metrics["yield_pct"] = float(_kt["yield_pct"])
+            kelly_metrics["max_drawdown_pct"] = float(_kt["max_drawdown_pct"])
+            kelly_metrics["braked_count"] = int(_kt["braked_count"])
+        _t2 = dual_snap["test_2526"]
+        print(f"\n{'═'*55}")
+        print(f"  DUAL-MODEL PURE NO-PRIOR ({LEAGUE.name}, TEST_2526 n={dual_snap['n_test_2526']})")
+        print(f"{'═'*55}")
+        print(f"  RPS 2-thresh Blend : {_t2['rps_blend']:.5f} (1X2={_t2['rps_1x2']:.5f}, XGB={_t2['rps_xgb_goals']:.5f}, B365={_t2['rps_bet365']})")
+        print(f"  Acc Blend          : {_t2['acc_blend_pct']:.2f}% | Consenso {_t2['agree_pct']:.1f}% (Acc {_t2['acc_agree_pct']:.2f}%)")
+        print(f"  Gol MAE / O2.5/BTTS: {_t2['mae_total_goals']:.4f} / {_t2['acc_over25_pct']:.1f}% / {_t2['acc_btts_pct']:.1f}%")
+        print(f"  Consensus Kelly v2 : ROI {_kt['roi_pct']:+.2f}% | Yield {_kt['yield_pct']:+.2f}% | DD {_kt['max_drawdown_pct']:.2f}% | n={_kt['n_bets']} | braked={_kt['braked_count']}")
+except Exception as _de:
+    print(f"  [warn] dual_model snapshot non caricato: {_de}")
+
+if kelly_metrics is not None and dual_snap is None:
     print(f"\n{'═'*55}")
     print(f"  KELLY SIMULATION (dinamico, bankroll €1000)")
     print(f"{'═'*55}")
@@ -493,13 +540,106 @@ if kelly_metrics is not None:
     final_metrics["kelly"] = kelly_metrics
 if shap_metrics is not None:
     final_metrics["shap_neopromossa"] = shap_metrics
+if dual_snap is not None and dual_bundle_info is not None:
+    _t2 = dual_snap["test_2526"]
+    final_metrics["best_model"] = "dual_no_prior"
+    final_metrics["best_model_desc"] = dual_bundle_info["architecture"]
+    final_metrics["accuracy"] = round(float(_t2["acc_blend_pct"]) / 100.0, 4)
+    final_metrics["rps_model"] = round(float(_t2["rps_blend_repo_scale"]), 4)
+    final_metrics["n_test"] = int(dual_snap["n_test_2526"])
+    final_metrics["n_features"] = int(dual_bundle_info["n_features_1x2"])
+    final_metrics["features"] = list(_db["ens_1x2"]["features"])
+    if "f1_macro" in _t2:
+        final_metrics["f1_macro"] = _t2["f1_macro"]
+        final_metrics["f1_weighted"] = _t2["f1_weighted"]
+        final_metrics["f1_per_class"] = _t2["f1_per_class"]
+        final_metrics["precision_per_class"] = _t2["precision_per_class"]
+        final_metrics["recall_per_class"] = _t2["recall_per_class"]
+        final_metrics["recall_home"] = _t2["recall_per_class"]["H"]
+        final_metrics["recall_draw"] = _t2["recall_per_class"]["D"]
+        final_metrics["recall_away"] = _t2["recall_per_class"]["A"]
+    if _t2.get("rps_bet365_repo_scale") is not None:
+        final_metrics["rps_bookmaker"] = round(float(_t2["rps_bet365_repo_scale"]), 4)
+        final_metrics["accuracy_bookmaker"] = round(float(_t2["acc_bet365_pct"]) / 100.0, 4)
+        final_metrics["beats_bookmaker_rps"] = bool(_t2["rps_blend"] < _t2["rps_bet365"])
+    final_metrics["dual_model"] = {
+        **dual_bundle_info,
+        **dual_snap,
+    }
 
 with open(LEAGUE.report_path('final_report'), 'w') as f:
     json.dump(final_metrics, f, indent=2, ensure_ascii=False)
 print("\n  Salvato: models/final_report.json")
 
 # ── Report Markdown ─────────────────────────────────────────────────────
-report_md = f"""# 🏆 Report Finale — CatBoost {LEAGUE.name} Match Prediction
+if dual_snap is not None and dual_bundle_info is not None:
+    _t2 = dual_snap["test_2526"]
+    _kt = dual_snap["kelly_test_2526"]
+    _bm_rps_md = final_metrics.get("rps_bookmaker")
+    _bm_acc_md = final_metrics.get("accuracy_bookmaker")
+    report_md = f"""# Report Finale - Dual-Model Pure No-Prior {LEAGUE.name}
+
+**Data**: {pd.Timestamp.now().strftime('%Y-%m-%d %H:%M')}
+**Architettura**: {dual_bundle_info['architecture']} (`dual_no_prior`)
+**Feature 1X2**: `{dual_bundle_info['feat_tag']}` ({dual_bundle_info['n_features_1x2']} feature, zero quote) | **XGBoost Gol**: {dual_bundle_info['n_features_xgb']} feature asimmetriche
+
+---
+
+## 1. Metriche Test Set 25/26 (n = {dual_snap['n_test_2526']}, zero leakage)
+
+| Modello | RPS scala repo | RPS 2-soglie | Accuracy |
+|---------|---------------|--------------|----------|
+| **Dual-Model Blend (50/50)** | {_t2['rps_blend_repo_scale']:.4f} | {_t2['rps_blend']:.5f} | {_t2['acc_blend_pct']:.2f}% |
+| 1X2 Ensemble (4 Famiglie) | - | {_t2['rps_1x2']:.5f} | {_t2['acc_1x2_pct']:.2f}% |
+| XGBoost Goals Matrix (Pure) | - | {_t2['rps_xgb_goals']:.5f} | {_t2['acc_xgb_pct']:.2f}% |
+| Consenso argmax ({_t2['agree_pct']:.1f}% gare) | - | - | {_t2['acc_agree_pct']:.2f}% |
+
+**Metriche Gol XGBoost**: MAE gol totali `{_t2['mae_total_goals']:.4f}` | Over 2.5 `{_t2['acc_over25_pct']:.2f}%` | BTTS `{_t2['acc_btts_pct']:.2f}%`
+
+---
+
+## 2. Recall per Classe (Dual-Model Blend)
+
+| Metrica | Valore |
+|---------|--------|
+| **Recall Home Win** | {final_metrics['recall_home']:.2%} |
+| **Recall Draw** | {final_metrics['recall_draw']:.2%} |
+| **Recall Away Win** | {final_metrics['recall_away']:.2%} |
+| **F1 Macro** | {final_metrics['f1_macro']:.4f} |
+
+"""
+    if _bm_rps_md is not None and _bm_acc_md is not None:
+        report_md += f"""---
+
+## 3. Confronto con Bookmaker Bet365
+
+| | RPS scala repo | Accuracy |
+|--|----------------|----------|
+| **Dual-Model Pure No-Prior** | {final_metrics['rps_model']:.4f} | {final_metrics['accuracy']:.2%} |
+| **Bet365** | {_bm_rps_md:.4f} | {_bm_acc_md:.2%} |
+| **Delta** | {_bm_rps_md - final_metrics['rps_model']:+.4f} {'OK' if final_metrics['rps_model'] < _bm_rps_md else 'BM vince'} | {final_metrics['accuracy'] - _bm_acc_md:+.4f} |
+
+"""
+    if kelly_metrics is not None:
+        report_md += f"""---
+
+## 4. Consensus Kelly v2 Simulation (TEST_2526)
+
+| Metrica | Valore |
+|---------|--------|
+| Regola / Sizing | `{kelly_metrics.get('consensus_rule')}` / `{kelly_metrics.get('sizing_mode')}` |
+| Scommesse piazzate | {_kt['n_bets']} (bloccate turnover brake: {_kt['braked_count']}) |
+| Bankroll iniziale | €{_kt['initial_bankroll']:.0f} |
+| Bankroll finale | €{_kt['final_bankroll']:.2f} |
+| Profitto | €{_kt['profit_eur']:+.2f} |
+| ROI | {_kt['roi_pct']:+.2f}% |
+| Yield | {_kt['yield_pct']:+.2f}% |
+| Max Drawdown | {_kt['max_drawdown_pct']:.2f}% |
+| Puntate al cap | {_kt['capped_bets']} |
+
+"""
+else:
+    report_md = f"""# Report Finale - CatBoost {LEAGUE.name} Match Prediction
 
 **Data**: {pd.Timestamp.now().strftime('%Y-%m-%d %H:%M')}
 **Modello migliore**: {best['desc']} (`{best_key}`)
@@ -508,15 +648,15 @@ report_md = f"""# 🏆 Report Finale — CatBoost {LEAGUE.name} Match Prediction
 
 ## 1. Confronto Modelli
 
-| Modello | Feature | RPS ↓ | Accuracy |
-|---------|---------|-------|----------|
+| Modello | Feature | RPS | Accuracy |
+|---------|---------|-----|----------|
 """
-for key, r in results.items():
-    marker = " ◄ **BEST**" if key == best_key else ""
-    n_feat = r['X_test'].shape[1]
-    report_md += f"| {r['desc']} | {n_feat} | {r['rps']:.4f} | {r['accuracy']:.2%}{marker}|\n"
+    for key, r in results.items():
+        marker = " BEST" if key == best_key else ""
+        n_feat = r['X_test'].shape[1]
+        report_md += f"| {r['desc']} | {n_feat} | {r['rps']:.4f} | {r['accuracy']:.2%}{marker}|\n"
 
-report_md += f"""
+    report_md += f"""
 ---
 
 ## 2. Metriche Modello Migliore
@@ -524,36 +664,30 @@ report_md += f"""
 | Metrica | Valore | Note |
 |---------|--------|------|
 | **Accuracy** | {best['accuracy']:.4f} | Target > 0.52 |
-| **RPS** | {best['rps']:.4f} | Più basso = meglio |
+| **RPS** | {best['rps']:.4f} | Piu basso = meglio |
 | **Recall Home Win** | {home_recall:.2%} | |
-| **Recall Draw** | {draw_recall:.2%} | Classe più difficile |
+| **Recall Draw** | {draw_recall:.2%} | Classe piu difficile |
 | **Recall Away Win** | {away_recall:.2%} | |
 
 """
 
-if rps_bm is not None:
-    report_md += f"""---
+    if rps_bm is not None:
+        report_md += f"""---
 
 ## 3. Confronto con Bookmaker Bet365
 
-| | RPS ↓ | Accuracy |
-|--|-------|----------|
+| | RPS | Accuracy |
+|--|-----|----------|
 | **CatBoost ({best_key})** | {best['rps']:.4f} | {best['accuracy']:.2%} |
 | **Bet365** | {rps_bm:.4f} | {acc_bm:.2%} |
-| **Delta** | {rps_bm - best['rps']:+.4f} {'✅' if best['rps'] < rps_bm else '⚠️'} | {best['accuracy'] - acc_bm:+.4f} {'✅' if best['accuracy'] > acc_bm else '⚠️'} |
+| **Delta** | {rps_bm - best['rps']:+.4f} | {best['accuracy'] - acc_bm:+.4f} |
 
 """
 
-if kelly_metrics is not None:
-    report_md += f"""---
+    if kelly_metrics is not None:
+        report_md += f"""---
 
 ## 4. Kelly Betting Simulation (didattica, test set)
-
-> ⚠️ Simulazione retrospettiva su dati storici: i risultati reali futuri saranno
-> quasi sempre più conservativi. Kelly dinamico: la quota decide quanto
-> Kelly pieno si prende (c_dynamic da {int(KELLY_DYNAMIC_CONFIG['c_dynamic'][0]*100)}% a
-> {int(KELLY_DYNAMIC_CONFIG['c_dynamic'][-1]*100)}%), con hard cap del
-> {int(KELLY_DYNAMIC_CONFIG['max_caps'][0]*100)}% / {int(KELLY_DYNAMIC_CONFIG['max_caps'][1]*100)}%.
 
 | Metrica | Valore |
 |---------|--------|

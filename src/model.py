@@ -451,6 +451,14 @@ def main(league, fast: bool = False, tune: bool = False):
         save_model_and_metrics(final_model, final_metrics,
                                list(X_train.columns), league, "v1")
 
+    # Addestra e salva il Dual-Model Pure No-Prior (1X2 Ensemble + XGBoost Goals)
+    # + configurazione Consensus Kelly v2 senza toccare i .cbm legacy.
+    try:
+        from dual_model import train_and_save_dual_model
+        train_and_save_dual_model(league.key)
+    except Exception as e:
+        print(f"  [WARN] Dual-Model training fallito ({e}): modelli legacy .cbm restano attivi.")
+
     print(f"\n{'═'*55}")
     print(f"  FASE 4 COMPLETATA — {league.name}")
     print(f"  Modello: {league.model_name}")

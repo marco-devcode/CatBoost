@@ -1,0 +1,94 @@
+name: Pre-Match Formazioni e Kelly Brake
+
+# Stage 2 (Soluzione D): controlla formazioni ufficiali e infortuni ~45-75 min
+# prima del calcio d'inizio usando API-Football (secret API_FOOTBALL_KEY).
+# Se il secret non e' impostato o non ci sono partite imminenti, esce con 0
+# senza modificare i JSON.
+
+on:
+  schedule:
+    - cron: "15 10-21 * * 5,6,0,1"
+  workflow_dispatch:
+    inputs:
+      league:
+        description: "Campionato (seriea, eredivisie o all)"
+        required: false
+        default: "all"
+      window_minutes:
+        description: "Finestra pre-partita in minuti"
+        required: false
+        default: "90"
+
+permissions:
+  contents: write
+
+jobs:
+  prematch-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        league: [seriea, eredivisie]
+
+    steps:
+      - name: Controlla filtro input league
+        id: filt
+        run: |
+          REQ="${{ github.event.inputs.league || 'all' }}"
+          if [ "$REQ" = "all" ] || [ "$REQ" = "${{ matrix.league }}" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout
+        if: steps.filt.outputs.run == 'true'
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Setup Python
+        if: steps.filt.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installa dipendenze leggere
+        if: steps.filt.outputs.run == 'true'
+        run: pip install pandas numpy
+
+      - name: Verifica API_FOOTBALL_KEY e aggiorna formazioni pre-match
+        if: steps.filt.outputs.run == 'true'
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: |
+          if [ -z "$API_FOOTBALL_KEY" ]; then
+            echo "ATTENZIONE: secret API_FOOTBALL_KEY non impostato. Aggiungilo in GitHub Settings > Secrets > Actions per attivare le formazioni ufficiali live."
+            exit 0
+          fi
+          WIN="${{ github.event.inputs.window_minutes || '90' }}"
+          python scripts/prematch_lineup_check.py --league ${{ matrix.league }} --window-minutes "$WIN"
+
+      - name: Commit e push (solo se aggiornato)
+        if: steps.filt.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add webapp/public/
+          if git diff --cached --quiet; then
+            echo "Nessun aggiornamento formazioni: niente da committare."
+            exit 0
+          fi
+          git commit -m "ci: formazioni pre-match ${{ matrix.league }} ($(date -u +%Y-%m-%dT%H:%MZ))"
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "Push rifiutato: rebase e ritento ($i/3)"
+            git pull --rebase --autostash origin main || {
+              git rebase --abort 2>/dev/null || true
+              git reset --hard HEAD 2>/dev/null || true
+              exit 1
+            }
+          done
+          exit 1

@@ -161,6 +161,15 @@ function BetCard({ b }: { b: KellyBet }) {
         <span className="bet-pick-odd num">@ {b.odd.toFixed(2)}</span>
       </div>
 
+      {b.model_p_1x2 !== undefined && b.model_p_goals !== undefined && (
+        <div style={{ fontSize: "0.75rem", color: "#8a8e96", marginBottom: "8px" }}>
+          1X2: {b.model_p_1x2.toFixed(1)}% · XGB Gol: {b.model_p_goals.toFixed(1)}%
+          {b.consensus_agree !== undefined && (
+            <> · {b.consensus_agree ? "Consenso pieno" : "BothEV"}</>
+          )}
+        </div>
+      )}
+
       <div className="bet-grid">
         <div className="bet-cell">
           <span className="bet-num">{b.model_p.toFixed(1)}%</span>
@@ -398,6 +407,9 @@ export default function KellyPage() {
             <span className={kelly.profitto >= 0 ? "pos" : "neg"}>
               {kelly.profitto >= 0 ? "+" : "-"}€{Math.abs(kelly.profitto).toFixed(2)}
             </span>
+            {kelly.yield_pct !== undefined && (
+              <> · Yield {kelly.yield_pct >= 0 ? "+" : ""}{kelly.yield_pct.toFixed(1)}%</>
+            )}
           </div>
         </div>
 
@@ -405,7 +417,13 @@ export default function KellyPage() {
           <div className="kpi-label">Puntate eseguite</div>
           <div className="kpi-value">{kelly.scommesse}</div>
           <div className="kpi-delta">
-            {kelly.capped ?? kelly.n_troncate_al_cap ?? 0} limitate dal tetto massimo
+            {kelly.capped ?? kelly.n_troncate_al_cap ?? 0} al cap
+            {kelly.max_drawdown_pct !== undefined && (
+              <> · Max DD {kelly.max_drawdown_pct.toFixed(1)}%</>
+            )}
+            {kelly.consensus_rule && (
+              <> · {kelly.consensus_rule}</>
+            )}
           </div>
         </div>
 

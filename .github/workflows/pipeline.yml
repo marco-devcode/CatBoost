@@ -91,7 +91,18 @@ jobs:
       - name: Feature engineering
         run: python src/features.py --league ${{ matrix.league }}
 
-      - name: Train CatBoost
+      - name: Cache dati esterni Transfermarkt
+        uses: actions/cache@v4
+        with:
+          path: data/external
+          key: tm-external-v1
+
+      - name: Aggiorna dati esterni e formazioni (non bloccante)
+        run: |
+          python scripts/download_external_data.py || true
+          python scripts/build_lineups_features.py || true
+
+      - name: Train CatBoost + Dual-Model Pure No-Prior
         run: python src/model.py --league ${{ matrix.league }}
 
       # evaluate.py e' uno script lineare: la lega si risolve dalla env.

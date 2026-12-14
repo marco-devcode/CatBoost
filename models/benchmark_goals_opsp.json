@@ -1,0 +1,1233 @@
+{
+  "generated_at": "2026-12-14 02:04:08",
+  "leagues": {
+    "seriea": {
+      "league": "seriea",
+      "elapsed_s": 405.1,
+      "bet365_ref_test_2526": {
+        "n": 380,
+        "rps": 0.19657,
+        "log_loss": 0.98233,
+        "accuracy_pct": 53.95,
+        "ece": 0.04252,
+        "draw_recall_pct": 1.01
+      },
+      "op_sp_ablation": {
+        "base": {
+          "label": "G2+ab3_missing_mv",
+          "n_features": 79,
+          "val": {
+            "n": 760,
+            "rps": 0.18644,
+            "log_loss": 0.96758,
+            "accuracy_pct": 53.42,
+            "ece": 0.03185,
+            "draw_recall_pct": 0.0
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.20047,
+            "log_loss": 0.99165,
+            "accuracy_pct": 53.16,
+            "ece": 0.04008,
+            "draw_recall_pct": 3.03
+          }
+        },
+        "op_goals": {
+          "cols": [
+            "op_gf_e8_diff",
+            "op_ga_e8_diff",
+            "op_gd_e20_diff"
+          ],
+          "val": {
+            "n": 760,
+            "rps": 0.18588,
+            "log_loss": 0.96604,
+            "accuracy_pct": 53.68,
+            "ece": 0.03615,
+            "draw_recall_pct": 0.45
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.20076,
+            "log_loss": 0.99289,
+            "accuracy_pct": 53.16,
+            "ece": 0.03447,
+            "draw_recall_pct": 3.03
+          },
+          "delta_val_rps": -0.00056,
+          "delta_test_rps": 0.00029
+        },
+        "sp_goals": {
+          "cols": [
+            "sp_gf_e12_diff",
+            "sp_ga_e12_diff",
+            "sp_gd_e25_diff"
+          ],
+          "val": {
+            "n": 760,
+            "rps": 0.18594,
+            "log_loss": 0.9665,
+            "accuracy_pct": 53.42,
+            "ece": 0.03139,
+            "draw_recall_pct": 0.45
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.2007,
+            "log_loss": 0.99297,
+            "accuracy_pct": 53.42,
+            "ece": 0.03077,
+            "draw_recall_pct": 3.03
+          },
+          "delta_val_rps": -0.0005,
+          "delta_test_rps": 0.00023
+        },
+        "sp_matchup": {
+          "cols": [
+            "sp_matchup_home",
+            "sp_matchup_away",
+            "sp_matchup_diff"
+          ],
+          "val": {
+            "n": 760,
+            "rps": 0.18603,
+            "log_loss": 0.96664,
+            "accuracy_pct": 53.68,
+            "ece": 0.03327,
+            "draw_recall_pct": 0.45
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.20063,
+            "log_loss": 0.99285,
+            "accuracy_pct": 53.16,
+            "ece": 0.03408,
+            "draw_recall_pct": 3.03
+          },
+          "delta_val_rps": -0.00041,
+          "delta_test_rps": 0.00016
+        },
+        "op_sp_xg": {
+          "cols": [
+            "op_xg_for_e10_diff",
+            "op_xg_ag_e10_diff",
+            "op_xgd_e15_diff",
+            "sp_xg_for_e15_diff",
+            "sp_xg_ag_e15_diff",
+            "sp_xgd_e20_diff",
+            "sp_share_diff"
+          ],
+          "val": {
+            "n": 760,
+            "rps": 0.18659,
+            "log_loss": 0.96892,
+            "accuracy_pct": 53.16,
+            "ece": 0.03267,
+            "draw_recall_pct": 0.45
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.20048,
+            "log_loss": 0.99127,
+            "accuracy_pct": 52.89,
+            "ece": 0.04001,
+            "draw_recall_pct": 1.01
+          },
+          "delta_val_rps": 0.00015,
+          "delta_test_rps": 1e-05
+        },
+        "all_op_sp": {
+          "n_features": 95,
+          "val": {
+            "n": 760,
+            "rps": 0.18616,
+            "log_loss": 0.96734,
+            "accuracy_pct": 53.55,
+            "ece": 0.03133,
+            "draw_recall_pct": 0.45
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.20068,
+            "log_loss": 0.99241,
+            "accuracy_pct": 53.16,
+            "ece": 0.03547,
+            "draw_recall_pct": 2.02
+          },
+          "delta_val_rps": -0.00028,
+          "delta_test_rps": 0.00021
+        }
+      },
+      "op_sp_importances": [
+        {
+          "feature": "op_xgd_e15_diff",
+          "rank": 22,
+          "of": 95,
+          "importance": 1.3963
+        },
+        {
+          "feature": "op_xg_ag_e10_diff",
+          "rank": 26,
+          "of": 95,
+          "importance": 1.299
+        },
+        {
+          "feature": "sp_matchup_home",
+          "rank": 42,
+          "of": 95,
+          "importance": 0.8691
+        },
+        {
+          "feature": "op_gd_e20_diff",
+          "rank": 53,
+          "of": 95,
+          "importance": 0.6487
+        },
+        {
+          "feature": "sp_xg_ag_e15_diff",
+          "rank": 54,
+          "of": 95,
+          "importance": 0.6397
+        },
+        {
+          "feature": "sp_matchup_diff",
+          "rank": 55,
+          "of": 95,
+          "importance": 0.6244
+        },
+        {
+          "feature": "op_ga_e8_diff",
+          "rank": 58,
+          "of": 95,
+          "importance": 0.597
+        },
+        {
+          "feature": "sp_ga_e12_diff",
+          "rank": 64,
+          "of": 95,
+          "importance": 0.5342
+        },
+        {
+          "feature": "op_xg_for_e10_diff",
+          "rank": 69,
+          "of": 95,
+          "importance": 0.4984
+        },
+        {
+          "feature": "sp_gf_e12_diff",
+          "rank": 71,
+          "of": 95,
+          "importance": 0.4927
+        },
+        {
+          "feature": "sp_share_diff",
+          "rank": 77,
+          "of": 95,
+          "importance": 0.4611
+        },
+        {
+          "feature": "sp_xgd_e20_diff",
+          "rank": 78,
+          "of": 95,
+          "importance": 0.424
+        },
+        {
+          "feature": "op_gf_e8_diff",
+          "rank": 79,
+          "of": 95,
+          "importance": 0.4033
+        },
+        {
+          "feature": "sp_gd_e25_diff",
+          "rank": 80,
+          "of": 95,
+          "importance": 0.4031
+        },
+        {
+          "feature": "sp_matchup_away",
+          "rank": 81,
+          "of": 95,
+          "importance": 0.396
+        },
+        {
+          "feature": "sp_xg_for_e15_diff",
+          "rank": 85,
+          "of": 95,
+          "importance": 0.3484
+        }
+      ],
+      "val_selected_op_sp": [
+        "op_goals",
+        "sp_goals",
+        "sp_matchup"
+      ],
+      "goal_models": {
+        "GoalA_Poisson_CB": {
+          "val": {
+            "n": 760,
+            "rps": 0.18758,
+            "log_loss": 0.96884,
+            "accuracy_pct": 53.55,
+            "ece": 0.03971,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.2434,
+            "rmse_total_goals": 1.5287,
+            "poisson_dev": 1.774,
+            "over25_acc_pct": 57.76,
+            "over25_brier": 0.24477,
+            "btts_acc_pct": 53.03,
+            "btts_brier": 0.24841,
+            "rho": -0.18,
+            "temp": 1.0
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.19949,
+            "log_loss": 0.98869,
+            "accuracy_pct": 53.16,
+            "ece": 0.03174,
+            "draw_recall_pct": 1.01,
+            "mae_total_goals": 1.2846,
+            "rmse_total_goals": 1.5565,
+            "poisson_dev": 1.8456,
+            "over25_acc_pct": 48.16,
+            "over25_brier": 0.25449,
+            "btts_acc_pct": 45.0,
+            "btts_brier": 0.25568,
+            "rho": -0.18,
+            "temp": 1.0
+          }
+        },
+        "GoalA_Poisson_Blend": {
+          "val": {
+            "n": 760,
+            "rps": 0.18786,
+            "log_loss": 0.96967,
+            "accuracy_pct": 53.29,
+            "ece": 0.03412,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.243,
+            "rmse_total_goals": 1.5287,
+            "poisson_dev": 1.7758,
+            "over25_acc_pct": 56.97,
+            "over25_brier": 0.24483,
+            "btts_acc_pct": 52.5,
+            "btts_brier": 0.24835,
+            "rho": -0.18,
+            "temp": 1.0
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.19907,
+            "log_loss": 0.98699,
+            "accuracy_pct": 52.63,
+            "ece": 0.02979,
+            "draw_recall_pct": 1.01,
+            "mae_total_goals": 1.2877,
+            "rmse_total_goals": 1.5585,
+            "poisson_dev": 1.8454,
+            "over25_acc_pct": 48.16,
+            "over25_brier": 0.25514,
+            "btts_acc_pct": 47.11,
+            "btts_brier": 0.2557,
+            "rho": -0.18,
+            "temp": 1.0
+          }
+        },
+        "GoalB_Hybrid_XG": {
+          "val": {
+            "n": 760,
+            "rps": 0.18792,
+            "log_loss": 0.96964,
+            "accuracy_pct": 53.82,
+            "ece": 0.03742,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.2423,
+            "rmse_total_goals": 1.5233,
+            "poisson_dev": 1.7704,
+            "over25_acc_pct": 55.26,
+            "over25_brier": 0.24472,
+            "btts_acc_pct": 53.68,
+            "btts_brier": 0.24788,
+            "rho": -0.18,
+            "temp": 1.0
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.20075,
+            "log_loss": 0.99389,
+            "accuracy_pct": 52.63,
+            "ece": 0.0363,
+            "draw_recall_pct": 1.01,
+            "mae_total_goals": 1.2625,
+            "rmse_total_goals": 1.5309,
+            "poisson_dev": 1.8341,
+            "over25_acc_pct": 54.74,
+            "over25_brier": 0.24991,
+            "btts_acc_pct": 45.53,
+            "btts_brier": 0.25174,
+            "rho": -0.18,
+            "temp": 1.0
+          }
+        },
+        "GoalC_Decomposed_OP_SP": {
+          "val": {
+            "n": 760,
+            "rps": 0.1885,
+            "log_loss": 0.97214,
+            "accuracy_pct": 53.03,
+            "ece": 0.04004,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.2468,
+            "rmse_total_goals": 1.5319,
+            "poisson_dev": 1.7785,
+            "over25_acc_pct": 56.97,
+            "over25_brier": 0.24535,
+            "btts_acc_pct": 51.97,
+            "btts_brier": 0.24912,
+            "rho": -0.18,
+            "temp": 1.0
+          },
+          "test_2526": {
+            "n": 380,
+            "rps": 0.20033,
+            "log_loss": 0.99152,
+            "accuracy_pct": 52.11,
+            "ece": 0.03725,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.284,
+            "rmse_total_goals": 1.5552,
+            "poisson_dev": 1.8476,
+            "over25_acc_pct": 49.74,
+            "over25_brier": 0.25396,
+            "btts_acc_pct": 46.32,
+            "btts_brier": 0.25584,
+            "rho": -0.18,
+            "temp": 1.0
+          }
+        }
+      },
+      "best_goal_model_by_val": "GoalA_Poisson_CB",
+      "ens_1x2": {
+        "val": {
+          "n": 760,
+          "rps": 0.18649,
+          "log_loss": 0.96843,
+          "accuracy_pct": 53.29,
+          "ece": 0.0352,
+          "draw_recall_pct": 0.0
+        },
+        "test_2526": {
+          "n": 380,
+          "rps": 0.19976,
+          "log_loss": 0.99118,
+          "accuracy_pct": 53.42,
+          "ece": 0.03114,
+          "draw_recall_pct": 2.02
+        }
+      },
+      "super_ensemble": {
+        "weights": {
+          "1X2_Ensemble": 0.6432,
+          "GoalA_Poisson_CB": 0.1588,
+          "GoalA_Poisson_Blend": 0.0911,
+          "GoalB_Hybrid_XG": 0.107,
+          "GoalC_Decomposed_OP_SP": 0.0
+        },
+        "val": {
+          "n": 760,
+          "rps": 0.18655,
+          "log_loss": 0.96697,
+          "accuracy_pct": 53.16,
+          "ece": 0.02979,
+          "draw_recall_pct": 0.0
+        },
+        "test_2526": {
+          "n": 380,
+          "rps": 0.19942,
+          "log_loss": 0.98919,
+          "accuracy_pct": 53.16,
+          "ece": 0.02988,
+          "draw_recall_pct": 2.02
+        }
+      },
+      "kelly_test_2526": {
+        "1X2_Ensemble": {
+          "s1_baker_mchale": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.25,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.025,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 159,
+            "wins": 61,
+            "losses": 98,
+            "win_rate_pct": 38.36,
+            "bankroll_finale": 768.84,
+            "profit": -231.16,
+            "roi_pct": -23.12,
+            "yield_pct": -17.37,
+            "total_staked_pct": 133.1,
+            "avg_stake_pct": 1.0,
+            "max_drawdown_pct": 25.24,
+            "capped_count": 16,
+            "capped_pct": 10.06,
+            "bootstrap_p_value": 0.948
+          },
+          "s3_soft_bl": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.04,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.15,
+              "kappa": 0.75,
+              "min_ev": 0.005,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 0,
+            "wins": 0,
+            "losses": 0,
+            "win_rate_pct": 0.0,
+            "bankroll_finale": 1000.0,
+            "profit": 0.0,
+            "roi_pct": 0.0,
+            "yield_pct": 0.0,
+            "total_staked_pct": 0.0,
+            "avg_stake_pct": 0.0,
+            "max_drawdown_pct": 0.0,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 1.0
+          }
+        },
+        "GoalA_Poisson_CB": {
+          "s1_baker_mchale": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.5,
+              "lam": 0.12,
+              "kappa": 1.0,
+              "min_ev": 0.015,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 110,
+            "wins": 35,
+            "losses": 75,
+            "win_rate_pct": 31.82,
+            "bankroll_finale": 971.37,
+            "profit": -28.63,
+            "roi_pct": -2.86,
+            "yield_pct": -6.43,
+            "total_staked_pct": 44.5,
+            "avg_stake_pct": 0.41,
+            "max_drawdown_pct": 6.9,
+            "capped_count": 1,
+            "capped_pct": 0.91,
+            "bootstrap_p_value": 0.647
+          },
+          "s3_soft_bl": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.04,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.15,
+              "kappa": 0.75,
+              "min_ev": 0.005,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 0,
+            "wins": 0,
+            "losses": 0,
+            "win_rate_pct": 0.0,
+            "bankroll_finale": 1000.0,
+            "profit": 0.0,
+            "roi_pct": 0.0,
+            "yield_pct": 0.0,
+            "total_staked_pct": 0.0,
+            "avg_stake_pct": 0.0,
+            "max_drawdown_pct": 0.0,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 1.0
+          }
+        },
+        "SUPER_ENS": {
+          "s1_baker_mchale": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.75,
+              "lam": 0.12,
+              "kappa": 1.0,
+              "min_ev": 0.04,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 102,
+            "wins": 33,
+            "losses": 69,
+            "win_rate_pct": 32.35,
+            "bankroll_finale": 881.19,
+            "profit": -118.81,
+            "roi_pct": -11.88,
+            "yield_pct": -17.11,
+            "total_staked_pct": 69.4,
+            "avg_stake_pct": 0.72,
+            "max_drawdown_pct": 11.88,
+            "capped_count": 1,
+            "capped_pct": 0.98,
+            "bootstrap_p_value": 0.8855
+          },
+          "s3_soft_bl": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.08,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.15,
+              "kappa": 0.75,
+              "min_ev": 0.005,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 134,
+            "wins": 40,
+            "losses": 94,
+            "win_rate_pct": 29.85,
+            "bankroll_finale": 938.71,
+            "profit": -61.29,
+            "roi_pct": -6.13,
+            "yield_pct": -29.17,
+            "total_staked_pct": 21.0,
+            "avg_stake_pct": 0.16,
+            "max_drawdown_pct": 6.13,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 0.9835
+          }
+        }
+      }
+    },
+    "eredivisie": {
+      "league": "eredivisie",
+      "elapsed_s": 261.5,
+      "bet365_ref_test_2526": {
+        "n": 306,
+        "rps": 0.19461,
+        "log_loss": 0.97837,
+        "accuracy_pct": 53.27,
+        "ece": 0.04423,
+        "draw_recall_pct": 0.0
+      },
+      "op_sp_ablation": {
+        "base": {
+          "label": "G2+all_AB",
+          "n_features": 72,
+          "val": {
+            "n": 612,
+            "rps": 0.18406,
+            "log_loss": 0.9344,
+            "accuracy_pct": 56.05,
+            "ece": 0.03203,
+            "draw_recall_pct": 0.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19699,
+            "log_loss": 0.98082,
+            "accuracy_pct": 51.63,
+            "ece": 0.04136,
+            "draw_recall_pct": 0.0
+          }
+        },
+        "op_goals": {
+          "cols": [
+            "op_gf_e8_diff",
+            "op_ga_e8_diff",
+            "op_gd_e20_diff"
+          ],
+          "val": {
+            "n": 612,
+            "rps": 0.1847,
+            "log_loss": 0.9366,
+            "accuracy_pct": 55.23,
+            "ece": 0.02847,
+            "draw_recall_pct": 0.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19689,
+            "log_loss": 0.98013,
+            "accuracy_pct": 50.65,
+            "ece": 0.04449,
+            "draw_recall_pct": 0.0
+          },
+          "delta_val_rps": 0.00064,
+          "delta_test_rps": -0.0001
+        },
+        "sp_goals": {
+          "cols": [
+            "sp_gf_e12_diff",
+            "sp_ga_e12_diff",
+            "sp_gd_e25_diff"
+          ],
+          "val": {
+            "n": 612,
+            "rps": 0.18467,
+            "log_loss": 0.93629,
+            "accuracy_pct": 55.23,
+            "ece": 0.03126,
+            "draw_recall_pct": 0.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19712,
+            "log_loss": 0.98062,
+            "accuracy_pct": 50.98,
+            "ece": 0.0446,
+            "draw_recall_pct": 0.0
+          },
+          "delta_val_rps": 0.00061,
+          "delta_test_rps": 0.00013
+        },
+        "sp_matchup": {
+          "cols": [
+            "sp_matchup_home",
+            "sp_matchup_away",
+            "sp_matchup_diff"
+          ],
+          "val": {
+            "n": 612,
+            "rps": 0.18482,
+            "log_loss": 0.93716,
+            "accuracy_pct": 55.39,
+            "ece": 0.02667,
+            "draw_recall_pct": 0.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19699,
+            "log_loss": 0.98019,
+            "accuracy_pct": 51.31,
+            "ece": 0.04111,
+            "draw_recall_pct": 0.0
+          },
+          "delta_val_rps": 0.00076,
+          "delta_test_rps": 0.0
+        },
+        "op_sp_xg": {
+          "cols": [
+            "op_xg_for_e10_diff",
+            "op_xg_ag_e10_diff",
+            "op_xgd_e15_diff",
+            "sp_xg_for_e15_diff",
+            "sp_xg_ag_e15_diff",
+            "sp_xgd_e20_diff",
+            "sp_share_diff"
+          ],
+          "val": {
+            "n": 612,
+            "rps": 0.18462,
+            "log_loss": 0.9357,
+            "accuracy_pct": 55.23,
+            "ece": 0.03278,
+            "draw_recall_pct": 0.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19674,
+            "log_loss": 0.97875,
+            "accuracy_pct": 51.63,
+            "ece": 0.04321,
+            "draw_recall_pct": 0.0
+          },
+          "delta_val_rps": 0.00056,
+          "delta_test_rps": -0.00025
+        },
+        "all_op_sp": {
+          "n_features": 88,
+          "val": {
+            "n": 612,
+            "rps": 0.18472,
+            "log_loss": 0.93622,
+            "accuracy_pct": 55.72,
+            "ece": 0.03253,
+            "draw_recall_pct": 0.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19722,
+            "log_loss": 0.98017,
+            "accuracy_pct": 51.63,
+            "ece": 0.05035,
+            "draw_recall_pct": 0.0
+          },
+          "delta_val_rps": 0.00066,
+          "delta_test_rps": 0.00023
+        }
+      },
+      "op_sp_importances": [
+        {
+          "feature": "op_xgd_e15_diff",
+          "rank": 26,
+          "of": 88,
+          "importance": 1.1557
+        },
+        {
+          "feature": "sp_share_diff",
+          "rank": 32,
+          "of": 88,
+          "importance": 1.0103
+        },
+        {
+          "feature": "op_gd_e20_diff",
+          "rank": 38,
+          "of": 88,
+          "importance": 0.8058
+        },
+        {
+          "feature": "sp_xg_ag_e15_diff",
+          "rank": 39,
+          "of": 88,
+          "importance": 0.7792
+        },
+        {
+          "feature": "sp_matchup_away",
+          "rank": 42,
+          "of": 88,
+          "importance": 0.7418
+        },
+        {
+          "feature": "op_ga_e8_diff",
+          "rank": 46,
+          "of": 88,
+          "importance": 0.6688
+        },
+        {
+          "feature": "op_xg_ag_e10_diff",
+          "rank": 48,
+          "of": 88,
+          "importance": 0.6399
+        },
+        {
+          "feature": "sp_ga_e12_diff",
+          "rank": 50,
+          "of": 88,
+          "importance": 0.6326
+        },
+        {
+          "feature": "sp_gd_e25_diff",
+          "rank": 52,
+          "of": 88,
+          "importance": 0.5938
+        },
+        {
+          "feature": "sp_xgd_e20_diff",
+          "rank": 54,
+          "of": 88,
+          "importance": 0.5721
+        },
+        {
+          "feature": "sp_xg_for_e15_diff",
+          "rank": 59,
+          "of": 88,
+          "importance": 0.5063
+        },
+        {
+          "feature": "op_xg_for_e10_diff",
+          "rank": 63,
+          "of": 88,
+          "importance": 0.4857
+        },
+        {
+          "feature": "op_gf_e8_diff",
+          "rank": 72,
+          "of": 88,
+          "importance": 0.405
+        },
+        {
+          "feature": "sp_matchup_home",
+          "rank": 73,
+          "of": 88,
+          "importance": 0.4024
+        },
+        {
+          "feature": "sp_gf_e12_diff",
+          "rank": 76,
+          "of": 88,
+          "importance": 0.383
+        },
+        {
+          "feature": "sp_matchup_diff",
+          "rank": 82,
+          "of": 88,
+          "importance": 0.2542
+        }
+      ],
+      "val_selected_op_sp": [],
+      "goal_models": {
+        "GoalA_Poisson_CB": {
+          "val": {
+            "n": 612,
+            "rps": 0.18418,
+            "log_loss": 0.93146,
+            "accuracy_pct": 55.23,
+            "ece": 0.02311,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.3436,
+            "rmse_total_goals": 1.696,
+            "poisson_dev": 1.5024,
+            "over25_acc_pct": 59.8,
+            "over25_brier": 0.23625,
+            "btts_acc_pct": 55.72,
+            "btts_brier": 0.24535,
+            "rho": -0.18,
+            "temp": 1.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19784,
+            "log_loss": 0.98407,
+            "accuracy_pct": 51.31,
+            "ece": 0.03812,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.304,
+            "rmse_total_goals": 1.6539,
+            "poisson_dev": 1.5873,
+            "over25_acc_pct": 61.76,
+            "over25_brier": 0.23372,
+            "btts_acc_pct": 61.44,
+            "btts_brier": 0.23835,
+            "rho": -0.18,
+            "temp": 1.0
+          }
+        },
+        "GoalA_Poisson_Blend": {
+          "val": {
+            "n": 612,
+            "rps": 0.18424,
+            "log_loss": 0.9323,
+            "accuracy_pct": 56.21,
+            "ece": 0.02582,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.3451,
+            "rmse_total_goals": 1.6993,
+            "poisson_dev": 1.5063,
+            "over25_acc_pct": 59.64,
+            "over25_brier": 0.23685,
+            "btts_acc_pct": 55.72,
+            "btts_brier": 0.24636,
+            "rho": -0.18,
+            "temp": 1.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19777,
+            "log_loss": 0.9838,
+            "accuracy_pct": 50.98,
+            "ece": 0.04043,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.2967,
+            "rmse_total_goals": 1.6456,
+            "poisson_dev": 1.5811,
+            "over25_acc_pct": 62.42,
+            "over25_brier": 0.23273,
+            "btts_acc_pct": 60.78,
+            "btts_brier": 0.23781,
+            "rho": -0.18,
+            "temp": 1.0
+          }
+        },
+        "GoalB_Hybrid_XG": {
+          "val": {
+            "n": 612,
+            "rps": 0.18418,
+            "log_loss": 0.9312,
+            "accuracy_pct": 55.39,
+            "ece": 0.02557,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.3433,
+            "rmse_total_goals": 1.6946,
+            "poisson_dev": 1.5016,
+            "over25_acc_pct": 60.29,
+            "over25_brier": 0.23615,
+            "btts_acc_pct": 56.05,
+            "btts_brier": 0.24542,
+            "rho": -0.18,
+            "temp": 1.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19766,
+            "log_loss": 0.98319,
+            "accuracy_pct": 50.98,
+            "ece": 0.03616,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.3041,
+            "rmse_total_goals": 1.6537,
+            "poisson_dev": 1.5866,
+            "over25_acc_pct": 61.76,
+            "over25_brier": 0.2339,
+            "btts_acc_pct": 60.78,
+            "btts_brier": 0.23844,
+            "rho": -0.18,
+            "temp": 1.0
+          }
+        },
+        "GoalC_Decomposed_OP_SP": {
+          "val": {
+            "n": 612,
+            "rps": 0.18466,
+            "log_loss": 0.93344,
+            "accuracy_pct": 55.56,
+            "ece": 0.02806,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.3449,
+            "rmse_total_goals": 1.6981,
+            "poisson_dev": 1.5064,
+            "over25_acc_pct": 59.48,
+            "over25_brier": 0.23696,
+            "btts_acc_pct": 56.86,
+            "btts_brier": 0.24604,
+            "rho": -0.18,
+            "temp": 1.0
+          },
+          "test_2526": {
+            "n": 306,
+            "rps": 0.19731,
+            "log_loss": 0.9828,
+            "accuracy_pct": 50.98,
+            "ece": 0.03926,
+            "draw_recall_pct": 0.0,
+            "mae_total_goals": 1.3012,
+            "rmse_total_goals": 1.6498,
+            "poisson_dev": 1.5805,
+            "over25_acc_pct": 62.09,
+            "over25_brier": 0.23377,
+            "btts_acc_pct": 61.76,
+            "btts_brier": 0.23767,
+            "rho": -0.18,
+            "temp": 1.0
+          }
+        }
+      },
+      "best_goal_model_by_val": "GoalA_Poisson_CB",
+      "ens_1x2": {
+        "val": {
+          "n": 612,
+          "rps": 0.18348,
+          "log_loss": 0.93383,
+          "accuracy_pct": 56.05,
+          "ece": 0.03467,
+          "draw_recall_pct": 0.0
+        },
+        "test_2526": {
+          "n": 306,
+          "rps": 0.19666,
+          "log_loss": 0.97905,
+          "accuracy_pct": 51.31,
+          "ece": 0.05059,
+          "draw_recall_pct": 0.0
+        }
+      },
+      "super_ensemble": {
+        "weights": {
+          "1X2_Ensemble": 0.5791,
+          "GoalA_Poisson_CB": 0.1425,
+          "GoalA_Poisson_Blend": 0.1339,
+          "GoalB_Hybrid_XG": 0.1444,
+          "GoalC_Decomposed_OP_SP": 0.0
+        },
+        "val": {
+          "n": 612,
+          "rps": 0.18357,
+          "log_loss": 0.93177,
+          "accuracy_pct": 55.72,
+          "ece": 0.02881,
+          "draw_recall_pct": 0.0
+        },
+        "test_2526": {
+          "n": 306,
+          "rps": 0.19695,
+          "log_loss": 0.98008,
+          "accuracy_pct": 51.31,
+          "ece": 0.04317,
+          "draw_recall_pct": 0.0
+        }
+      },
+      "kelly_test_2526": {
+        "1X2_Ensemble": {
+          "s1_baker_mchale": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.75,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.04,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 94,
+            "wins": 34,
+            "losses": 60,
+            "win_rate_pct": 36.17,
+            "bankroll_finale": 963.61,
+            "profit": -36.39,
+            "roi_pct": -3.64,
+            "yield_pct": -3.88,
+            "total_staked_pct": 93.7,
+            "avg_stake_pct": 1.06,
+            "max_drawdown_pct": 17.91,
+            "capped_count": 14,
+            "capped_pct": 14.89,
+            "bootstrap_p_value": 0.589
+          },
+          "s3_soft_bl": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.08,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.22,
+              "kappa": 0.75,
+              "min_ev": 0.015,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 76,
+            "wins": 25,
+            "losses": 51,
+            "win_rate_pct": 32.89,
+            "bankroll_finale": 994.39,
+            "profit": -5.61,
+            "roi_pct": -0.56,
+            "yield_pct": -2.41,
+            "total_staked_pct": 23.3,
+            "avg_stake_pct": 0.31,
+            "max_drawdown_pct": 5.58,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 0.5685
+          }
+        },
+        "GoalA_Poisson_CB": {
+          "s1_baker_mchale": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.25,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.025,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 174,
+            "wins": 52,
+            "losses": 122,
+            "win_rate_pct": 29.89,
+            "bankroll_finale": 812.77,
+            "profit": -187.23,
+            "roi_pct": -18.72,
+            "yield_pct": -18.36,
+            "total_staked_pct": 102.0,
+            "avg_stake_pct": 0.67,
+            "max_drawdown_pct": 24.23,
+            "capped_count": 11,
+            "capped_pct": 6.32,
+            "bootstrap_p_value": 0.9135
+          },
+          "s3_soft_bl": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.08,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.22,
+              "kappa": 0.75,
+              "min_ev": 0.015,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 33,
+            "wins": 8,
+            "losses": 25,
+            "win_rate_pct": 24.24,
+            "bankroll_finale": 996.79,
+            "profit": -3.21,
+            "roi_pct": -0.32,
+            "yield_pct": -33.41,
+            "total_staked_pct": 1.0,
+            "avg_stake_pct": 0.03,
+            "max_drawdown_pct": 0.33,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 0.9175
+          }
+        },
+        "SUPER_ENS": {
+          "s1_baker_mchale": {
+            "strategy": "s1_baker_mchale",
+            "params": {
+              "z": 0.75,
+              "lam": 0.18,
+              "kappa": 1.0,
+              "min_ev": 0.04,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 117,
+            "wins": 42,
+            "losses": 75,
+            "win_rate_pct": 35.9,
+            "bankroll_finale": 963.32,
+            "profit": -36.68,
+            "roi_pct": -3.67,
+            "yield_pct": -3.27,
+            "total_staked_pct": 112.0,
+            "avg_stake_pct": 1.03,
+            "max_drawdown_pct": 21.46,
+            "capped_count": 17,
+            "capped_pct": 14.53,
+            "bootstrap_p_value": 0.59
+          },
+          "s3_soft_bl": {
+            "strategy": "s3_soft_bl",
+            "params": {
+              "delta": 0.08,
+              "sigma0": 0.03,
+              "z": 0.25,
+              "lam": 0.15,
+              "kappa": 0.75,
+              "min_ev": 0.005,
+              "max_single": 0.025,
+              "max_round_exposure": 0.06
+            },
+            "n_bets": 156,
+            "wins": 53,
+            "losses": 103,
+            "win_rate_pct": 33.97,
+            "bankroll_finale": 995.97,
+            "profit": -4.03,
+            "roi_pct": -0.4,
+            "yield_pct": -1.11,
+            "total_staked_pct": 36.4,
+            "avg_stake_pct": 0.24,
+            "max_drawdown_pct": 6.76,
+            "capped_count": 0,
+            "capped_pct": 0.0,
+            "bootstrap_p_value": 0.5225
+          }
+        }
+      }
+    }
+  }
+}

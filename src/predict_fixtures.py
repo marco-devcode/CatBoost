@@ -300,6 +300,24 @@ def main(league):
     else:
         fd_quotes = fd
 
+    # Fallback locale su data/<lega>_raw.csv se football-data.co.uk non e'
+    # raggiungibile (es. errore SSL locale), cosi' le partite 26/27 gia'
+    # giocate mantengono comunque risultati e quote Bet365 reali.
+    if fd_quotes is None and Path(league.raw_path).exists():
+        try:
+            _loc = pd.read_csv(league.raw_path, low_memory=False)
+            if "HomeTeam" in _loc.columns and "AwayTeam" in _loc.columns:
+                _loc["Date"] = pd.to_datetime(_loc["Date"], dayfirst=True, errors="coerce")
+                _loc = _loc.dropna(subset=["Date", "HomeTeam", "AwayTeam"])
+                _loc = _loc[_loc["Date"] >= pd.Timestamp("2026-08-01")].copy()
+                if len(_loc) > 0:
+                    _loc["HomeTeam"] = _loc["HomeTeam"].map(lambda n: sources.norm_team(n, league))
+                    _loc["AwayTeam"] = _loc["AwayTeam"].map(lambda n: sources.norm_team(n, league))
+                    fd_quotes = _loc
+                    print(f"  [fallback locale] {len(fd_quotes)} partite 26/27 lette da {league.raw_path}")
+        except Exception as _le:
+            print(f"  [warn] fallback locale raw fallito: {_le}")
+
     if fd_quotes is not None and len(fd_quotes):
         qmap = {}
         rmap = {}
@@ -458,6 +476,27 @@ def main(league):
         except Exception as e:
             print(f"  [warn] predictions.json precedente illeggibile: {e}")
 
+    # ── Dual-Model Pure No-Prior (1X2 Ensemble + XGBoost Goals) ─────────
+    dual_bundle = None
+    dual_preds = {}
+    dual_braked_count = 0
+    try:
+        from dual_model import (
+            load_dual_bundle,
+            normalize_round_stakes,
+            predict_fixtures_dual,
+            select_consensus_kelly_pick,
+        )
+        dual_bundle = load_dual_bundle(league.key)
+        if dual_bundle is not None:
+            print(f"  Caricato Dual-Model Pure No-Prior: {dual_bundle.get('feat_tag')}")
+            dual_preds = predict_fixtures_dual(league.key, fx, bundle=dual_bundle)
+            print(f"  Predizioni Dual-Model calcolate: {len(dual_preds)}/{len(fx)} partite")
+    except Exception as _de:
+        print(f"  [warn] Dual-Model non disponibile ({_de}): uso CatBoost legacy.")
+        dual_bundle = None
+        dual_preds = {}
+
     # ── Predizioni + bookmaker + kelly ────────────────────────────────
     LABELS = ['H', 'D', 'A']
     h2h_cache = {}
@@ -531,8 +570,16 @@ def main(league):
         # quelle CALIBRATE, altrimenti il sito mostrerebbe valori diversi da
         # quelli misurati in evaluate (RPS 0.13044 grezze vs 0.12953 calibrate).
         probs = apply_saved_calibration(league, probs)
-        m["prob"] = {LABELS[i]: round(float(probs[i]) * 100, 1) for i in range(3)}
-        m["pred"] = LABELS[int(np.argmax(probs))]
+        dp_key = (m["date"], str(m["home"]), str(m["away"]))
+        dp = dual_preds.get(dp_key) if dual_preds else None
+        if dp is not None:
+            m["prob"] = {LABELS[i]: round(float(dp["prob_blend"][i]) * 100, 1) for i in range(3)}
+            m["pred"] = LABELS[int(np.argmax(dp["prob_blend"]))]
+            m["goals"] = dp["goals"]
+            m["consensus"] = dp["consensus"]
+        else:
+            m["prob"] = {LABELS[i]: round(float(probs[i]) * 100, 1) for i in range(3)}
+            m["pred"] = LABELS[int(np.argmax(probs))]
         m["features"] = {c: (None if (c.startswith("mkt_") and
                                       (c not in feats or
                                        (isinstance(feats.get(c), float) and
@@ -559,19 +606,42 @@ def main(league):
 
         # Assegnazione quote + miglior giocata Kelly (indipendente da `played`).
         best_info = None
+        cons_extra = None
         if _bm_valid({"H": bm_odds[0], "D": bm_odds[1], "A": bm_odds[2]}) if bm_odds else False:
             assert bm_prob is not None
             m["bm"] = {"H": round(bm_odds[0], 2), "D": round(bm_odds[1], 2),
                        "A": round(bm_odds[2], 2)}
             m["bm_prob"] = {LABELS[i]: round(bm_prob[i] * 100, 1) for i in range(3)}
-            best_k = 0.0
-            for i, lab in enumerate(LABELS):
-                pk = m["prob"][lab] / 100.0
-                pb = bm_prob[i]
-                kf = select_value_bet_stake(pk, pb, bm_odds[i])
-                if kf > 0.0 and kf > best_k:
-                    best_k = kf
-                    best_info = (lab, pk, bm_odds[i], kf)
+            if dp is not None and dual_bundle is not None:
+                c_res = select_consensus_kelly_pick(
+                    dp["prob_1x2"], dp["prob_goals"], bm_odds, bm_prob,
+                    dual_bundle["kelly_cfg"],
+                    turnover_home=bool(dp.get("turnover_home", False)),
+                    turnover_away=bool(dp.get("turnover_away", False)),
+                )
+                if c_res["braked"]:
+                    dual_braked_count += 1
+                if c_res["pick_idx"] is not None:
+                    lab = c_res["pick"]
+                    p_idx = c_res["pick_idx"]
+                    pk = min(float(dp["prob_1x2"][p_idx]), float(dp["prob_goals"][p_idx]))
+                    kf = float(c_res["stake_frac"])
+                    best_info = (lab, pk, bm_odds[p_idx], kf)
+                    cons_extra = {
+                        "model_p_1x2": round(float(c_res["model_p_1x2"]) * 100, 1),
+                        "model_p_goals": round(float(c_res["model_p_goals"]) * 100, 1),
+                        "consensus_agree": bool(c_res["consensus_agree"]),
+                        "capped": bool(c_res["capped"]),
+                    }
+            else:
+                best_k = 0.0
+                for i, lab in enumerate(LABELS):
+                    pk = m["prob"][lab] / 100.0
+                    pb = bm_prob[i]
+                    kf = select_value_bet_stake(pk, pb, bm_odds[i])
+                    if kf > 0.0 and kf > best_k:
+                        best_k = kf
+                        best_info = (lab, pk, bm_odds[i], kf)
             if best_info is not None:
                 lab, pk, odd, kf = best_info
                 m["kelly"] = {"pick": lab, "model_p": round(pk, 3),
@@ -592,17 +662,33 @@ def main(league):
             if best_info is not None:
                 lab, pk, odd, kf = best_info
                 _bm_p = bm_prob[LABELS.index(lab)]
-                kelly_log.append({
+                entry_k = {
                     "home": m["home"], "away": m["away"], "date": m["date"],
                     "giornata": g, "esito": ftr,
                     "pick": lab, "model_p": round(pk, 3), "odd": round(odd, 2),
                     "bm_p": round(_bm_p, 4),
                     "kelly": round(kf, 4), "win": (ftr == lab),
-                })
+                }
+                if cons_extra is not None:
+                    entry_k.update(cons_extra)
+                kelly_log.append(entry_k)
 
         giornate.setdefault(g, []).append(m)
 
     tutte = [m for ms in giornate.values() for m in ms]
+    # Normalizza l'esposizione massima per giornata (cluster di 3 giorni, max 6%)
+    # anche per i suggerimenti Kelly sulle partite FUTURE ancora non giocate.
+    if dual_bundle is not None:
+        _max_re_fut = float(dual_bundle["kelly_cfg"].get("params", {}).get("max_round_exposure", 0.06)) * 100.0
+        _fut_kelly = [
+            {"date": m["date"], "stake_pct": float(m["kelly"]["stake_pct"]), "ref": m}
+            for m in tutte
+            if m.get("ok") is None and m.get("kelly") is not None
+        ]
+        if _fut_kelly:
+            normalize_round_stakes(_fut_kelly, date_key="date", stake_key="stake_pct", max_round_exposure=_max_re_fut)
+            for _item in _fut_kelly:
+                _item["ref"]["kelly"]["stake_pct"] = round(float(_item["stake_pct"]), 2)
     giocate = [m for m in tutte if m.get("ok") is not None]
     corrette = sum(1 for m in giocate if m["ok"])
     ultima_gg = max((int(g) for g, ms in giornate.items()
@@ -626,14 +712,23 @@ def main(league):
               f"| modello batte bookmaker: {rps_md < rps_bm}")
 
     if kelly_log:
+        if dual_bundle is not None:
+            _max_re = float(dual_bundle["kelly_cfg"].get("params", {}).get("max_round_exposure", 0.06))
+            normalize_round_stakes(kelly_log, date_key="date", stake_key="kelly", max_round_exposure=_max_re)
         bankroll = 1000.0
+        peak_bank = bankroll
+        max_dd = 0.0
         stakes_total = 0.0
         for bet in kelly_log:
             stake = bankroll * bet["kelly"]
             stakes_total += stake
             bankroll += stake * (bet["odd"] - 1) if bet["win"] else -stake
+            peak_bank = max(peak_bank, bankroll)
+            if peak_bank > 0:
+                max_dd = max(max_dd, (peak_bank - bankroll) / peak_bank)
         profit = bankroll - 1000.0
         roi = (profit / 1000.0) * 100.0
+        yield_pct = (profit / stakes_total * 100.0) if stakes_total > 0 else 0.0
         # Ricalcola il log con bankroll progressivo, cosi' la pagina puo' mostrare
         # ogni puntata reale (stake in €, quota, esito, bankroll dopo).
         bets = []
@@ -642,12 +737,8 @@ def main(league):
             stake = bb * bet["kelly"]
             won = bet["win"]
             delta = stake * (bet["odd"] - 1) if won else -stake
-            # La puntata e' gia' stata calcolata da calculate_dynamic_kelly_stake
-            # sul bankroll di QUESTO step (c_dynamic + hard cap applicati li').
-            # Qui si espongono i passaggi, cosi' la pagina puo' mostrare
-            # l'aritmetica di ogni puntata invece di un "25%" unico.
             bd = dynamic_kelly_breakdown(bet["model_p"], bet["odd"])
-            bets.append({
+            bet_item = {
                 "n": i,
                 "giornata": bet.get("giornata"),
                 "home": bet["home"],
@@ -661,7 +752,7 @@ def main(league):
                 "full_kelly_pct": round(bd["f_full"] * 100, 2) if bd["f_full"] is not None else None,
                 "c_dynamic": bd["c_dynamic"],
                 "max_cap_pct": round(bd["max_cap"] * 100, 2) if bd["max_cap"] is not None else None,
-                "capped": bd["capped"],
+                "capped": bool(bet.get("capped", bd["capped"])),
                 "kelly_pct": round(bet["kelly"] * 100, 2),
                 "stake": round(stake, 2),
                 "esito": bet.get("esito"),
@@ -669,7 +760,12 @@ def main(league):
                 "payout": round(stake * bet["odd"], 2) if won else 0.0,
                 "delta": round(delta, 2),
                 "bankroll_dopo": round(bb + delta, 2),
-            })
+            }
+            if "model_p_1x2" in bet:
+                bet_item["model_p_1x2"] = bet["model_p_1x2"]
+                bet_item["model_p_goals"] = bet["model_p_goals"]
+                bet_item["consensus_agree"] = bool(bet.get("consensus_agree", False))
+            bets.append(bet_item)
             bb += delta
         meta_extra["kelly"] = {
             "bankroll_iniziale": 1000.0,
@@ -683,7 +779,7 @@ def main(league):
             # Non c'e' piu' una "fraction" unica: il JSON porta i parametri del
             # sizing dinamico, cosi' la UI puo' spiegare la regola senza
             # ripeterla a mano nel testo della pagina.
-            "mode": KELLY_MODE,
+            "mode": "consenso_v2" if dual_bundle is not None else KELLY_MODE,
             "odds_thresholds": list(KELLY_DYNAMIC_CONFIG["odds_thresholds"]),
             "c_dynamic": list(KELLY_DYNAMIC_CONFIG["c_dynamic"]),
             "cap_odds_threshold": KELLY_DYNAMIC_CONFIG["cap_odds_threshold"],
@@ -691,10 +787,15 @@ def main(league):
             "capped": sum(1 for b in bets if b["capped"]),
             "scommesse_dettaglio": bets,
         }
-        _c = KELLY_DYNAMIC_CONFIG["c_dynamic"]
-        print(f"  Kelly dinamico (c_dynamic {_c[0]}/{_c[1]}/{_c[2]}/{_c[3]}): "
+        if dual_bundle is not None:
+            meta_extra["kelly"]["consensus_rule"] = str(dual_bundle["kelly_cfg"]["rule"])
+            meta_extra["kelly"]["sizing_mode"] = str(dual_bundle["kelly_cfg"]["sizing"])
+            meta_extra["kelly"]["yield_pct"] = round(float(yield_pct), 2)
+            meta_extra["kelly"]["max_drawdown_pct"] = round(float(max_dd * 100.0), 2)
+            meta_extra["kelly"]["braked_count"] = int(dual_braked_count)
+        print(f"  Kelly ({meta_extra['kelly']['mode']}): "
               f"{len(kelly_log)} scommesse, bankroll finale €{bankroll:.2f} "
-              f"(ROI {roi:.1f}%)")
+              f"(ROI {roi:+.1f}%, Yield {yield_pct:+.1f}%, DD {max_dd*100:.2f}%)")
 
     # ── JSON-safe: NaN/Infinity NON sono JSON valido. Python li serializza
     # come NaN/Infinity e Safari/WebKit (JSON.parse) rifiuta l'intero file con
@@ -711,6 +812,9 @@ def main(league):
         if o is None or isinstance(o, (bool, int, str)):
             return o
         return o
+
+    if dual_bundle is not None:
+        meta_extra["architecture"] = str(dual_bundle.get("architecture", "Dual-Model Pure No-Prior"))
 
     out = _json_safe({
         "meta": {

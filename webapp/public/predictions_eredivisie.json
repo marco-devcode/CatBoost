@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-15T00:34:47",
+    "last_update": "2026-12-15T17:21:10",
     "league": "eredivisie",
     "league_name": "Eredivisie",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 15,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-15T00:34:16",
+    "model_trained_at": "2026-12-15T17:20:42",
     "bookmaker_rps": 0.1385,
     "model_rps": 0.1376,
     "beats_bookmaker_rps": true,
@@ -11420,14 +11420,14 @@
           "elo_away_expect": 0.444
         },
         "bm": {
-          "H": 2.22,
-          "D": 3.81,
-          "A": 2.99
+          "H": 2.2,
+          "D": 3.87,
+          "A": 3.0
         },
         "bm_prob": {
-          "H": 43.5,
-          "D": 24.7,
-          "A": 31.9
+          "H": 43.9,
+          "D": 24.3,
+          "A": 31.8
         },
         "kelly": null
       },
@@ -11548,14 +11548,14 @@
           "elo_away_expect": 0.205
         },
         "bm": {
-          "H": 1.47,
-          "D": 4.99,
-          "A": 5.87
+          "H": 1.44,
+          "D": 5.06,
+          "A": 6.1
         },
         "bm_prob": {
-          "H": 66.3,
-          "D": 18.3,
-          "A": 15.3
+          "H": 67.6,
+          "D": 17.9,
+          "A": 14.5
         },
         "kelly": null
       },
@@ -11612,14 +11612,14 @@
           "elo_away_expect": 0.514
         },
         "bm": {
-          "H": 2.61,
+          "H": 2.75,
           "D": 3.77,
-          "A": 2.5
+          "A": 2.39
         },
         "bm_prob": {
-          "H": 36.7,
+          "H": 34.8,
           "D": 24.9,
-          "A": 38.4
+          "A": 40.3
         },
         "kelly": {
           "pick": "D",

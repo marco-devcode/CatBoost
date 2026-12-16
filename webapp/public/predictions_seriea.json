@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-15T17:14:16",
+    "last_update": "2026-12-16T10:26:34",
     "league": "seriea",
     "league_name": "Serie A",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 12,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-15T17:13:33",
+    "model_trained_at": "2026-12-16T10:26:09",
     "bookmaker_rps": 0.1236,
     "model_rps": 0.1236,
     "beats_bookmaker_rps": false,
@@ -11309,14 +11309,14 @@
           "elo_away_expect": 0.342
         },
         "bm": {
-          "H": 2.27,
-          "D": 3.29,
-          "A": 3.49
+          "H": 2.33,
+          "D": 3.08,
+          "A": 3.6
         },
         "bm_prob": {
-          "H": 43.0,
-          "D": 29.4,
-          "A": 27.6
+          "H": 41.9,
+          "D": 31.4,
+          "A": 26.7
         },
         "kelly": null
       },
@@ -11373,14 +11373,14 @@
           "elo_away_expect": 0.547
         },
         "bm": {
-          "H": 2.27,
+          "H": 2.28,
           "D": 3.39,
-          "A": 3.39
+          "A": 3.38
         },
         "bm_prob": {
-          "H": 43.0,
+          "H": 42.9,
           "D": 28.5,
-          "A": 28.5
+          "A": 28.6
         },
         "kelly": null
       },
@@ -11438,13 +11438,13 @@
         },
         "bm": {
           "H": 2.3,
-          "D": 3.48,
-          "A": 3.25
+          "D": 3.46,
+          "A": 3.27
         },
         "bm_prob": {
           "H": 42.5,
-          "D": 27.7,
-          "A": 29.8
+          "D": 27.9,
+          "A": 29.6
         },
         "kelly": null
       },
@@ -11725,20 +11725,20 @@
           "elo_away_expect": 0.433
         },
         "bm": {
-          "H": 2.74,
-          "D": 4.02,
-          "A": 2.4
+          "H": 2.76,
+          "D": 4.03,
+          "A": 2.38
         },
         "bm_prob": {
-          "H": 35.5,
-          "D": 23.9,
-          "A": 40.7
+          "H": 35.2,
+          "D": 23.8,
+          "A": 41.0
         },
         "kelly": {
           "pick": "D",
           "model_p": 0.277,
-          "odd": 4.02,
-          "stake_pct": 0.32
+          "odd": 4.03,
+          "stake_pct": 0.33
         }
       }
     ],

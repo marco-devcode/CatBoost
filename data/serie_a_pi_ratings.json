@@ -1,171 +1,171 @@
 {
   "Atalanta": {
-    "attack": 0.6025,
-    "defence": 0.2253
+    "attack": 0.5998,
+    "defence": 0.223
   },
   "Bari": {
-    "attack": -3.3405,
-    "defence": -0.0819
+    "attack": -2.9926,
+    "defence": -0.0315
   },
   "Benevento": {
-    "attack": 0.0132,
-    "defence": -0.2874
+    "attack": 0.0029,
+    "defence": -0.2903
   },
   "Bologna": {
-    "attack": 0.3373,
-    "defence": 0.1878
+    "attack": 0.3345,
+    "defence": 0.1857
   },
   "Brescia": {
-    "attack": -0.059,
-    "defence": -0.3327
+    "attack": -0.0719,
+    "defence": -0.3302
   },
   "Cagliari": {
-    "attack": 0.0913,
-    "defence": 0.0091
+    "attack": 0.0891,
+    "defence": 0.0073
   },
   "Carpi": {
-    "attack": -0.1889,
-    "defence": 0.0323
+    "attack": -0.2136,
+    "defence": 0.0313
   },
   "Catania": {
-    "attack": 0.0066,
-    "defence": -0.0276
+    "attack": -0.009,
+    "defence": -0.0275
   },
   "Cesena": {
-    "attack": -0.277,
-    "defence": -0.2081
+    "attack": -0.2996,
+    "defence": -0.2064
   },
   "Chievo": {
-    "attack": -0.1121,
-    "defence": -0.0403
+    "attack": -0.1218,
+    "defence": -0.0424
   },
   "Como": {
-    "attack": 0.5236,
-    "defence": 0.4424
+    "attack": 0.5205,
+    "defence": 0.4421
   },
   "Cremonese": {
-    "attack": -0.0812,
-    "defence": -0.0554
+    "attack": -0.0849,
+    "defence": -0.0569
   },
   "Crotone": {
-    "attack": 0.133,
-    "defence": -0.3413
+    "attack": 0.1257,
+    "defence": -0.3445
   },
   "Empoli": {
-    "attack": -0.005,
-    "defence": -0.0001
+    "attack": -0.0075,
+    "defence": -0.0022
   },
   "Fiorentina": {
-    "attack": 0.3662,
-    "defence": 0.1126
+    "attack": 0.3637,
+    "defence": 0.1101
   },
   "Frosinone": {
-    "attack": 0.4726,
-    "defence": -0.1414
+    "attack": 0.4696,
+    "defence": -0.1429
   },
   "Genoa": {
-    "attack": 0.1104,
-    "defence": 0.1032
+    "attack": 0.1071,
+    "defence": 0.1011
   },
   "Inter": {
-    "attack": 0.8332,
-    "defence": 0.4363
+    "attack": 0.8315,
+    "defence": 0.4345
   },
   "Juventus": {
-    "attack": 0.4951,
-    "defence": 0.4695
+    "attack": 0.4929,
+    "defence": 0.4678
   },
   "Lazio": {
-    "attack": 0.4779,
-    "defence": 0.2867
+    "attack": 0.4757,
+    "defence": 0.2844
   },
   "Lecce": {
-    "attack": -0.1304,
-    "defence": 0.0102
+    "attack": -0.1337,
+    "defence": 0.008
   },
   "Livorno": {
-    "attack": -0.3848,
-    "defence": -0.3082
+    "attack": -0.4676,
+    "defence": -0.3101
   },
   "Milan": {
-    "attack": 0.5678,
-    "defence": 0.3246
+    "attack": 0.5655,
+    "defence": 0.3222
   },
   "Monza": {
-    "attack": 0.138,
-    "defence": -0.1207
+    "attack": 0.1354,
+    "defence": -0.1232
   },
   "Napoli": {
-    "attack": 0.5401,
-    "defence": 0.4477
+    "attack": 0.537,
+    "defence": 0.4448
   },
   "Novara": {
-    "attack": -1.7439,
-    "defence": -0.1734
+    "attack": -1.7444,
+    "defence": -0.1697
   },
   "Palermo": {
-    "attack": 0.0622,
-    "defence": -0.1681
+    "attack": 0.0488,
+    "defence": -0.1645
   },
   "Parma": {
-    "attack": 0.0048,
-    "defence": 0.0126
+    "attack": 0.0024,
+    "defence": 0.0107
   },
   "Pescara": {
-    "attack": -0.1633,
-    "defence": -0.3726
+    "attack": -0.1774,
+    "defence": -0.3677
   },
   "Pisa": {
-    "attack": -0.3115,
-    "defence": -0.2177
+    "attack": -0.3126,
+    "defence": -0.2193
   },
   "Roma": {
-    "attack": 0.6037,
-    "defence": 0.3979
+    "attack": 0.6019,
+    "defence": 0.3954
   },
   "Salernitana": {
-    "attack": 0.0334,
-    "defence": -0.248
+    "attack": 0.0306,
+    "defence": -0.2499
   },
   "Sampdoria": {
-    "attack": 0.135,
-    "defence": -0.0912
+    "attack": 0.1316,
+    "defence": -0.0934
   },
   "Sassuolo": {
-    "attack": 0.3173,
-    "defence": -0.1037
+    "attack": 0.3149,
+    "defence": -0.1063
   },
   "Siena": {
-    "attack": -0.2773,
-    "defence": 0.0467
+    "attack": -0.3326,
+    "defence": 0.0445
   },
   "Spal": {
-    "attack": -0.0509,
-    "defence": -0.1534
+    "attack": -0.0604,
+    "defence": -0.1559
   },
   "Spezia": {
-    "attack": 0.0504,
-    "defence": -0.157
+    "attack": 0.0483,
+    "defence": -0.1586
   },
   "Torino": {
-    "attack": 0.1834,
-    "defence": 0.1085
+    "attack": 0.1808,
+    "defence": 0.1063
   },
   "Udinese": {
-    "attack": 0.1866,
-    "defence": 0.0409
+    "attack": 0.1841,
+    "defence": 0.0391
   },
   "Venezia": {
-    "attack": -0.1599,
-    "defence": -0.064
+    "attack": -0.1645,
+    "defence": -0.065
   },
   "Verona": {
     "attack": 0.0,
     "defence": 0.0
   },
   "_global": {
-    "home_advantage": 0.1445,
-    "rho": -0.0393,
+    "home_advantage": 0.1452,
+    "rho": -0.0385,
     "cutoff": "2025-08-01"
   }
 }

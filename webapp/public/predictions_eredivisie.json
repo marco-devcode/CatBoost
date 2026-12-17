@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-16T10:30:43",
+    "last_update": "2026-12-17T03:43:21",
     "league": "eredivisie",
     "league_name": "Eredivisie",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 15,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-16T10:30:27",
+    "model_trained_at": "2026-12-17T03:43:07",
     "bookmaker_rps": 0.1385,
     "model_rps": 0.1377,
     "beats_bookmaker_rps": true,
@@ -11162,20 +11162,20 @@
           "elo_away_expect": 0.296
         },
         "bm": {
-          "H": 1.74,
-          "D": 4.1,
-          "A": 4.35
+          "H": 1.75,
+          "D": 4.04,
+          "A": 4.3
         },
         "bm_prob": {
-          "H": 55.9,
-          "D": 22.8,
-          "A": 21.4
+          "H": 55.4,
+          "D": 23.0,
+          "A": 21.5
         },
         "kelly": {
           "pick": "D",
           "model_p": 0.269,
-          "odd": 4.1,
-          "stake_pct": 0.25
+          "odd": 4.04,
+          "stake_pct": 0.16
         }
       },
       {
@@ -11356,14 +11356,14 @@
           "elo_away_expect": 0.529
         },
         "bm": {
-          "H": 3.88,
-          "D": 4.03,
-          "A": 1.84
+          "H": 4.19,
+          "D": 4.13,
+          "A": 1.75
         },
         "bm_prob": {
-          "H": 24.1,
-          "D": 23.2,
-          "A": 52.7
+          "H": 22.1,
+          "D": 22.5,
+          "A": 55.4
         },
         "kelly": null
       },
@@ -11420,16 +11420,21 @@
           "elo_away_expect": 0.444
         },
         "bm": {
-          "H": 2.18,
-          "D": 3.95,
-          "A": 2.98
+          "H": 2.15,
+          "D": 3.99,
+          "A": 3.02
         },
         "bm_prob": {
-          "H": 44.3,
-          "D": 23.7,
-          "A": 32.0
+          "H": 44.9,
+          "D": 23.5,
+          "A": 31.6
         },
-        "kelly": null
+        "kelly": {
+          "pick": "D",
+          "model_p": 0.263,
+          "odd": 3.99,
+          "stake_pct": 0.01
+        }
       },
       {
         "home": "Go Ahead Eagles",
@@ -11548,14 +11553,14 @@
           "elo_away_expect": 0.205
         },
         "bm": {
-          "H": 1.44,
-          "D": 5.06,
-          "A": 6.1
+          "H": 1.45,
+          "D": 5.02,
+          "A": 6.02
         },
         "bm_prob": {
-          "H": 67.6,
-          "D": 17.9,
-          "A": 14.5
+          "H": 67.1,
+          "D": 18.1,
+          "A": 14.8
         },
         "kelly": null
       },
@@ -11612,14 +11617,14 @@
           "elo_away_expect": 0.514
         },
         "bm": {
-          "H": 2.64,
+          "H": 2.62,
           "D": 3.79,
-          "A": 2.47
+          "A": 2.49
         },
         "bm_prob": {
-          "H": 36.3,
+          "H": 36.6,
           "D": 24.8,
-          "A": 38.9
+          "A": 38.6
         },
         "kelly": {
           "pick": "D",

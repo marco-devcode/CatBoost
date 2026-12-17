@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-17T03:43:21",
+    "last_update": "2026-12-17T12:33:02",
     "league": "eredivisie",
     "league_name": "Eredivisie",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 15,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-17T03:43:07",
+    "model_trained_at": "2026-12-17T12:32:46",
     "bookmaker_rps": 0.1385,
     "model_rps": 0.1377,
     "beats_bookmaker_rps": true,
@@ -11687,11 +11687,11 @@
         },
         "bm": {
           "H": 1.12,
-          "D": 10.64,
-          "A": 16.17
+          "D": 10.45,
+          "A": 15.75
         },
         "bm_prob": {
-          "H": 87.7,
+          "H": 87.6,
           "D": 7.8,
           "A": 4.6
         },

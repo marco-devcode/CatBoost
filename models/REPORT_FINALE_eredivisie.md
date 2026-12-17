@@ -1,6 +1,6 @@
 # Report Finale - Dual-Model Pure No-Prior Eredivisie
 
-**Data**: 2026-12-15 00:34
+**Data**: 2026-12-17 12:32
 **Architettura**: Dual-Model Pure No-Prior (1X2 Ensemble + XGBoost Goals) + Consensus Kelly v2 (`dual_no_prior`)
 **Feature 1X2**: `G3_AB` (72 feature, zero quote) | **XGBoost Gol**: 62 feature asimmetriche
 
@@ -10,12 +10,12 @@
 
 | Modello | RPS scala repo | RPS 2-soglie | Accuracy |
 |---------|---------------|--------------|----------|
-| **Dual-Model Blend (50/50)** | 0.1318 | 0.19767 | 50.65% |
-| 1X2 Ensemble (4 Famiglie) | - | 0.19679 | 51.63% |
-| XGBoost Goals Matrix (Pure) | - | 0.19906 | 49.67% |
-| Consenso argmax (94.8% gare) | - | - | 51.38% |
+| **Dual-Model Blend (50/50)** | 0.1318 | 0.19765 | 50.65% |
+| 1X2 Ensemble (4 Famiglie) | - | 0.19670 | 51.31% |
+| XGBoost Goals Matrix (Pure) | - | 0.19912 | 49.67% |
+| Consenso argmax (94.4% gare) | - | - | 51.21% |
 
-**Metriche Gol XGBoost**: MAE gol totali `1.2921` | Over 2.5 `62.09%` | BTTS `63.07%`
+**Metriche Gol XGBoost**: MAE gol totali `1.2941` | Over 2.5 `61.76%` | BTTS `62.75%`
 
 ---
 
@@ -45,14 +45,14 @@
 | Metrica | Valore |
 |---------|--------|
 | Regola / Sizing | `Consensus_B_BothEV` / `s1_baker_mchale` |
-| Scommesse piazzate | 101 (bloccate turnover brake: 8) |
+| Scommesse piazzate | 101 (bloccate turnover brake: 9) |
 | Bankroll iniziale | €1000 |
-| Bankroll finale | €936.89 |
-| Profitto | €-63.11 |
-| ROI | -6.31% |
-| Yield | -9.20% |
-| Max Drawdown | 14.95% |
-| Puntate al cap | 10 |
+| Bankroll finale | €940.04 |
+| Profitto | €-59.96 |
+| ROI | -6.00% |
+| Yield | -9.01% |
+| Max Drawdown | 14.76% |
+| Puntate al cap | 9 |
 
 ---
 
@@ -64,8 +64,8 @@
 
 | Flag | mean |SHAP| | Rank su 29 feature |
 |------|-------------|------|
-| home_promoted | 0.002195 | 16/29 |
-| away_promoted | 0.002716 | 17/29 |
+| home_promoted | 0.002208 | 16/29 |
+| away_promoted | 0.002194 | 17/29 |
 
 ![SHAP Summary](shap_summary.png)
 
@@ -76,13 +76,13 @@
 ```
               precision    recall  f1-score   support
 
-           H     0.5106    0.7838    0.6183       185
+           H     0.5142    0.7838    0.6210       185
            D     0.0000    0.0000    0.0000       117
-           A     0.5432    0.6111    0.5752       144
+           A     0.5366    0.6111    0.5714       144
 
     accuracy                         0.5224       446
-   macro avg     0.3513    0.4650    0.3978       446
-weighted avg     0.3872    0.5224    0.4422       446
+   macro avg     0.3503    0.4650    0.3975       446
+weighted avg     0.3865    0.5224    0.4421       446
 
 ```
 

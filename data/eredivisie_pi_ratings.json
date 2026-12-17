@@ -1,123 +1,123 @@
 {
   "AZ Alkmaar": {
-    "attack": 0.5474,
-    "defence": 0.2605
+    "attack": 0.5482,
+    "defence": 0.2612
   },
   "Ajax": {
-    "attack": 0.7266,
-    "defence": 0.3615
+    "attack": 0.7272,
+    "defence": 0.3621
   },
   "Almere City": {
-    "attack": -0.2922,
-    "defence": -0.0716
+    "attack": -0.2884,
+    "defence": -0.0715
   },
   "Cambuur": {
-    "attack": 0.3748,
-    "defence": -0.2416
+    "attack": 0.3776,
+    "defence": -0.2411
   },
   "Den Haag": {
-    "attack": 0.1616,
-    "defence": -0.2097
+    "attack": 0.161,
+    "defence": -0.2087
   },
   "Dordrecht": {
-    "attack": -6.7056,
-    "defence": 0.3147
+    "attack": -6.7417,
+    "defence": 0.2903
   },
   "Excelsior": {
-    "attack": 0.1927,
-    "defence": -0.143
+    "attack": 0.1933,
+    "defence": -0.1423
   },
   "FC Emmen": {
-    "attack": -0.0085,
-    "defence": -0.1433
+    "attack": -0.0075,
+    "defence": -0.1425
   },
   "Feyenoord": {
-    "attack": 0.7423,
-    "defence": 0.3439
+    "attack": 0.7439,
+    "defence": 0.3444
   },
   "For Sittard": {
-    "attack": 0.1718,
-    "defence": -0.0384
+    "attack": 0.1725,
+    "defence": -0.0375
   },
   "Go Ahead Eagles": {
-    "attack": 0.3382,
-    "defence": -0.0043
+    "attack": 0.3389,
+    "defence": -0.0036
   },
   "Graafschap": {
-    "attack": -0.1145,
-    "defence": -0.2078
+    "attack": -0.1016,
+    "defence": -0.2024
   },
   "Groningen": {
-    "attack": 0.2598,
-    "defence": 0.0139
+    "attack": 0.2605,
+    "defence": 0.0144
   },
   "Heerenveen": {
-    "attack": 0.3637,
-    "defence": 0.0268
+    "attack": 0.3648,
+    "defence": 0.0278
   },
   "Heracles": {
-    "attack": 0.0968,
-    "defence": -0.2133
+    "attack": 0.0974,
+    "defence": -0.2125
   },
   "NAC Breda": {
-    "attack": -0.0598,
-    "defence": -0.0346
+    "attack": -0.0596,
+    "defence": -0.0339
   },
   "Nijmegen": {
-    "attack": 0.464,
-    "defence": 0.0742
+    "attack": 0.4644,
+    "defence": 0.0749
   },
   "PSV Eindhoven": {
-    "attack": 0.9817,
-    "defence": 0.3479
+    "attack": 0.982,
+    "defence": 0.3485
   },
   "Roda": {
-    "attack": -0.0304,
-    "defence": -0.0278
+    "attack": -0.0315,
+    "defence": -0.0229
   },
   "Sparta Rotterdam": {
-    "attack": 0.2297,
-    "defence": 0.0081
+    "attack": 0.2302,
+    "defence": 0.0084
   },
   "Telstar": {
-    "attack": 0.2843,
-    "defence": -0.0606
+    "attack": 0.2848,
+    "defence": -0.06
   },
   "Twente": {
-    "attack": 0.5247,
-    "defence": 0.3195
+    "attack": 0.5264,
+    "defence": 0.32
   },
   "Utrecht": {
-    "attack": 0.4377,
-    "defence": 0.0658
+    "attack": 0.4381,
+    "defence": 0.066
   },
   "VVV Venlo": {
-    "attack": 0.0195,
-    "defence": -0.287
+    "attack": 0.0238,
+    "defence": -0.2888
   },
   "Vitesse": {
-    "attack": 0.1866,
-    "defence": 0.0252
+    "attack": 0.1873,
+    "defence": 0.0262
   },
   "Volendam": {
-    "attack": -0.0114,
-    "defence": -0.1526
+    "attack": -0.0113,
+    "defence": -0.1517
   },
   "Waalwijk": {
-    "attack": 0.1423,
-    "defence": -0.121
+    "attack": 0.1429,
+    "defence": -0.1201
   },
   "Willem II": {
-    "attack": -0.0237,
-    "defence": -0.2058
+    "attack": -0.0232,
+    "defence": -0.2048
   },
   "Zwolle": {
     "attack": 0.0,
     "defence": 0.0
   },
   "_global": {
-    "home_advantage": 0.2141,
-    "rho": -0.0733,
+    "home_advantage": 0.214,
+    "rho": -0.0731,
     "cutoff": "2025-08-01"
   }
 }

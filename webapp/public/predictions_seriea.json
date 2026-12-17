@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-16T10:26:34",
+    "last_update": "2026-12-17T03:39:39",
     "league": "seriea",
     "league_name": "Serie A",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 12,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-16T10:26:09",
+    "model_trained_at": "2026-12-17T03:39:17",
     "bookmaker_rps": 0.1236,
     "model_rps": 0.1236,
     "beats_bookmaker_rps": false,
@@ -11189,13 +11189,13 @@
           "elo_away_expect": 0.386
         },
         "bm": {
-          "H": 2.09,
-          "D": 3.19,
+          "H": 2.08,
+          "D": 3.21,
           "A": 4.19
         },
         "bm_prob": {
-          "H": 46.8,
-          "D": 30.3,
+          "H": 47.0,
+          "D": 30.1,
           "A": 22.8
         },
         "kelly": null
@@ -11310,13 +11310,13 @@
         },
         "bm": {
           "H": 2.33,
-          "D": 3.08,
+          "D": 3.09,
           "A": 3.6
         },
         "bm_prob": {
           "H": 41.9,
-          "D": 31.4,
-          "A": 26.7
+          "D": 31.3,
+          "A": 26.8
         },
         "kelly": null
       },
@@ -11373,14 +11373,14 @@
           "elo_away_expect": 0.547
         },
         "bm": {
-          "H": 2.28,
-          "D": 3.39,
-          "A": 3.38
+          "H": 2.29,
+          "D": 3.4,
+          "A": 3.34
         },
         "bm_prob": {
-          "H": 42.9,
-          "D": 28.5,
-          "A": 28.6
+          "H": 42.7,
+          "D": 28.4,
+          "A": 28.9
         },
         "kelly": null
       },
@@ -11439,12 +11439,12 @@
         "bm": {
           "H": 2.3,
           "D": 3.46,
-          "A": 3.27
+          "A": 3.26
         },
         "bm_prob": {
           "H": 42.5,
           "D": 27.9,
-          "A": 29.6
+          "A": 29.7
         },
         "kelly": null
       },
@@ -11725,20 +11725,20 @@
           "elo_away_expect": 0.433
         },
         "bm": {
-          "H": 2.76,
-          "D": 4.03,
-          "A": 2.38
+          "H": 2.57,
+          "D": 3.99,
+          "A": 2.55
         },
         "bm_prob": {
-          "H": 35.2,
-          "D": 23.8,
-          "A": 41.0
+          "H": 37.8,
+          "D": 24.0,
+          "A": 38.2
         },
         "kelly": {
           "pick": "D",
           "model_p": 0.277,
-          "odd": 4.03,
-          "stake_pct": 0.33
+          "odd": 3.99,
+          "stake_pct": 0.27
         }
       }
     ],
@@ -12092,14 +12092,14 @@
           "elo_away_expect": 0.611
         },
         "bm": {
-          "H": 7.28,
-          "D": 4.86,
-          "A": 1.41
+          "H": 7.83,
+          "D": 5.04,
+          "A": 1.37
         },
         "bm_prob": {
-          "H": 12.0,
-          "D": 18.8,
-          "A": 69.2
+          "H": 10.9,
+          "D": 18.0,
+          "A": 71.1
         },
         "kelly": null
       },

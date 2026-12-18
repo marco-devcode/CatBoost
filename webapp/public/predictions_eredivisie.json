@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-17T12:33:02",
+    "last_update": "2026-12-18T03:02:08",
     "league": "eredivisie",
     "league_name": "Eredivisie",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 15,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-17T12:32:46",
+    "model_trained_at": "2026-12-18T03:01:53",
     "bookmaker_rps": 0.1385,
     "model_rps": 0.1377,
     "beats_bookmaker_rps": true,
@@ -11162,20 +11162,20 @@
           "elo_away_expect": 0.296
         },
         "bm": {
-          "H": 1.75,
-          "D": 4.04,
-          "A": 4.3
+          "H": 1.82,
+          "D": 3.95,
+          "A": 4.23
         },
         "bm_prob": {
-          "H": 55.4,
-          "D": 23.0,
-          "A": 21.5
+          "H": 53.6,
+          "D": 24.0,
+          "A": 22.3
         },
         "kelly": {
           "pick": "D",
           "model_p": 0.269,
-          "odd": 4.04,
-          "stake_pct": 0.16
+          "odd": 3.95,
+          "stake_pct": 0.05
         }
       },
       {
@@ -11356,14 +11356,14 @@
           "elo_away_expect": 0.529
         },
         "bm": {
-          "H": 4.19,
-          "D": 4.13,
-          "A": 1.75
+          "H": 4.08,
+          "D": 4.07,
+          "A": 1.79
         },
         "bm_prob": {
-          "H": 22.1,
-          "D": 22.5,
-          "A": 55.4
+          "H": 22.9,
+          "D": 22.9,
+          "A": 54.2
         },
         "kelly": null
       },
@@ -11553,13 +11553,13 @@
           "elo_away_expect": 0.205
         },
         "bm": {
-          "H": 1.45,
-          "D": 5.02,
-          "A": 6.02
+          "H": 1.46,
+          "D": 4.91,
+          "A": 6.04
         },
         "bm_prob": {
-          "H": 67.1,
-          "D": 18.1,
+          "H": 66.7,
+          "D": 18.6,
           "A": 14.8
         },
         "kelly": null
@@ -11618,19 +11618,19 @@
         },
         "bm": {
           "H": 2.62,
-          "D": 3.79,
-          "A": 2.49
+          "D": 3.81,
+          "A": 2.48
         },
         "bm_prob": {
           "H": 36.6,
-          "D": 24.8,
-          "A": 38.6
+          "D": 24.7,
+          "A": 38.7
         },
         "kelly": {
           "pick": "D",
           "model_p": 0.284,
-          "odd": 3.79,
-          "stake_pct": 0.12
+          "odd": 3.81,
+          "stake_pct": 0.15
         }
       },
       {

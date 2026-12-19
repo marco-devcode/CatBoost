@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-18T03:02:08",
+    "last_update": "2026-12-19T02:58:23",
     "league": "eredivisie",
     "league_name": "Eredivisie",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 15,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-18T03:01:53",
+    "model_trained_at": "2026-12-19T02:58:05",
     "bookmaker_rps": 0.1385,
     "model_rps": 0.1377,
     "beats_bookmaker_rps": true,
@@ -11161,22 +11161,9 @@
           "elo_home_expect": 0.704,
           "elo_away_expect": 0.296
         },
-        "bm": {
-          "H": 1.82,
-          "D": 3.95,
-          "A": 4.23
-        },
-        "bm_prob": {
-          "H": 53.6,
-          "D": 24.0,
-          "A": 22.3
-        },
-        "kelly": {
-          "pick": "D",
-          "model_p": 0.269,
-          "odd": 3.95,
-          "stake_pct": 0.05
-        }
+        "bm": null,
+        "bm_prob": null,
+        "kelly": null
       },
       {
         "home": "For Sittard",
@@ -11287,20 +11274,20 @@
           "elo_away_expect": 0.528
         },
         "bm": {
-          "H": 3.01,
-          "D": 3.86,
-          "A": 2.19
+          "H": 2.97,
+          "D": 3.95,
+          "A": 2.24
         },
         "bm_prob": {
-          "H": 31.6,
-          "D": 24.3,
-          "A": 44.1
+          "H": 32.5,
+          "D": 24.1,
+          "A": 43.4
         },
         "kelly": {
           "pick": "H",
           "model_p": 0.364,
-          "odd": 3.01,
-          "stake_pct": 0.46
+          "odd": 2.97,
+          "stake_pct": 0.33
         }
       },
       {
@@ -11356,14 +11343,14 @@
           "elo_away_expect": 0.529
         },
         "bm": {
-          "H": 4.08,
-          "D": 4.07,
+          "H": 4.21,
+          "D": 4.1,
           "A": 1.79
         },
         "bm_prob": {
-          "H": 22.9,
-          "D": 22.9,
-          "A": 54.2
+          "H": 22.4,
+          "D": 23.1,
+          "A": 54.5
         },
         "kelly": null
       },
@@ -11420,20 +11407,20 @@
           "elo_away_expect": 0.444
         },
         "bm": {
-          "H": 2.15,
-          "D": 3.99,
-          "A": 3.02
+          "H": 2.16,
+          "D": 4.01,
+          "A": 2.97
         },
         "bm_prob": {
-          "H": 44.9,
-          "D": 23.5,
-          "A": 31.6
+          "H": 44.7,
+          "D": 23.3,
+          "A": 32.0
         },
         "kelly": {
           "pick": "D",
           "model_p": 0.263,
-          "odd": 3.99,
-          "stake_pct": 0.01
+          "odd": 4.01,
+          "stake_pct": 0.02
         }
       },
       {
@@ -11489,16 +11476,21 @@
           "elo_away_expect": 0.644
         },
         "bm": {
-          "H": 4.72,
-          "D": 4.56,
-          "A": 1.61
+          "H": 4.73,
+          "D": 4.5,
+          "A": 1.62
         },
         "bm_prob": {
           "H": 19.4,
-          "D": 20.2,
-          "A": 60.4
+          "D": 20.5,
+          "A": 60.0
         },
-        "kelly": null
+        "kelly": {
+          "pick": "D",
+          "model_p": 0.24,
+          "odd": 4.5,
+          "stake_pct": 0.08
+        }
       },
       {
         "home": "Nijmegen",
@@ -11687,8 +11679,8 @@
         },
         "bm": {
           "H": 1.12,
-          "D": 10.45,
-          "A": 15.75
+          "D": 10.53,
+          "A": 15.88
         },
         "bm_prob": {
           "H": 87.6,

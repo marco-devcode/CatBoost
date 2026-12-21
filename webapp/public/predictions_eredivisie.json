@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-20T02:37:41",
+    "last_update": "2026-12-21T02:57:03",
     "league": "eredivisie",
     "league_name": "Eredivisie",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 15,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-20T02:37:27",
+    "model_trained_at": "2026-12-21T02:56:43",
     "bookmaker_rps": 0.1385,
     "model_rps": 0.1377,
     "beats_bookmaker_rps": true,
@@ -11385,22 +11385,9 @@
           "elo_home_expect": 0.556,
           "elo_away_expect": 0.444
         },
-        "bm": {
-          "H": 2.08,
-          "D": 4.11,
-          "A": 3.25
-        },
-        "bm_prob": {
-          "H": 47.0,
-          "D": 23.3,
-          "A": 29.7
-        },
-        "kelly": {
-          "pick": "D",
-          "model_p": 0.263,
-          "odd": 4.11,
-          "stake_pct": 0.12
-        }
+        "bm": null,
+        "bm_prob": null,
+        "kelly": null
       },
       {
         "home": "Go Ahead Eagles",
@@ -11454,16 +11441,8 @@
           "elo_home_expect": 0.356,
           "elo_away_expect": 0.644
         },
-        "bm": {
-          "H": 5.07,
-          "D": 4.66,
-          "A": 1.59
-        },
-        "bm_prob": {
-          "H": 18.4,
-          "D": 20.1,
-          "A": 61.5
-        },
+        "bm": null,
+        "bm_prob": null,
         "kelly": null
       },
       {
@@ -11518,16 +11497,8 @@
           "elo_home_expect": 0.795,
           "elo_away_expect": 0.205
         },
-        "bm": {
-          "H": 1.51,
-          "D": 4.9,
-          "A": 5.97
-        },
-        "bm_prob": {
-          "H": 65.1,
-          "D": 19.3,
-          "A": 15.6
-        },
+        "bm": null,
+        "bm_prob": null,
         "kelly": null
       },
       {
@@ -11582,22 +11553,9 @@
           "elo_home_expect": 0.486,
           "elo_away_expect": 0.514
         },
-        "bm": {
-          "H": 2.77,
-          "D": 3.87,
-          "A": 2.43
-        },
-        "bm_prob": {
-          "H": 35.1,
-          "D": 24.8,
-          "A": 40.1
-        },
-        "kelly": {
-          "pick": "D",
-          "model_p": 0.284,
-          "odd": 3.87,
-          "stake_pct": 0.25
-        }
+        "bm": null,
+        "bm_prob": null,
+        "kelly": null
       },
       {
         "home": "PSV Eindhoven",
@@ -11651,16 +11609,8 @@
           "elo_home_expect": 0.879,
           "elo_away_expect": 0.121
         },
-        "bm": {
-          "H": 1.11,
-          "D": 11.89,
-          "A": 18.96
-        },
-        "bm_prob": {
-          "H": 88.8,
-          "D": 7.2,
-          "A": 4.0
-        },
+        "bm": null,
+        "bm_prob": null,
         "kelly": null
       }
     ],
@@ -11773,8 +11723,16 @@
           "elo_home_expect": 0.534,
           "elo_away_expect": 0.466
         },
-        "bm": null,
-        "bm_prob": null,
+        "bm": {
+          "H": 2.27,
+          "D": 3.62,
+          "A": 3.03
+        },
+        "bm_prob": {
+          "H": 42.5,
+          "D": 26.1,
+          "A": 31.4
+        },
         "kelly": null
       },
       {
@@ -11829,8 +11787,16 @@
           "elo_home_expect": 0.5,
           "elo_away_expect": 0.5
         },
-        "bm": null,
-        "bm_prob": null,
+        "bm": {
+          "H": 2.95,
+          "D": 3.64,
+          "A": 2.31
+        },
+        "bm_prob": {
+          "H": 32.3,
+          "D": 25.9,
+          "A": 41.7
+        },
         "kelly": null
       },
       {
@@ -11885,8 +11851,16 @@
           "elo_home_expect": 0.204,
           "elo_away_expect": 0.796
         },
-        "bm": null,
-        "bm_prob": null,
+        "bm": {
+          "H": 9.49,
+          "D": 6.93,
+          "A": 1.24
+        },
+        "bm_prob": {
+          "H": 8.7,
+          "D": 12.6,
+          "A": 78.8
+        },
         "kelly": null
       },
       {
@@ -11941,9 +11915,22 @@
           "elo_home_expect": 0.535,
           "elo_away_expect": 0.465
         },
-        "bm": null,
-        "bm_prob": null,
-        "kelly": null
+        "bm": {
+          "H": 1.87,
+          "D": 4.05,
+          "A": 3.73
+        },
+        "bm_prob": {
+          "H": 51.8,
+          "D": 23.0,
+          "A": 25.2
+        },
+        "kelly": {
+          "pick": "D",
+          "model_p": 0.274,
+          "odd": 4.05,
+          "stake_pct": 0.31
+        }
       },
       {
         "home": "Nijmegen",
@@ -11997,8 +11984,16 @@
           "elo_home_expect": 0.753,
           "elo_away_expect": 0.247
         },
-        "bm": null,
-        "bm_prob": null,
+        "bm": {
+          "H": 1.55,
+          "D": 4.83,
+          "A": 4.97
+        },
+        "bm_prob": {
+          "H": 62.7,
+          "D": 18.9,
+          "A": 18.3
+        },
         "kelly": null
       },
       {
@@ -12053,9 +12048,22 @@
           "elo_home_expect": 0.399,
           "elo_away_expect": 0.601
         },
-        "bm": null,
-        "bm_prob": null,
-        "kelly": null
+        "bm": {
+          "H": 2.74,
+          "D": 3.88,
+          "A": 2.36
+        },
+        "bm_prob": {
+          "H": 34.9,
+          "D": 24.2,
+          "A": 40.8
+        },
+        "kelly": {
+          "pick": "A",
+          "model_p": 0.45,
+          "odd": 2.36,
+          "stake_pct": 0.15
+        }
       },
       {
         "home": "Den Haag",
@@ -12109,9 +12117,22 @@
           "elo_home_expect": 0.505,
           "elo_away_expect": 0.495
         },
-        "bm": null,
-        "bm_prob": null,
-        "kelly": null
+        "bm": {
+          "H": 2.02,
+          "D": 3.72,
+          "A": 3.52
+        },
+        "bm_prob": {
+          "H": 47.9,
+          "D": 25.3,
+          "A": 26.8
+        },
+        "kelly": {
+          "pick": "A",
+          "model_p": 0.316,
+          "odd": 3.52,
+          "stake_pct": 0.43
+        }
       },
       {
         "home": "Groningen",
@@ -12165,9 +12186,22 @@
           "elo_home_expect": 0.602,
           "elo_away_expect": 0.398
         },
-        "bm": null,
-        "bm_prob": null,
-        "kelly": null
+        "bm": {
+          "H": 1.84,
+          "D": 4.33,
+          "A": 3.62
+        },
+        "bm_prob": {
+          "H": 52.7,
+          "D": 21.4,
+          "A": 25.9
+        },
+        "kelly": {
+          "pick": "D",
+          "model_p": 0.252,
+          "odd": 4.33,
+          "stake_pct": 0.14
+        }
       }
     ],
     "19": [

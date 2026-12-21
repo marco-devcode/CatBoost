@@ -1,6 +1,6 @@
 # Report Finale - Dual-Model Pure No-Prior Eredivisie
 
-**Data**: 2026-12-17 12:32
+**Data**: 2026-12-21 14:18
 **Architettura**: Dual-Model Pure No-Prior (1X2 Ensemble + XGBoost Goals) + Consensus Kelly v2 (`dual_no_prior`)
 **Feature 1X2**: `G3_AB` (72 feature, zero quote) | **XGBoost Gol**: 62 feature asimmetriche
 

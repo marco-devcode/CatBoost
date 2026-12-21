@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-21T02:57:03",
+    "last_update": "2026-12-21T14:19:06",
     "league": "eredivisie",
     "league_name": "Eredivisie",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 15,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-21T02:56:43",
+    "model_trained_at": "2026-12-21T14:18:45",
     "bookmaker_rps": 0.1385,
     "model_rps": 0.1377,
     "beats_bookmaker_rps": true,
@@ -11916,20 +11916,20 @@
           "elo_away_expect": 0.465
         },
         "bm": {
-          "H": 1.87,
-          "D": 4.05,
-          "A": 3.73
+          "H": 1.86,
+          "D": 4.13,
+          "A": 3.7
         },
         "bm_prob": {
-          "H": 51.8,
-          "D": 23.0,
-          "A": 25.2
+          "H": 52.1,
+          "D": 22.5,
+          "A": 25.4
         },
         "kelly": {
           "pick": "D",
           "model_p": 0.274,
-          "odd": 4.05,
-          "stake_pct": 0.31
+          "odd": 4.13,
+          "stake_pct": 0.43
         }
       },
       {
@@ -11985,14 +11985,14 @@
           "elo_away_expect": 0.247
         },
         "bm": {
-          "H": 1.55,
-          "D": 4.83,
-          "A": 4.97
+          "H": 1.61,
+          "D": 4.69,
+          "A": 4.56
         },
         "bm_prob": {
-          "H": 62.7,
-          "D": 18.9,
-          "A": 18.3
+          "H": 60.3,
+          "D": 19.5,
+          "A": 20.1
         },
         "kelly": null
       },
@@ -12049,21 +12049,16 @@
           "elo_away_expect": 0.601
         },
         "bm": {
-          "H": 2.74,
+          "H": 2.82,
           "D": 3.88,
-          "A": 2.36
+          "A": 2.3
         },
         "bm_prob": {
-          "H": 34.9,
+          "H": 33.9,
           "D": 24.2,
-          "A": 40.8
+          "A": 41.9
         },
-        "kelly": {
-          "pick": "A",
-          "model_p": 0.45,
-          "odd": 2.36,
-          "stake_pct": 0.15
-        }
+        "kelly": null
       },
       {
         "home": "Den Haag",

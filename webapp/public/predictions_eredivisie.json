@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-22T04:37:20",
+    "last_update": "2026-12-23T03:55:21",
     "league": "eredivisie",
     "league_name": "Eredivisie",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 15,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-22T04:37:03",
+    "model_trained_at": "2026-12-23T03:55:06",
     "bookmaker_rps": 0.137,
     "model_rps": 0.1366,
     "beats_bookmaker_rps": true,
@@ -12009,14 +12009,14 @@
           "elo_away_expect": 0.427
         },
         "bm": {
-          "H": 2.27,
-          "D": 3.62,
-          "A": 3.03
+          "H": 2.21,
+          "D": 3.63,
+          "A": 3.13
         },
         "bm_prob": {
-          "H": 42.5,
-          "D": 26.1,
-          "A": 31.4
+          "H": 43.7,
+          "D": 26.0,
+          "A": 30.4
         },
         "kelly": null
       },
@@ -12073,14 +12073,14 @@
           "elo_away_expect": 0.505
         },
         "bm": {
-          "H": 2.95,
-          "D": 3.64,
-          "A": 2.31
+          "H": 2.92,
+          "D": 3.57,
+          "A": 2.35
         },
         "bm_prob": {
-          "H": 32.3,
-          "D": 25.9,
-          "A": 41.7
+          "H": 32.6,
+          "D": 26.4,
+          "A": 40.9
         },
         "kelly": null
       },
@@ -12137,14 +12137,14 @@
           "elo_away_expect": 0.8
         },
         "bm": {
-          "H": 9.49,
-          "D": 6.93,
-          "A": 1.24
+          "H": 8.47,
+          "D": 6.53,
+          "A": 1.28
         },
         "bm_prob": {
-          "H": 8.7,
-          "D": 12.6,
-          "A": 78.8
+          "H": 10.1,
+          "D": 13.6,
+          "A": 76.4
         },
         "kelly": null
       },
@@ -12201,20 +12201,20 @@
           "elo_away_expect": 0.447
         },
         "bm": {
-          "H": 1.86,
-          "D": 4.13,
-          "A": 3.7
+          "H": 1.87,
+          "D": 4.08,
+          "A": 3.72
         },
         "bm_prob": {
-          "H": 52.1,
-          "D": 22.5,
-          "A": 25.4
+          "H": 51.9,
+          "D": 22.9,
+          "A": 25.3
         },
         "kelly": {
           "pick": "D",
           "model_p": 0.261,
-          "odd": 4.13,
-          "stake_pct": 0.1
+          "odd": 4.08,
+          "stake_pct": 0.05
         }
       },
       {
@@ -12472,20 +12472,20 @@
           "elo_away_expect": 0.386
         },
         "bm": {
-          "H": 1.84,
-          "D": 4.33,
-          "A": 3.62
+          "H": 1.82,
+          "D": 4.36,
+          "A": 3.69
         },
         "bm_prob": {
-          "H": 52.7,
-          "D": 21.4,
-          "A": 25.9
+          "H": 53.3,
+          "D": 21.3,
+          "A": 25.4
         },
         "kelly": {
           "pick": "D",
           "model_p": 0.253,
-          "odd": 4.33,
-          "stake_pct": 0.15
+          "odd": 4.36,
+          "stake_pct": 0.19
         }
       }
     ],

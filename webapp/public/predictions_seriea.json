@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-24T03:51:21",
+    "last_update": "2026-12-24T13:17:38",
     "league": "seriea",
     "league_name": "Serie A",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 12,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-24T03:50:55",
+    "model_trained_at": "2026-12-24T13:17:13",
     "bookmaker_rps": 0.1256,
     "model_rps": 0.1258,
     "beats_bookmaker_rps": false,
@@ -11876,8 +11876,8 @@
         },
         "bm": {
           "H": 1.21,
-          "D": 7.62,
-          "A": 10.91
+          "D": 7.63,
+          "A": 10.93
         },
         "bm_prob": {
           "H": 81.0,
@@ -12477,14 +12477,14 @@
           "elo_away_expect": 0.485
         },
         "bm": {
-          "H": 3.23,
-          "D": 3.79,
-          "A": 2.11
+          "H": 2.84,
+          "D": 3.74,
+          "A": 2.34
         },
         "bm_prob": {
-          "H": 29.4,
-          "D": 24.8,
-          "A": 45.8
+          "H": 33.6,
+          "D": 25.2,
+          "A": 41.2
         },
         "kelly": null
       },

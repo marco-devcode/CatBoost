@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-24T03:59:18",
+    "last_update": "2026-12-24T13:24:57",
     "league": "eredivisie",
     "league_name": "Eredivisie",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 15,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-24T03:58:45",
+    "model_trained_at": "2026-12-24T13:24:23",
     "bookmaker_rps": 0.137,
     "model_rps": 0.1365,
     "beats_bookmaker_rps": true,

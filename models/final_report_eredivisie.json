@@ -104,11 +104,11 @@
   "beats_bookmaker_rps": false,
   "kelly": {
     "bankroll_iniziale": 1000.0,
-    "bankroll_finale": 940.04,
-    "profitto": -59.96,
-    "roi_pct": -6.0,
+    "bankroll_finale": 936.89,
+    "profitto": -63.11,
+    "roi_pct": -6.31,
     "scommesse": 101,
-    "stake_totale_pct": 66.6,
+    "stake_totale_pct": 68.6,
     "mode": "consenso_v2",
     "odds_thresholds": [
       1.8,
@@ -126,29 +126,29 @@
       5.0,
       2.5
     ],
-    "n_troncate_al_cap": 9,
+    "n_troncate_al_cap": 10,
     "consensus_rule": "Consensus_B_BothEV",
     "sizing_mode": "s1_baker_mchale",
-    "yield_pct": -9.01,
-    "max_drawdown_pct": 14.76,
-    "braked_count": 9
+    "yield_pct": -9.2,
+    "max_drawdown_pct": 14.95,
+    "braked_count": 8
   },
   "shap_neopromossa": {
     "home_promoted": {
-      "mean_abs_shap": 0.0022076796951529796,
+      "mean_abs_shap": 0.002194929731904482,
       "rank": 16,
       "n_features_total": 29,
-      "shap_feature1_classH": 0.007227516384025965,
-      "shap_feature0_classH": -0.000959384210069748,
-      "delta_classH": 0.008186900594095714
+      "shap_feature1_classH": 0.007199497810768499,
+      "shap_feature0_classH": -0.0009152899312843935,
+      "delta_classH": 0.008114787742052893
     },
     "away_promoted": {
-      "mean_abs_shap": 0.002194471037480503,
+      "mean_abs_shap": 0.002728160512960084,
       "rank": 17,
       "n_features_total": 29,
-      "shap_feature1_classH": 0.006164596317583134,
-      "shap_feature0_classH": -0.0009086970406747016,
-      "delta_classH": 0.007073293358257835
+      "shap_feature1_classH": 0.008760592497451992,
+      "shap_feature0_classH": -0.0012254356644809156,
+      "delta_classH": 0.009986028161932907
     }
   },
   "dual_model": {
@@ -158,19 +158,19 @@
     "n_features_xgb": 62,
     "weights_1x2": {
       "dixon_coles_dc_sxg": 0.0,
-      "ordinal_logreg": 0.3206,
-      "catboost_5seed": 0.3102,
-      "hist_gbm": 0.3692
+      "ordinal_logreg": 0.3194,
+      "catboost_5seed": 0.3139,
+      "hist_gbm": 0.3667
     },
     "xgb_blend_weights": [
       0.3333,
       0.3333,
       0.3333
     ],
-    "cal_mode_1x2": "temperature(T=0.975)",
+    "cal_mode_1x2": "temperature(T=0.971)",
     "xgb_calibrator": {
       "alpha": 0.0,
-      "rho": -0.2104375092749765,
+      "rho": -0.21114624375881408,
       "temp": 1.0
     },
     "kelly_cfg": {
@@ -190,13 +190,13 @@
     "n_val": 612,
     "n_test_2526": 306,
     "test_2526": {
-      "rps_1x2": 0.1967,
-      "rps_xgb_goals": 0.19912,
-      "rps_blend": 0.19765,
-      "rps_blend_repo_scale": 0.13176,
-      "logloss_blend": 0.98246,
+      "rps_1x2": 0.19679,
+      "rps_xgb_goals": 0.19906,
+      "rps_blend": 0.19767,
+      "rps_blend_repo_scale": 0.13178,
+      "logloss_blend": 0.9825,
       "acc_blend_pct": 50.65,
-      "acc_1x2_pct": 51.31,
+      "acc_1x2_pct": 51.63,
       "acc_xgb_pct": 49.67,
       "f1_macro": 0.3773,
       "f1_weighted": 0.4283,
@@ -215,44 +215,44 @@
         "D": 0.0,
         "A": 0.5556
       },
-      "agree_pct": 94.44,
-      "acc_agree_pct": 51.21,
-      "mae_total_goals": 1.2941,
-      "acc_over25_pct": 61.76,
-      "acc_btts_pct": 62.75,
+      "agree_pct": 94.77,
+      "acc_agree_pct": 51.38,
+      "mae_total_goals": 1.2921,
+      "acc_over25_pct": 62.09,
+      "acc_btts_pct": 63.07,
       "rps_bet365": 0.19461,
       "rps_bet365_repo_scale": 0.12974,
       "acc_bet365_pct": 53.27
     },
     "kelly_val": {
-      "n_bets": 130,
-      "wins": 49,
-      "win_rate_pct": 37.69,
+      "n_bets": 128,
+      "wins": 48,
+      "win_rate_pct": 37.5,
       "initial_bankroll": 1000.0,
-      "final_bankroll": 1140.71,
-      "profit_eur": 140.71,
-      "total_staked_eur": 677.9,
-      "roi_pct": 14.07,
-      "yield_pct": 20.76,
-      "max_drawdown_pct": 3.99,
+      "final_bankroll": 1142.44,
+      "profit_eur": 142.44,
+      "total_staked_eur": 687.09,
+      "roi_pct": 14.24,
+      "yield_pct": 20.73,
+      "max_drawdown_pct": 4.17,
       "capped_bets": 1,
       "capped_pct": 0.8,
       "braked_count": 30
     },
     "kelly_test_2526": {
       "n_bets": 101,
-      "wins": 36,
-      "win_rate_pct": 35.64,
+      "wins": 34,
+      "win_rate_pct": 33.66,
       "initial_bankroll": 1000.0,
-      "final_bankroll": 940.04,
-      "profit_eur": -59.96,
-      "total_staked_eur": 665.88,
-      "roi_pct": -6.0,
-      "yield_pct": -9.01,
-      "max_drawdown_pct": 14.76,
-      "capped_bets": 9,
-      "capped_pct": 8.9,
-      "braked_count": 9
+      "final_bankroll": 936.89,
+      "profit_eur": -63.11,
+      "total_staked_eur": 686.2,
+      "roi_pct": -6.31,
+      "yield_pct": -9.2,
+      "max_drawdown_pct": 14.95,
+      "capped_bets": 10,
+      "capped_pct": 9.9,
+      "braked_count": 8
     }
   }
 }

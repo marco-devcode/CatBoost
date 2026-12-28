@@ -1,6 +1,6 @@
 # Report Finale - Dual-Model Pure No-Prior Serie A
 
-**Data**: 2026-12-24 13:17
+**Data**: 2026-12-28 15:32
 **Architettura**: Dual-Model Pure No-Prior (1X2 Ensemble + XGBoost Goals) + Consensus Kelly v2 (`dual_no_prior`)
 **Feature 1X2**: `G2+ab3_missing_mv` (79 feature, zero quote) | **XGBoost Gol**: 74 feature asimmetriche
 

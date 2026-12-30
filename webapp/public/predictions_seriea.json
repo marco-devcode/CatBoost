@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-29T05:08:54",
+    "last_update": "2026-12-30T03:57:22",
     "league": "seriea",
     "league_name": "Serie A",
     "stagione": "2627",
@@ -9,7 +9,7 @@
     "prossima_giornata": 12,
     "freeze_attivo": false,
     "freeze_regola": "FREEZE RIMOSSO: ogni partita (giocata o futura) viene ricalcolata col modello di oggi",
-    "model_trained_at": "2026-12-29T05:08:10",
+    "model_trained_at": "2026-12-30T03:56:45",
     "bookmaker_rps": 0.1256,
     "model_rps": 0.126,
     "beats_bookmaker_rps": false,
@@ -11906,14 +11906,14 @@
           "elo_away_expect": 0.127
         },
         "bm": {
-          "H": 1.23,
-          "D": 7.56,
-          "A": 10.52
+          "H": 1.24,
+          "D": 7.4,
+          "A": 10.06
         },
         "bm_prob": {
-          "H": 80.0,
-          "D": 11.9,
-          "A": 8.2
+          "H": 79.3,
+          "D": 12.1,
+          "A": 8.6
         },
         "kelly": null
       },
@@ -12139,13 +12139,13 @@
         },
         "bm": {
           "H": 7.73,
-          "D": 5.03,
-          "A": 1.41
+          "D": 5.01,
+          "A": 1.42
         },
         "bm_prob": {
-          "H": 11.7,
-          "D": 18.6,
-          "A": 69.7
+          "H": 11.8,
+          "D": 18.9,
+          "A": 69.3
         },
         "kelly": null
       },
@@ -12258,14 +12258,14 @@
           "elo_away_expect": 0.157
         },
         "bm": {
-          "H": 1.29,
-          "D": 6.27,
-          "A": 9.53
+          "H": 1.26,
+          "D": 6.55,
+          "A": 10.34
         },
         "bm_prob": {
-          "H": 76.2,
-          "D": 14.6,
-          "A": 9.2
+          "H": 77.9,
+          "D": 13.8,
+          "A": 8.2
         },
         "kelly": null
       },
@@ -12508,14 +12508,14 @@
           "elo_away_expect": 0.485
         },
         "bm": {
-          "H": 2.74,
-          "D": 3.86,
+          "H": 2.73,
+          "D": 3.85,
           "A": 2.37
         },
         "bm_prob": {
           "H": 35.0,
           "D": 24.4,
-          "A": 40.7
+          "A": 40.6
         },
         "kelly": null
       },
